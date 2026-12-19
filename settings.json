@@ -9,8 +9,8 @@
 
   "tracks": {
     "youtube": {
-      "enabled": false,
-      "publish": false,
+      "enabled": true,
+      "publish": true,
       "style": "money",
       "brand": "PLANET WISE MONEY",
       "handle": "@planetwisedaily",
