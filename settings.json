@@ -9,7 +9,7 @@
 
   "tracks": {
     "youtube": {
-      "enabled": true,
+      "enabled": false,
       "publish": false,
       "style": "money",
       "brand": "PLANET WISE MONEY",

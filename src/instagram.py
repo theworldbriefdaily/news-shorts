@@ -41,10 +41,15 @@ def publish_reel(path, caption, track):
             container = _check(requests.post(f"{GRAPH}/{ig}/media", data=params, timeout=60))["id"]
             print(f"  container {container} (attempt {attempt})")
 
-            # 2. upload the file bytes
+            # 2. upload the file bytes (header variants differ per attempt, in case Meta is picky)
             with open(path, "rb") as f:
-                r = requests.post(f"{RUPLOAD}/{container}", data=f, timeout=600, headers={
-                    "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)})
+                body = f.read()
+            ctype = ["application/octet-stream", "application/x-www-form-urlencoded", "video/mp4"][attempt - 1]
+            r = requests.post(f"{RUPLOAD}/{container}", data=body, timeout=900, headers={
+                "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size),
+                "Content-Type": ctype})
+            print(f"  upload response {r.status_code} (content-type {ctype}, {size} bytes) "
+                  f"trace={r.headers.get('x-fb-trace-id', '-')}: {r.text[:300]}")
             _check(r)
             print("  video uploaded, waiting for Instagram to process it")
             break
