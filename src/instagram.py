@@ -23,26 +23,37 @@ def _check(r):
 def publish_reel(path, caption, track):
     ig, token = os.environ["IG_USER_ID"], os.environ["IG_PAGE_TOKEN"]
 
-    # 1. create a container for a resumable upload
-    params = {
-        "media_type": "REELS",
-        "upload_type": "resumable",
-        "caption": caption,
-        "share_to_feed": "true",
-        "access_token": token,
-    }
-    if track.get("is_ai_generated"):
-        params["is_ai_generated"] = "true"
-    container = _check(requests.post(f"{GRAPH}/{ig}/media", data=params, timeout=60))["id"]
-    print(f"  container {container}")
-
-    # 2. upload the file bytes
     size = os.path.getsize(path)
-    with open(path, "rb") as f:
-        r = requests.post(f"{RUPLOAD}/{container}", data=f, timeout=600, headers={
-            "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)})
-    _check(r)
-    print("  video uploaded, waiting for Instagram to process it")
+    container = None
+    last = None
+    for attempt in range(1, 4):  # Meta's upload endpoint sometimes fails once; try up to 3 times
+        try:
+            # 1. create a container for a resumable upload
+            params = {
+                "media_type": "REELS",
+                "upload_type": "resumable",
+                "caption": caption,
+                "share_to_feed": "true",
+                "access_token": token,
+            }
+            if track.get("is_ai_generated"):
+                params["is_ai_generated"] = "true"
+            container = _check(requests.post(f"{GRAPH}/{ig}/media", data=params, timeout=60))["id"]
+            print(f"  container {container} (attempt {attempt})")
+
+            # 2. upload the file bytes
+            with open(path, "rb") as f:
+                r = requests.post(f"{RUPLOAD}/{container}", data=f, timeout=600, headers={
+                    "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)})
+            _check(r)
+            print("  video uploaded, waiting for Instagram to process it")
+            break
+        except RuntimeError as e:
+            last = e
+            print(f"  upload attempt {attempt} failed: {e}")
+            time.sleep(20)
+    else:
+        raise last
 
     # 3. wait until processed
     status = None
