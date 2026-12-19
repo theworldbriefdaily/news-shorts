@@ -3,41 +3,62 @@
   "date": "2026-12-19",
   "label": "19 Dec 2026",
   "tracks": {
-   "youtube": {
-    "title": "Global News Impact On Your Pocket 19 Dec",
+   "instagram": {
+    "title": "International Current Affairs 19 Dec 2026",
     "stories": [
      {
-      "headline": "US Debate Over Nvidia",
-      "location": "Washington, United States",
-      "category": "TECH",
-      "impact": "Gadgets aur tech prices par asar ho sakta hai",
-      "exam_fact": "",
-      "caption": "US government mein Nvidia aur tech policies ko lekar matbhed sulajhne ka daawa kiya gaya hai. Global semiconductor market aur tech supply chain mein halchal se India mein electronics aur IT sector par asar pad sakta hai.",
-      "source_name": "NDTV News Search Records Found 1000",
-      "source_link": "https://www.ndtv.com/world-news/nvidia-row-divides-team-trump-he-says-differences-straightened-out-12485444#publisher=newsstand"
-     },
-     {
-      "headline": "Russia AI Defense Push",
-      "location": "Moscow, Russia",
-      "category": "TECH",
-      "impact": "Fuel aur commodity prices par asar ho sakta hai",
-      "exam_fact": "",
-      "caption": "Russia ne 2030 tak NATO war ki warning dete hue battlefield par AI aur drones badhane ka elaan kiya hai. Global defense focus badhne se crude oil aur fuel prices par asar pad sakta hai.",
-      "source_name": "The Times of India",
-      "source_link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdU9SOFZQenNUTmxOUno0eHpDNmZZX0pHS1ZsSWhldWdDVHlfXzNFbmF3NWctdVlOSkhuSkVfM2RlQXllRjJoX3VCSDNkN1BJQ2FEVUstMTVfY2VMM3JfS1hXYWNOanU3blQ0a1ptRDNHY2N4MFFzcXdZaTROY3NkTjNlVkNBY3o3aEUyZEJQRHVrUFIwOGo4aDNnMHRWRzJRRnU3V3JtVndyamNJWldiWUpvb2tWWEJLaW5adTdWb2NfRU5aWGJkb0xPU2NOVGJrcWtqOUxfRFFyT2RmRzFiU1FMcWpkd3lYOGVEX1lITGpoUXVmMkVfX2I1alg?oc=5"
-     },
-     {
-      "headline": "Ecuador El Nino Floods",
-      "location": "San Vicente, Ecuador",
-      "category": "CLIMATE",
-      "impact": "Khaane peene ki chizon ke daam par asar ho sakta hai",
-      "exam_fact": "",
-      "caption": "Ecuador mein El Nino storms se severe floods aaye hain, jismein 11 logon ki maut ho gayi. Extreme weather changes se global crop production aur food import costs par asar pad sakta hai.",
+      "headline": "UNIFIL to Withdraw From Lebanon",
+      "location": "Lebanon",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "UNIFIL Est: 1978 | HQ: Naqoura, Lebanon",
+      "caption": "UN Peacekeeping mission UNIFIL 48 years ke baad Lebanon se withdraw karne ja raha hai. Ye UN ki sabse deadly missions mein se ek rahi hai.",
       "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-      "source_link": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
+      "source_link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss"
+     },
+     {
+      "headline": "US Sanctions Indian Shipping Firms",
+      "location": "Tuticorin, India",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "Tuticorin Port: VO Chidambaranar Port, Tamil Nadu",
+      "caption": "US ne Iranian oil trade mein involve hone ke arop mein 2 Indian firms aur 3 officials par sanctions lagaye hain, jisme Tuticorin-based Aacen Shipping Agencies shamil hai.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/us-sanctions-2-indian-firms-3-officials-over-iranian-oil-trade-12485730#publisher=newsstand"
+     },
+     {
+      "headline": "Niger Expels Mahamid Arab Nomads",
+      "location": "Niger",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "Niger Capital: Niamey | Currency: West African CFA franc",
+      "caption": "Niger ne Mahamid Arabs ko desh se expel kar diya hai. Is mass displacement ki wajah se hajaron log Nigeria aur Chad mein refuge lene par majboor hue hain.",
+      "source_name": "World | Deutsche Welle",
+      "source_link": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf"
+     },
+     {
+      "headline": "Google AI Lead Quits Warning Chernobyl",
+      "location": "London, United Kingdom",
+      "category": "TECH",
+      "impact": "",
+      "exam_fact": "DeepMind HQ: London, UK | Founded: 2010",
+      "caption": "Google DeepMind ke lead researcher Neel Nanda ne resign kar diya hai. Unhone warning di hai ki unchecked technology development se AI Chernobyl jaise halat ban sakte hain.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/who-is-neel-nanda-google-deepmind-lead-quits-warns-breakneck-ai-pace-could-trigger-ai-chernobyl-12486258#publisher=newsstand"
      }
     ],
-    "quiz": null
+    "quiz": {
+     "question": "Which UN Peacekeeping mission is withdrawing from Lebanon after 48 years?",
+     "options": [
+      "UNIFIL",
+      "UNFICYP",
+      "UNTSO",
+      "UNDOF"
+     ],
+     "answer_index": 0,
+     "narration": "Kaun si UN Peacekeeping mission 48 years baad Lebanon se withdraw kar rahi hai? Option A UNIFIL, Option B UNFICYP, Option C UNTSO, Option D UNDOF.",
+     "caption": "Which UN Peacekeeping mission is withdrawing from Lebanon after 48 years?"
+    }
    }
   }
  }
