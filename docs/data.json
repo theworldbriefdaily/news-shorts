@@ -4,87 +4,40 @@
   "label": "19 Dec 2026",
   "tracks": {
    "youtube": {
-    "title": "RBI Rate Hike, AI Risks & Global Climate Alert",
+    "title": "Global AI Chip War Aur Japan Quake Ka Asar",
     "stories": [
      {
-      "headline": "RBI Hikes Repo Rate To 6%",
-      "location": "Mumbai, India",
-      "category": "ECONOMY",
-      "impact": "Bank loan EMIs aur monthly kharche badh sakte hain",
-      "exam_fact": "",
-      "caption": "RBI Governor ne inflation par firm response ki baat kahi hai, aur central bank ne repo rate badha kar 6% kar diya hai. Calibrated tightening ke is kadam se bank loan EMIs aur aapke monthly budget par asar pad sakta hai.",
-      "source_name": "Economy news, Latest Economic News, GDP, World Economy, Indian Economy | The Hindu",
-      "source_link": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece"
-     },
-     {
-      "headline": "Google AI Researcher Resigns",
-      "location": "Mountain View, United States",
+      "headline": "Global Fight Over AI Chips",
+      "location": "Washington, United States",
       "category": "TECH",
-      "impact": "Tech sector aur IT jobs par asar ho sakta hai",
+      "impact": "Gadgets aur laptops ke daam badh sakte hain",
       "exam_fact": "",
-      "caption": "Google ke ek leading AI researcher ne AI development par chinta jatate hue resignation de diya hai aur slowdown ki maang ki hai. AI ki is tez raftar se global tech industry aur IT jobs par asar pad sakta hai.",
-      "source_name": "The Hindu",
-      "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSHBxc253Wmh6bEt5NjJTa0psVG54aGI1TTlfczV3MFVjMGxqMElKVmJSS2VSeEVQU2E0d2hTT2FRdU9Kd1BVazFNNjJJUUtqdjlmMFJSb3lidExVZV9jS2JialFic2FfSWRVTVdlU2MtUkt5WXVJWVJEZGRnN05JVHdvZUpIVzlwX2VfV212ODlQcU1BaGJTYko3V1dJWWgtSFZHMnR6c09GM0dFQ2pVdi1VQzBFa3JqMmUyTkNR0gHEAUFVX3lxTE9jUG9YZ09kdkJTaTEyUzBMNHZTUUhKbW8yY0ppMzJJZWNuTFlUaHZORmR5Z29jTXZLbXhGTWU4bXRnQkhoU0E1MWtqTUpUVzUxUHg1T3R3MGRYa3ZqQ2NVRno3QTljaGZ4clV2SFdaZ3UwbUZaN0JweU4yYm9ia2w4WTN0YWs5dDNxN3F6d29ubjY4cjBwNTJUb2pDV0NWelM5Rm1NTWhQWC1ZN3lpVEFTZDBBTmFoWUZ0c0hQSFYzdWNNTUk?oc=5"
+      "caption": "Duniya bhar mein governments borders par advanced computer chips rok rahi hain. AI chips vivad se electronics aur laptops mahenge ho sakte hain, jisse IT sector ki hiring aur aapke kharch par asar pad sakta hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss"
      },
      {
-      "headline": "Fiji Drought Hits Water Supplies",
-      "location": "Suva, Fiji",
-      "category": "CLIMATE",
-      "impact": "Water supply aur resource costs par asar pad sakta hai",
+      "headline": "Japan Warns Of Megaquake Risk",
+      "location": "Hokkaido, Japan",
+      "category": "DISASTER",
+      "impact": "Auto parts aur electronic supplies par asar",
       "exam_fact": "",
-      "caption": "Fiji mein El Niño ke chalte severe drought ke baad state of disaster ko aage badha diya gaya hai. Vahan 65% se zyada water sources critical levels par hain, jisse resource availability aur daily kharchon par asar pad sakta hai.",
-      "source_name": "BBC News",
-      "source_link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+      "caption": "Japan ke Hokkaido mein 7.4 magnitude earthquake ke baad sarkar ne megaquake chetavni di hai. Japan pramukh auto hub hai, wahan disruption hone se Bharat mein car parts aur electronics ke daam par asar pad sakta hai.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/japan-warns-of-major-earthquake-after-magnitude-7-4-quake-in-hokkaido-12485625#publisher=newsstand"
+     },
+     {
+      "headline": "US Approves Israel Arms Deal",
+      "location": "Tel Aviv, Israel",
+      "category": "ECONOMY",
+      "impact": "Petrol-diesel aur transport daam par asar",
+      "exam_fact": "",
+      "caption": "US ne Israel ke liye 6 billion dollars ke arms sales manzoor kiye hain. Middle East mein tanav khinchne se global crude oil supply prabhavit ho sakti hai, jisse Bharat mein petrol-diesel aur transport kharch badh sakta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece"
      }
     ],
     "quiz": null
-   },
-   "instagram": {
-    "title": "Daily International Current Affairs: 19 December 2026",
-    "stories": [
-     {
-      "headline": "UNSC Agrees On Caretaker Leader",
-      "location": "New York, United States",
-      "category": "DIPLOMACY",
-      "impact": "",
-      "exam_fact": "UN HQ: New York | UN Charter Article 97 governs SG appointment",
-      "caption": "1961 ke baad pehli baar UN Security Council naye Secretary-General ke chunav mein asafal rahi. Isliye ek senior official ko short period ke liye global organization ka caretaker leader banaya jayega.",
-      "source_name": "World News: Latest International News & Updates | The Hindu",
-      "source_link": "https://www.thehindu.com/news/international/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader/article71834583.ece"
-     },
-     {
-      "headline": "Ecuador Floods Linked To El Nino",
-      "location": "San Vicente, Ecuador",
-      "category": "CLIMATE",
-      "impact": "",
-      "exam_fact": "El Nino: Periodic warming of equatorial central/east Pacific waters",
-      "caption": "Ecuador ke pashchimi tatiya shahron San Vicente aur Manta mein bheeshan floods se 11 logon ki jaan chali gayi. Adhikariyon ke anusar yeh vinashkari baadh El Nino storms ke prabhav se judi hui hai.",
-      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-      "source_link": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
-     },
-     {
-      "headline": "Trump Threatens South Korea Troop Pullout",
-      "location": "Seoul, South Korea",
-      "category": "DIPLOMACY",
-      "impact": "",
-      "exam_fact": "38th Parallel North divides the Korean Peninsula into North and South",
-      "caption": "US president Donald Trump ne chetavni di hai ki yadi South Korea ke saath trade deficit aur military costs par naya deal nahi hua, toh ve wahan se American troops ko wapas bula lenge.",
-      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-      "source_link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
-     }
-    ],
-    "quiz": {
-     "question": "UNSC failed to choose a new Secretary-General for the first time since which year?",
-     "options": [
-      "1945",
-      "1961",
-      "1971",
-      "1991"
-     ],
-     "answer_index": 1,
-     "narration": "UN Security Council किस साल के बाद पहली बार नए Secretary-General के चुनाव में असफल रही? Option A 1945, Option B 1961, Option C 1971, या Option D 1991?",
-     "caption": "UNSC failed to choose a new Secretary-General for the first time since which year?"
-    }
    }
   }
  }
