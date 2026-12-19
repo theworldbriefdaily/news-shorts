@@ -1,1 +1,54 @@
-{"stories": [], "videos": []}
+{
+  "youtube": {
+    "stories": [
+      {
+        "key": "0230c76c2fc54383",
+        "title": "India to allow 15 EU bank branches over four years under FTA",
+        "date": "2026-12-19"
+      },
+      {
+        "key": "4185e8a6fb4d3ad8",
+        "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+        "date": "2026-12-19"
+      },
+      {
+        "key": "46e5e73d949a6fbc",
+        "title": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’",
+        "date": "2026-12-19"
+      }
+    ],
+    "videos": [
+      {
+        "date": "2026-12-19",
+        "title": "India EU FTA Deal, Saudi Oil Attack & AI Warning #Shorts",
+        "id": null
+      }
+    ]
+  },
+  "instagram": {
+    "stories": [
+      {
+        "key": "01d53f20d46a28a6",
+        "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+        "date": "2026-12-19"
+      },
+      {
+        "key": "0230c76c2fc54383",
+        "title": "India to allow 15 EU bank branches over four years under FTA",
+        "date": "2026-12-19"
+      },
+      {
+        "key": "2e8e4e03e15d52cb",
+        "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+        "date": "2026-12-19"
+      }
+    ],
+    "videos": [
+      {
+        "date": "2026-12-19",
+        "title": "Daily International Affairs: UN Caretaker, India-EU FTA & More #Shorts",
+        "id": null
+      }
+    ]
+  }
+}

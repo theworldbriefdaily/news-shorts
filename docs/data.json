@@ -1,0 +1,91 @@
+[
+ {
+  "date": "2026-12-19",
+  "label": "19 Dec 2026",
+  "tracks": {
+   "youtube": {
+    "title": "India EU FTA Deal, Saudi Oil Attack & AI Warning",
+    "stories": [
+     {
+      "headline": "India EU FTA Bank UPI Deal",
+      "location": "New Delhi, India",
+      "category": "ECONOMY",
+      "impact": "Europe travel aur payments saste ho sakte hain",
+      "exam_fact": "",
+      "caption": "India FTA deal ke tehat chaar saalon mein 15 EU bank branches ko aane ki ijazat dega. Badle mein Indian payment firms Europe mein UPI expansion kar sakenge. Isse Europe travel aur cross-border payments aasan ho sakte hain.",
+      "source_name": "Economy news, Latest Economic News, GDP, World Economy, Indian Economy | The Hindu",
+      "source_link": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece"
+     },
+     {
+      "headline": "Saudi Energy Facilities Attacked",
+      "location": "Riyadh, Saudi Arabia",
+      "category": "ECONOMY",
+      "impact": "Petrol-diesel aur transport daam badh sakte hain",
+      "exam_fact": "",
+      "caption": "Yemen ke Houthis ka kehna hai ki unhone Saudi Arabia mein 2 refineries aur power stations target kiye. Isse global crude oil prices badh sakti hain, jisse India mein petrol-diesel aur transport expenses par asar pad sakta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia/article71834119.ece"
+     },
+     {
+      "headline": "Google AI Researcher Warns Risk",
+      "location": "London, United Kingdom",
+      "category": "TECH",
+      "impact": "IT sector aur tech jobs par asar ho sakta hai",
+      "exam_fact": "",
+      "caption": "Google DeepMind ke leading safety researcher ne resign kar diya aur AI risk par warn kiya. Unhone rapid development ko khatarnak bataya. Isse global tech sector rules aur IT jobs par deep impact pad sakta hai.",
+      "source_name": "Gizmodo",
+      "source_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlJHV1Z3VGZJTWg3b1lBaF9Gb0pPbHl2WFFrWW9DbkRUZlp1Q0NDV0dpdXp3QkdjazBCa3JiRk1oU1hBMmNsVXFveHhuQVVRSEI4SXpNRXk1bFRMNFU2LWk0UXJuTGRTODUycXNsS3ZYc0w1MTFGd2lBR3RMczNlQjJhU1k3UEFaUExMaXZR?oc=5"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "Daily International Affairs: UN Caretaker, India-EU FTA & More",
+    "stories": [
+     {
+      "headline": "UN To Appoint Caretaker Leader",
+      "location": "New York, United States",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "UN HQ: New York | Founded: 24 October 1945",
+      "caption": "Antonio Guterres ka term December 31 ko end ho raha hai. Security Council mein 7 names par sahmati na banne ke baad Catherine Pollard ko interim UN chief niyukt kiya ja sakta hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss"
+     },
+     {
+      "headline": "India EU Free Trade Deal Progress",
+      "location": "Brussels, Belgium",
+      "category": "ECONOMY",
+      "impact": "",
+      "exam_fact": "EU HQ: Brussels, Belgium | Total Members: 27",
+      "caption": "India FTA deal ke tahat 4 years mein 15 EU bank branches allow karega. Badle mein Indian payment firms ko Europe mein entry milegi, jisse India ke UPI network ko bada global boost milega.",
+      "source_name": "Economy news, Latest Economic News, GDP, World Economy, Indian Economy | The Hindu",
+      "source_link": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece"
+     },
+     {
+      "headline": "Fiji Extends Drought Disaster State",
+      "location": "Suva, Fiji",
+      "category": "CLIMATE",
+      "impact": "",
+      "exam_fact": "Fiji Capital: Suva | Currency: Fijian Dollar",
+      "caption": "Fiji ne El Nino se upje severe drought ke karan state of disaster extend kar diya hai. Report ke anusar 65% se zyada monitored water sources critical levels par hain.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "quiz": {
+     "question": "Fiji mein severe drought kis oceanic phenomenon ke karan aayi hai?",
+     "options": [
+      "La Nina",
+      "El Nino",
+      "Indian Ocean Dipole",
+      "MJO"
+     ],
+     "answer_index": 1,
+     "narration": "Fiji mein severe drought kis karan aayi hai? Option A La Nina, option B El Nino, option C Indian Ocean Dipole, option D MJO.",
+     "caption": "Fiji mein severe drought kis oceanic phenomenon ke karan aayi hai?"
+    }
+   }
+  }
+ }
+]
