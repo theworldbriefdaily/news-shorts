@@ -106,7 +106,7 @@ footer{{margin:40px 0 20px;font-size:12px;color:#7d87a3}}
 <h2>Exam preparation ke liye</h2><div class="grid">{product_html('instagram')}</div>
 <h2>Duniya aur aapka paisa</h2><div class="grid">{product_html('youtube')}</div>
 {''.join(days)}
-<footer>{E(settings.get('affiliate_disclosure', ''))}<br>
+<footer>{E(settings.get('affiliate_disclosure', '')) + '<br>' if prods else ''}
 Ye content sirf jaankari ke liye hai, investment advice nahi. Har khabar ka source upar diya gaya hai.</footer>
 </main></body></html>"""
     with open(os.path.join(docs, "index.html"), "w", encoding="utf-8") as f:

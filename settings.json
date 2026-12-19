@@ -1,5 +1,5 @@
 {
-  "site_url": "https://YOUR-GITHUB-USERNAME.github.io/news-shorts/",
+  "site_url": "https://theworldbriefdaily.github.io/news-shorts/",
   "site_title": "Planet Wise Daily - Links, Notes & Books",
 
   "gemini_models": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"],
