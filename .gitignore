@@ -1,0 +1,7 @@
+output/
+client_secret*.json
+token*.json
+.env
+__pycache__/
+assets/*.npy
+assets/land.geojson

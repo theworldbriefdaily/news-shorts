@@ -1,0 +1,198 @@
+"""Daily pipeline: news -> two different scripts -> voice -> animation -> YouTube + Instagram.
+
+Usage:
+  python -m src.main                        # all enabled tracks (needs secrets)
+  python -m src.main --track youtube        # only one track
+  python -m src.main --no-publish           # make videos, don't post
+  python -m src.main --sample               # offline test with sample_*.json (silent audio)
+  python -m src.main --sample --preview     # only PNG stills
+"""
+import argparse
+import json
+import os
+import sys
+import traceback
+from datetime import datetime, timedelta, timezone
+
+from . import news, render, site, voice
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+IST = timezone(timedelta(hours=5, minutes=30))
+
+
+def load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+
+def save_json(path, data):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+
+def load_history():
+    h = load_json(os.path.join(ROOT, "history.json"), {})
+    if "stories" in h:  # old single-track format
+        h = {"youtube": h}
+    for k in ("youtube", "instagram"):
+        h.setdefault(k, {"stories": [], "videos": []})
+    return h
+
+
+# ------------------------------------------------------------------ text for posts
+def youtube_description(script, settings):
+    lines = [script["description"].strip(), ""]
+    for i, s in enumerate(script["stories"], 1):
+        lines.append(f"{i}. {s['headline']} ({s['location']})")
+        if s.get("impact"):
+            lines.append(f"   Asar: {s['impact']}")
+    lines += ["", f"Books, notes & sab sources: {settings['site_url']}",
+              "(Link channel page par bhi hai)", "", "Sources:"]
+    for s in script["stories"]:
+        lines.append(f"- {s['source_name']}: {s['source_link']}")
+    lines += ["", "Ye video sirf jaankari ke liye hai, investment advice nahi.",
+              "#Shorts #WorldNews #HindiNews #Economy"]
+    return "\n".join(lines)
+
+
+def instagram_caption(script, track):
+    lines = [script["title"].replace("#Shorts", "").strip(), ""]
+    for i, s in enumerate(script["stories"], 1):
+        lines.append(f"{i}. {s['headline']} ({s['location']})")
+        if s.get("exam_fact"):
+            lines.append(f"   Exam fact: {s['exam_fact']}")
+    q = script.get("quiz")
+    if q:
+        lines += ["", f"Quiz: {q['question']}", "Kitne sahi kiye? Comment karo!"]
+    lines += ["", "Books & PDF notes: link in bio", "Save karo, revision mein kaam aayega!",
+              "Sources: " + ", ".join(sorted({s['source_name'] for s in script['stories']})), ""]
+    lines.append(" ".join("#" + h for h in track.get("hashtags", [])))
+    return "\n".join(lines)[:2150]
+
+
+# ------------------------------------------------------------------ one track
+def build_segments(script, style):
+    segs = [dict(script["hook"])]
+    kinds = ["intro"]
+    for s in script["stories"]:
+        segs.append(dict(narration=s["narration"], caption=s["caption"]))
+        kinds.append("story")
+    if style == "exam" and script.get("quiz"):
+        q = script["quiz"]
+        L = "ABCD"[q["answer_index"]]
+        segs.append(dict(narration=q["narration"], caption=q["caption"], pad=3.2))
+        kinds.append("quiz_q")
+        segs.append(dict(narration=f"सही जवाब है option {L}: {q['options'][q['answer_index']]}।",
+                         caption=f"Sahi jawab: option {L} - {q['options'][q['answer_index']]}"))
+        kinds.append("quiz_a")
+    segs.append(dict(script["outro"]))
+    kinds.append("outro")
+    return segs, kinds
+
+
+def run_track(name, track, settings, cands, history, now, args):
+    day = now.strftime("%Y-%m-%d")
+    date_label = now.strftime("%d %b %Y").upper()
+    workdir = os.path.join(ROOT, "output", day, name)
+    os.makedirs(workdir, exist_ok=True)
+    print(f"\n========== {name.upper()} ({track['style']}) ==========")
+
+    if args.sample:
+        script = load_json(os.path.join(ROOT, f"sample_{track['style']}.json"), None)
+    else:
+        seen = {h["key"] for h in history[name]["stories"]}
+        fresh = [c for c in cands if c["key"] not in seen]
+        print(f"  {len(fresh)} fresh candidates")
+        if len(fresh) < 3:
+            raise RuntimeError("Not enough fresh news")
+        from .script_writer import write_script
+        script = write_script(fresh, settings, track, now.strftime("%A, %d %B %Y"))
+    save_json(os.path.join(workdir, "script.json"), script)
+
+    print("  voiceover")
+    while True:
+        segs, kinds = build_segments(script, track["style"])
+        audio, total = voice.build_audio(segs, settings, workdir, silent=args.sample,
+                                         music_seed=now.toordinal() + len(name))
+        if total <= track.get("max_duration_sec", 85) or len(script["stories"]) <= 2:
+            break
+        print(f"  {total:.1f}s too long, dropping last story")
+        script["stories"].pop()
+    print(f"  duration {total:.1f}s")
+
+    out = os.path.join(workdir, f"{name}_{day}.mp4")
+    if args.preview:
+        b = [s["start"] for s in segs]
+        times = [b[0] + 1.5] + [x + 3.0 for x in b[1:-1]] + [b[-1] + 1.4]
+        if "quiz_q" in kinds:
+            times.append(b[kinds.index("quiz_a")] - 1.5)
+        print(render.render_video(script, segs, kinds, total, audio, track, date_label, out, times))
+        return script, None
+    render.render_video(script, segs, kinds, total, audio, track, date_label, out)
+    print(f"  saved {out}")
+
+    post_id = None
+    if track.get("publish") and not args.no_publish and not args.sample:
+        if name == "youtube":
+            from .upload import upload
+            tags = list(dict.fromkeys(script.get("tags", []) + track.get("extra_tags", [])))
+            post_id = upload(out, script["title"], youtube_description(script, settings), tags, track)
+        else:
+            from .instagram import publish_reel
+            post_id = publish_reel(out, instagram_caption(script, track), track)
+    else:
+        print("  publishing skipped")
+        with open(os.path.join(workdir, "post_text.txt"), "w", encoding="utf-8") as f:
+            f.write(script["title"] + "\n\n" + (youtube_description(script, settings) if name == "youtube"
+                                                 else instagram_caption(script, track)))
+
+    if not args.sample:
+        for s in script["stories"]:
+            history[name]["stories"].append({"key": s["key"], "title": s["source_title"], "date": day})
+        history[name]["videos"].append({"date": day, "title": script["title"], "id": post_id})
+        history[name]["stories"] = history[name]["stories"][-400:]
+        history[name]["videos"] = history[name]["videos"][-400:]
+    return script, post_id
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--track", default="all")
+    ap.add_argument("--no-publish", action="store_true")
+    ap.add_argument("--sample", action="store_true")
+    ap.add_argument("--preview", action="store_true")
+    args = ap.parse_args()
+
+    settings = load_json(os.path.join(ROOT, "settings.json"), {})
+    history = load_history()
+    now = datetime.now(IST)
+
+    names = [n for n, t in settings["tracks"].items()
+             if t.get("enabled", True) and args.track in ("all", n)]
+    cands = []
+    if not args.sample:
+        print("Fetching news")
+        cands = news.get_candidates(settings["feeds"], [], limit=60)
+        print(f"  {len(cands)} candidates")
+
+    results, failed = {}, []
+    for name in names:
+        try:
+            results[name] = run_track(name, settings["tracks"][name], settings, cands, history, now, args)
+        except Exception:
+            traceback.print_exc()
+            failed.append(name)
+
+    if not args.sample:
+        save_json(os.path.join(ROOT, "history.json"), history)
+    if not args.preview:
+        site.build(ROOT, settings, {k: v[0] for k, v in results.items()}, now)
+    if failed:
+        sys.exit(f"Failed tracks: {failed}")
+
+
+if __name__ == "__main__":
+    main()

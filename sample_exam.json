@@ -1,0 +1,84 @@
+{
+ "title": "Aaj ka International Current Affairs | 07 Dec #Shorts",
+ "description": "Aaj ki 3 badi world news: El Nino ka asar, France mein record garmi aur Senegal navy ka rescue mission.",
+ "tags": [
+  "world news",
+  "el nino",
+  "climate",
+  "france",
+  "senegal"
+ ],
+ "hook": {
+  "narration": "Exam के लिए आज के तीन international current affairs, ध्यान से सुनिए!",
+  "caption": "Exam ke liye aaj ke 3 international current affairs, dhyan se suniye!"
+ },
+ "stories": [
+  {
+   "source_index": 0,
+   "category": "CLIMATE",
+   "location": "Geneva, Switzerland",
+   "lat": 46.2,
+   "lon": 6.14,
+   "headline": "Super El Nino 2027 tak rahega",
+   "key_fact": "2027",
+   "key_fact_label": "tak El Nino",
+   "narration": "World Meteorological Organization का कहना है कि बहुत strong El Niño अगले साल तक चलेगा। मतलब extreme weather, heatwaves और बारिश में गड़बड़ी का खतरा अभी बना रहेगा।",
+   "caption": "WMO ka kehna hai ki bahut strong El Nino agle saal tak chalega. Matlab extreme weather, heatwaves aur baarish mein gadbad ka khatra abhi bana rahega.",
+   "source_title": "Supersized El Nino to persist into 2027, WMO says",
+   "source_name": "Reuters",
+   "source_link": "https://example.com",
+   "key": "demo1",
+   "exam_fact": "WMO HQ: Geneva | UN agency for weather & climate"
+  },
+  {
+   "source_index": 1,
+   "category": "CLIMATE",
+   "location": "Paris, France",
+   "lat": 48.85,
+   "lon": 2.35,
+   "headline": "France ka sabse garam saal",
+   "key_fact": "15°C",
+   "key_fact_label": "average temperature",
+   "narration": "France में 2026 अब तक का सबसे गर्म साल रहा। Météo-France के मुताबिक average temperature पंद्रह degree Celsius रहा, जो records शुरू होने के बाद सबसे ज़्यादा है।",
+   "caption": "France mein 2026 ab tak ka sabse garam saal raha. Meteo-France ke mutabik average temperature 15 degree Celsius raha, records shuru hone ke baad sabse zyada.",
+   "source_title": "France sweltered through hottest year on record in 2026",
+   "source_name": "Reuters",
+   "source_link": "https://example.com",
+   "key": "demo2",
+   "exam_fact": "Meteo-France: France's national weather service"
+  },
+  {
+   "source_index": 2,
+   "category": "WORLD",
+   "location": "Dakar, Senegal",
+   "lat": 14.7,
+   "lon": -17.45,
+   "headline": "Senegal navy ne bachaye 1350 log",
+   "key_fact": "1,350",
+   "key_fact_label": "migrants rescued",
+   "narration": "Senegal की navy ने बताया कि उसने नौ boats पर सवार तेरह सौ पचास migrants को समुद्र से बचाया। ये rescue चौबीस November से दो December के बीच हुआ।",
+   "caption": "Senegal ki navy ne bataya ki usne 9 boats par sawar 1,350 migrants ko samundar se bachaya. Ye rescue 24 November se 2 December ke beech hua.",
+   "source_title": "Senegalese navy rescues 1,350 migrants at sea",
+   "source_name": "Xinhua",
+   "source_link": "https://example.com",
+   "key": "demo3",
+   "exam_fact": "Senegal capital: Dakar | Located in West Africa"
+  }
+ ],
+ "outro": {
+  "narration": "Revision के लिए इस reel को save करें और रोज़ के current affairs के लिए follow करें!",
+  "caption": "Revision ke liye ye reel save karein aur roz ke current affairs ke liye follow karein!"
+ },
+ "quiz": {
+  "question": "WMO ke anusaar El Nino kab tak rehne ki sambhavna hai?",
+  "options": [
+   "2026 ke ant tak",
+   "2027 tak",
+   "2030 tak",
+   "Khatam ho chuka"
+  ],
+  "answer_index": 1,
+  "narration": "आज का quiz! WMO के अनुसार El Niño कब तक रहने की संभावना है? Option A, 2026 के अंत तक। Option B, 2027 तक। Option C, 2030 तक। Option D, खत्म हो चुका।",
+  "caption": "Aaj ka quiz! WMO ke anusaar El Nino kab tak rehne ki sambhavna hai?"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "title": "El Nino 2027 tak, France ka record garmi saal & more #Shorts",
+ "description": "Aaj ki 3 badi world news: El Nino ka asar, France mein record garmi aur Senegal navy ka rescue mission.",
+ "tags": [
+  "world news",
+  "el nino",
+  "climate",
+  "france",
+  "senegal"
+ ],
+ "hook": {
+  "narration": "दुनिया की ये तीन खबरें आपकी जेब पर असर डाल सकती हैं!",
+  "caption": "Duniya ki ye teen khabrein aapki jeb par asar daal sakti hain!"
+ },
+ "stories": [
+  {
+   "source_index": 0,
+   "category": "CLIMATE",
+   "location": "Geneva, Switzerland",
+   "lat": 46.2,
+   "lon": 6.14,
+   "headline": "Super El Nino 2027 tak rahega",
+   "key_fact": "2027",
+   "key_fact_label": "tak El Nino",
+   "narration": "World Meteorological Organization का कहना है कि बहुत strong El Niño अगले साल तक चलेगा। मतलब extreme weather, heatwaves और बारिश में गड़बड़ी का खतरा अभी बना रहेगा।",
+   "caption": "WMO ka kehna hai ki bahut strong El Nino agle saal tak chalega. Matlab extreme weather, heatwaves aur baarish mein gadbad ka khatra abhi bana rahega.",
+   "source_title": "Supersized El Nino to persist into 2027, WMO says",
+   "source_name": "Reuters",
+   "source_link": "https://example.com",
+   "key": "demo1",
+   "impact": "Global food aur fuel ke daam par asar ho sakta hai"
+  },
+  {
+   "source_index": 1,
+   "category": "CLIMATE",
+   "location": "Paris, France",
+   "lat": 48.85,
+   "lon": 2.35,
+   "headline": "France ka sabse garam saal",
+   "key_fact": "15°C",
+   "key_fact_label": "average temperature",
+   "narration": "France में 2026 अब तक का सबसे गर्म साल रहा। Météo-France के मुताबिक average temperature पंद्रह degree Celsius रहा, जो records शुरू होने के बाद सबसे ज़्यादा है।",
+   "caption": "France mein 2026 ab tak ka sabse garam saal raha. Meteo-France ke mutabik average temperature 15 degree Celsius raha, records shuru hone ke baad sabse zyada.",
+   "source_title": "France sweltered through hottest year on record in 2026",
+   "source_name": "Reuters",
+   "source_link": "https://example.com",
+   "key": "demo2",
+   "impact": "Europe mein energy demand aur prices badh sakte hain"
+  },
+  {
+   "source_index": 2,
+   "category": "WORLD",
+   "location": "Dakar, Senegal",
+   "lat": 14.7,
+   "lon": -17.45,
+   "headline": "Senegal navy ne bachaye 1350 log",
+   "key_fact": "1,350",
+   "key_fact_label": "migrants rescued",
+   "narration": "Senegal की navy ने बताया कि उसने नौ boats पर सवार तेरह सौ पचास migrants को समुद्र से बचाया। ये rescue चौबीस November से दो December के बीच हुआ।",
+   "caption": "Senegal ki navy ne bataya ki usne 9 boats par sawar 1,350 migrants ko samundar se bachaya. Ye rescue 24 November se 2 December ke beech hua.",
+   "source_title": "Senegalese navy rescues 1,350 migrants at sea",
+   "source_name": "Xinhua",
+   "source_link": "https://example.com",
+   "key": "demo3",
+   "impact": "Europe-Africa migration policy par bahas tez ho sakti hai"
+  }
+ ],
+ "outro": {
+  "narration": "रोज़ की world news simple Hinglish में पाने के लिए follow ज़रूर करें!",
+  "caption": "Roz ki world news simple Hinglish mein paane ke liye follow zaroor karein!"
+ }
+}
