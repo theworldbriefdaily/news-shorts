@@ -10,7 +10,7 @@
   "tracks": {
     "youtube": {
       "enabled": true,
-      "publish": false,
+      "publish": true,
       "style": "money",
       "brand": "PLANET WISE MONEY",
       "handle": "@planetwisedaily",
@@ -30,7 +30,7 @@
     },
     "instagram": {
       "enabled": true,
-      "publish": false,
+      "publish": true,
       "style": "exam",
       "brand": "PLANET WISE EXAMS",
       "handle": "@planetwisedaily",
