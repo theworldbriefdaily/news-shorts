@@ -107,7 +107,7 @@ footer{{margin:40px 0 20px;font-size:12px;color:#7d87a3}}
 <h2>Duniya aur aapka paisa</h2><div class="grid">{product_html('youtube')}</div>
 {''.join(days)}
 <footer>{E(settings.get('affiliate_disclosure', '')) + '<br>' if prods else ''}
-Ye content sirf jaankari ke liye hai, investment advice nahi. Har khabar ka source upar diya gaya hai.</footer>
+Ye content sirf jaankari ke liye hai, investment advice nahi. Har khabar ka source upar diya gaya hai.<br>Videos on <a href="https://www.youtube.com/channel/UCuACLl6hbknETsQZRjOhpxA">YouTube</a>. This site and our tools use YouTube API Services; see the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.<br><a href="https://github.com/theworldbriefdaily/news-shorts/blob/main/PRIVACY.md">Privacy Policy</a> &middot; <a href="https://github.com/theworldbriefdaily/news-shorts/blob/main/TERMS.md">Terms of Service</a></footer>
 </main></body></html>"""
     with open(os.path.join(docs, "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
