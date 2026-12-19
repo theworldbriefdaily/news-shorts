@@ -5,11 +5,15 @@ Needs secrets:
   IG_PAGE_TOKEN  - a long-lived Facebook Page access token (printed by ig_setup.py, does not expire)
 
 How the video reaches Instagram:
-  1. (preferred) the file is put on a free temporary public link (litterbox, auto-deleted after 24h)
-     and Instagram downloads it from there  -> "video_url" method.
+  1. (preferred) the mp4 is published on this repo's own GitHub Pages site (docs/reels/), Instagram
+     downloads it from that public link ("video_url" method), and the file is removed afterwards.
   2. (fallback) direct resumable upload to Instagram's upload server.
 """
+import json
 import os
+import secrets
+import shutil
+import subprocess
 import time
 
 import requests
@@ -17,7 +21,8 @@ import requests
 VERSION = "v26.0"
 GRAPH = f"https://graph.facebook.com/{VERSION}"
 RUPLOAD = f"https://rupload.facebook.com/ig-api-upload/{VERSION}"
-TEMP_HOST = "https://litterbox.catbox.moe/resources/internals/api.php"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GIT = ["git", "-c", "user.name=news-shorts-bot", "-c", "user.email=actions@users.noreply.github.com"]
 
 
 def _check(r):
@@ -26,16 +31,57 @@ def _check(r):
     return r.json()
 
 
-def _host_temporarily(path):
-    """Upload the mp4 to a free 24h temporary host and return its public URL."""
-    with open(path, "rb") as f:
-        r = requests.post(TEMP_HOST, data={"reqtype": "fileupload", "time": "24h"},
-                          files={"fileToUpload": (os.path.basename(path), f, "video/mp4")}, timeout=600)
-    url = r.text.strip()
-    if r.status_code >= 400 or not url.startswith("https://"):
-        raise RuntimeError(f"temporary host failed {r.status_code}: {r.text[:200]}")
-    print(f"  temporary link ready: {url}")
-    return url
+def _git(*args, check=True):
+    r = subprocess.run(GIT + list(args), cwd=ROOT, capture_output=True, text=True)
+    if check and r.returncode != 0:
+        raise RuntimeError(f"git {' '.join(args)} failed: {r.stderr.strip()[:300]}")
+    return r
+
+
+def _site_url():
+    with open(os.path.join(ROOT, "settings.json"), encoding="utf-8") as f:
+        url = json.load(f).get("site_url", "")
+    if not url.startswith("https://"):
+        raise RuntimeError("settings.json needs a https site_url for the Pages method")
+    return url if url.endswith("/") else url + "/"
+
+
+def _publish_on_pages(path):
+    """Commit the mp4 to docs/reels/, push, wait until Pages serves it. Returns (public_url, repo_relpath)."""
+    name = f"reel_{time.strftime('%Y%m%d')}_{secrets.token_hex(4)}.mp4"
+    rel = f"docs/reels/{name}"
+    os.makedirs(os.path.join(ROOT, "docs", "reels"), exist_ok=True)
+    shutil.copyfile(path, os.path.join(ROOT, rel))
+    _git("add", rel)
+    _git("commit", "-m", f"temp reel for Instagram ({name})")
+    _git("pull", "--rebase", "--autostash", check=False)
+    _git("push")
+    url = _site_url() + f"reels/{name}"
+    size = os.path.getsize(path)
+    print(f"  waiting for GitHub Pages to serve {url}")
+    for _ in range(60):  # up to ~10 minutes
+        time.sleep(10)
+        try:
+            r = requests.get(url, headers={"Range": "bytes=0-1"}, timeout=30, stream=True)
+            ok = r.status_code in (200, 206) and "video" in r.headers.get("content-type", "")
+            r.close()
+        except requests.RequestException:
+            ok = False
+        if ok:
+            print("  link is live")
+            return url, rel
+    raise RuntimeError(f"Pages did not serve the video in time ({size} bytes): {url}")
+
+
+def _remove_from_pages(rel):
+    try:
+        _git("rm", "-f", rel)
+        _git("commit", "-m", "remove temp reel")
+        _git("pull", "--rebase", "--autostash", check=False)
+        _git("push")
+        print("  temporary video removed from the site")
+    except Exception as e:  # noqa: BLE001 - cleanup must never fail the post
+        print(f"  could not remove temporary video ({e}); delete {rel} by hand later")
 
 
 def _base_params(caption, track, token):
@@ -66,12 +112,15 @@ def _wait_and_publish(ig, token, container):
 
 
 def _via_video_url(ig, token, path, caption, track):
-    url = _host_temporarily(path)
-    params = _base_params(caption, track, token)
-    params["video_url"] = url
-    container = _check(requests.post(f"{GRAPH}/{ig}/media", data=params, timeout=60))["id"]
-    print(f"  container {container} (video_url method)")
-    return _wait_and_publish(ig, token, container)
+    url, rel = _publish_on_pages(path)
+    try:
+        params = _base_params(caption, track, token)
+        params["video_url"] = url
+        container = _check(requests.post(f"{GRAPH}/{ig}/media", data=params, timeout=60))["id"]
+        print(f"  container {container} (video_url method)")
+        return _wait_and_publish(ig, token, container)
+    finally:
+        _remove_from_pages(rel)
 
 
 def _via_resumable(ig, token, path, caption, track):
