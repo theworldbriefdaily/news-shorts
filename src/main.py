@@ -120,8 +120,15 @@ def run_track(name, track, settings, cands, history, now, args):
         if total <= track.get("max_duration_sec", 85) or len(script["stories"]) <= 2:
             break
         print(f"  {total:.1f}s too long, dropping last story")
+        old_n = len(script["stories"])
         script["stories"].pop()
+        # keep the spoken/written intro in sync with the new story count
+        import re
+        for k in ("narration", "caption"):
+            if isinstance(script.get("hook"), dict) and script["hook"].get(k):
+                script["hook"][k] = re.sub(rf"(?<!\d){old_n}(?!\d)", str(old_n - 1), script["hook"][k])
     print(f"  duration {total:.1f}s")
+    save_json(os.path.join(workdir, "script.json"), script)  # final version (after any dropped story)
 
     out = os.path.join(workdir, f"{name}_{day}.mp4")
     if args.preview:
