@@ -43,18 +43,27 @@ def load_history():
 
 
 # ------------------------------------------------------------------ text for posts
-def youtube_description(script, settings):
+def youtube_description(script, settings, exam=False):
     lines = [script["description"].strip(), ""]
     for i, s in enumerate(script["stories"], 1):
         lines.append(f"{i}. {s['headline']} ({s['location']})")
         if s.get("impact"):
             lines.append(f"   Asar: {s['impact']}")
+        if exam and s.get("exam_fact"):
+            lines.append(f"   Exam fact: {s['exam_fact']}")
+    q = script.get("quiz")
+    if exam and q:
+        lines += ["", f"Quiz: {q['question']}", "Jawab comment mein batao!"]
     lines += ["", f"Books, notes & sab sources: {settings['site_url']}",
               "(Link channel page par bhi hai)", "", "Sources:"]
     for s in script["stories"]:
         lines.append(f"- {s['source_name']}: {s['source_link']}")
-    lines += ["", "Ye video sirf jaankari ke liye hai, investment advice nahi.",
-              "#Shorts #WorldNews #HindiNews #Economy"]
+    if exam:
+        lines += ["", "Ye video sirf jaankari ke liye hai.",
+                  "#Shorts #CurrentAffairs #UPSC #SSC #GK #WorldNews"]
+    else:
+        lines += ["", "Ye video sirf jaankari ke liye hai, investment advice nahi.",
+                  "#Shorts #WorldNews #HindiNews #Economy"]
     return "\n".join(lines)
 
 
@@ -155,6 +164,22 @@ def run_track(name, track, settings, cands, history, now, args):
         with open(os.path.join(workdir, "post_text.txt"), "w", encoding="utf-8") as f:
             f.write(script["title"] + "\n\n" + (youtube_description(script, settings) if name == "youtube"
                                                  else instagram_caption(script, track)))
+
+    # optional: also post this track's video to the YouTube channel (own outro text: no "link in bio")
+    if (track.get("also_youtube") and track.get("publish") and not args.no_publish
+            and not args.sample and "youtube" in settings["tracks"]):
+        try:
+            from .upload import upload
+            yt_track = settings["tracks"]["youtube"]
+            variant = {**track, **track.get("youtube_variant", {})}
+            out_yt = os.path.join(workdir, f"{name}_for_youtube_{day}.mp4")
+            render.render_video(script, segs, kinds, total, audio, variant, date_label, out_yt)
+            tags = list(dict.fromkeys(script.get("tags", []) + yt_track.get("extra_tags", []) + track.get("hashtags", [])))
+            yt_id = upload(out_yt, script["title"], youtube_description(script, settings, exam=True), tags, yt_track)
+            history["youtube"]["videos"].append({"date": day, "title": script["title"], "id": yt_id, "from": name})
+        except Exception:  # the Instagram post already succeeded; never let this undo it
+            traceback.print_exc()
+            print("  extra YouTube upload failed (Instagram post is unaffected)")
 
     if not args.sample:
         for s in script["stories"]:

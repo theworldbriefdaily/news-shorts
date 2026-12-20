@@ -144,7 +144,7 @@ STYLE FIELDS:
 - quiz: one MCQ about today's stories, answerable from the video. 4 short options (max 28 chars each),
   answer_index 0-3. quiz.narration (Devanagari Hinglish) reads the question and the four options as
   "option A ..., option B ...". quiz.caption: Roman version of the question only.
-- outro.narration: max 14 words, ask to save the reel and follow for daily current affairs.
+- outro.narration: max 14 words, ask to save this video and follow/subscribe for daily current affairs (do not mention 'reel', 'Instagram' or 'link in bio').
 
 HEADLINES (index, source, title -- summary):
 {headlines}

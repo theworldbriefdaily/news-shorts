@@ -44,6 +44,12 @@
       "outro_l2": "Exam ke liye roz ka world current affairs",
       "outro_cta": "Books & PDF notes: link in bio",
       "is_ai_generated": true,
+      "also_youtube": true,
+      "youtube_variant": {
+        "outro_l1": "SUBSCRIBE KARO",
+        "outro_l2": "Roz ka world current affairs + exam quiz",
+        "outro_cta": "Notes & books: description mein link"
+      },
       "hashtags": ["currentaffairs", "upsc", "ssc", "bankexam", "gk", "worldnews", "dailyquiz", "upsc2027"]
     }
   },
