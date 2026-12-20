@@ -1,5 +1,94 @@
 [
  {
+  "date": "2026-12-20",
+  "label": "20 Dec 2026",
+  "tracks": {
+   "youtube": {
+    "title": "France Protests, Copper Shock & US Visa Rules",
+    "stories": [
+     {
+      "headline": "France Protests Over Cost Of Living",
+      "location": "Paris, France",
+      "category": "ECONOMY",
+      "impact": "Global trade sentiment aur travel par asar ho sakta hai",
+      "exam_fact": "",
+      "caption": "France mein cost of living par virodh ke baad 70,000 police tainat ki gayi hai. Kai shahron mein pabandiyan lagi hain. Europe mein aise unrest se global economy aur supply sentiment par asar pad sakta hai.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/france-deploys-70-000-police-amid-new-renewed-protests-over-cost-of-living-12487560#publisher=newsstand"
+     },
+     {
+      "headline": "Chile Suspends Anglo American Copper Mine",
+      "location": "Santiago, Chile",
+      "category": "ECONOMY",
+      "impact": "Electronics aur wiring ke daam par asar ho sakta hai",
+      "exam_fact": "",
+      "caption": "Chile mein environmental watchdog ne ek spill ke baad Anglo American ki copper mine ka kaam 10 days ke liye rok diya hai. Copper supply rukne se electronics aur wiring ki global manufacturing laagat badh sakti hai.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "headline": "US Expands Citizenship Vetting Rules",
+      "location": "Washington, United States",
+      "category": "WORLD",
+      "impact": "US immigration aur family plans par asar ho sakta hai",
+      "exam_fact": "",
+      "caption": "United States ne citizenship vetting niyam kade kiye hain. Naya form 14 se badhkar 26 pages ka hua hai, jismein relatives ke phone records maange hain. Isse Indian families ke US plans par asar pad sakta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/us-widens-vetting-for-citizenship-seeks-phone-records-of-relatives/article71836061.ece"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "Daily International Current Affairs | 20 Dec 2026",
+    "stories": [
+     {
+      "headline": "G20 Miami Summit Issues Doral Declaration",
+      "location": "Miami, United States",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "G20 was founded in 1999; India hosted the 18th summit in 2023.",
+      "caption": "Miami mein aayojit G20 summit ka final document Doral Declaration release hua hai. Isme regulatory modernisation aur innovation par zor diya gaya, lekin climate change aur global conflicts par consensus nahi ban paya.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/doral-declaration-no-consensus/article71836113.ece"
+     },
+     {
+      "headline": "Syria Nepal Demand UN Peacekeeper Probe",
+      "location": "Quneitra, Syria",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "UNDOF was established by UNSC Resolution 350 in May 1974.",
+      "caption": "Syria aur Nepal ne UN Disengagement Observer Force ke chaar Nepali peacekeepers ki maut par independent investigation ki demand ki hai. Yeh decades mein UNDOF mission ke liye sabse ghatak ghatna mani gayi hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece"
+     },
+     {
+      "headline": "Chile Suspends Copper Mine Operations",
+      "location": "Santiago, Chile",
+      "category": "CLIMATE",
+      "impact": "",
+      "exam_fact": "Chile is the world's largest producer of mined copper.",
+      "caption": "Chile ke environmental watchdog ne Anglo American copper mine ko ek spill ke baad das dinon ke liye operations rokne ka order diya hai. Yeh mine capital ke east mein sthit hai.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "quiz": {
+     "question": "Which country suspended a copper mine's operations after an environmental spill?",
+     "options": [
+      "Chile",
+      "Peru",
+      "Zambia",
+      "Australia"
+     ],
+     "answer_index": 0,
+     "narration": "Kis country ne spill ke baad ek copper mine ke operations suspend kiye? Option A Chile, option B Peru, option C Zambia, option D Australia.",
+     "caption": "Which country suspended a copper mine's operations after an environmental spill?"
+    }
+   }
+  }
+ },
+ {
   "date": "2026-12-19",
   "label": "19 Dec 2026",
   "tracks": {
