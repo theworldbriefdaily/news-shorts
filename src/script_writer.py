@@ -60,6 +60,9 @@ def schema_for(style):
     if style == "money":
         st["properties"]["impact"] = {"type": "string"}
         st["required"].append("impact")
+    elif style == "deep":
+        st["properties"]["why"] = {"type": "string"}
+        st["required"].append("why")
     else:
         st["properties"]["exam_fact"] = {"type": "string"}
         st["required"].append("exam_fact")
@@ -125,6 +128,28 @@ HEADLINES (index, source, title -- summary):
 {headlines}
 """
 
+DEEP = """You write scripts for "{brand}", a Shorts channel that explains ONE important world story
+per video, in depth, for Indian viewers: what happened, the background, and why it matters.
+
+Today's date: {date}
+
+Pick the {n} single story that is most important and most explainable (international relations, economy,
+science, technology, climate, health, space, major records). Skip crime, gossip and graphic violence.
+{rules}
+STYLE FIELDS:
+- hook.narration: max 16 words, a curious question or surprising angle about THIS story (no clickbait lies).
+- stories[0].narration: 80-100 words, structured as: what happened (from source) -> background/context
+  that is well established -> why it matters (for the world / India, using cautious words like
+  "ho sakta hai") -> one thing to watch next. Do not invent facts beyond the source.
+- stories[0].why: max 60 characters, Roman Hinglish, the one-line "why it matters".
+- NO investment advice: never say buy/sell/invest, never name stocks, funds, crypto or brokers.
+- outro.narration: max 14 words, ask viewers to follow/subscribe for one explained story every day
+  (do not mention 'reel', 'Instagram' or 'link in bio').
+
+HEADLINES (index, source, title -- summary):
+{headlines}
+"""
+
 EXAM = """You write scripts for "{brand}", an Instagram Reels page that gives Indian competitive-exam
 aspirants (UPSC, SSC, banking, state PSC) the day's most exam-relevant INTERNATIONAL current affairs.
 
@@ -173,7 +198,7 @@ def _validate(script, candidates, n, style):
     stories = [s for s in script.get("stories", [])
                if 0 <= int(s.get("source_index", -1)) < len(candidates)
                and len(s.get("narration", "")) > 20]
-    if len(stories) < max(2, n - 1):
+    if len(stories) < (1 if n == 1 else max(2, n - 1)):
         raise ValueError(f"only {len(stories)} usable stories")
     for s in stories:
         s["lat"] = max(-80.0, min(80.0, float(s["lat"])))
@@ -181,6 +206,7 @@ def _validate(script, candidates, n, style):
         s["key_fact"] = (s.get("key_fact") or "")[:12]
         s["impact"] = (s.get("impact") or "")[:70]
         s["exam_fact"] = (s.get("exam_fact") or "")[:80]
+        s["why"] = (s.get("why") or "")[:70]
         src = candidates[int(s["source_index"])]
         s["source_title"], s["source_name"], s["source_link"] = src["title"], src["source"], src["link"]
         s["key"] = src["key"]
@@ -203,7 +229,7 @@ def write_script(candidates, settings, track, date_str):
     n, style = track["stories"], track["style"]
     lines = [f"[{i}] ({c['source']}) {c['title']} -- {c['summary'][:260]}"
              for i, c in enumerate(candidates)]
-    tmpl = MONEY if style == "money" else EXAM
+    tmpl = {"money": MONEY, "deep": DEEP}.get(style, EXAM)
     prompt = tmpl.format(brand=track["brand"], date=date_str, n=n, rules=COMMON_RULES,
                          headlines="\n".join(lines))
     schema = schema_for(style)

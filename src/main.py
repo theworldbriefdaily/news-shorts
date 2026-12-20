@@ -37,18 +37,20 @@ def load_history():
     h = load_json(os.path.join(ROOT, "history.json"), {})
     if "stories" in h:  # old single-track format
         h = {"youtube": h}
-    for k in ("youtube", "instagram"):
+    for k in ("youtube", "instagram", "deepdive"):
         h.setdefault(k, {"stories": [], "videos": []})
     return h
 
 
 # ------------------------------------------------------------------ text for posts
-def youtube_description(script, settings, exam=False):
+def youtube_description(script, settings, exam=False, deep=False):
     lines = [script["description"].strip(), ""]
     for i, s in enumerate(script["stories"], 1):
         lines.append(f"{i}. {s['headline']} ({s['location']})")
         if s.get("impact"):
             lines.append(f"   Asar: {s['impact']}")
+        if deep and s.get("why"):
+            lines.append(f"   Kyun zaroori hai: {s['why']}")
         if exam and s.get("exam_fact"):
             lines.append(f"   Exam fact: {s['exam_fact']}")
     q = script.get("quiz")
@@ -58,7 +60,10 @@ def youtube_description(script, settings, exam=False):
               "(Link channel page par bhi hai)", "", "Sources:"]
     for s in script["stories"]:
         lines.append(f"- {s['source_name']}: {s['source_link']}")
-    if exam:
+    if deep:
+        lines += ["", "Ye video sirf jaankari ke liye hai, investment advice nahi.",
+                  "#Shorts #WorldNews #Explained #CurrentAffairs #HindiNews"]
+    elif exam:
         lines += ["", "Ye video sirf jaankari ke liye hai.",
                   "#Shorts #CurrentAffairs #UPSC #SSC #GK #WorldNews"]
     else:
@@ -71,6 +76,8 @@ def instagram_caption(script, track):
     lines = [script["title"].replace("#Shorts", "").strip(), ""]
     for i, s in enumerate(script["stories"], 1):
         lines.append(f"{i}. {s['headline']} ({s['location']})")
+        if s.get("why"):
+            lines.append(f"   Kyun zaroori hai: {s['why']}")
         if s.get("exam_fact"):
             lines.append(f"   Exam fact: {s['exam_fact']}")
     q = script.get("quiz")
@@ -113,9 +120,12 @@ def run_track(name, track, settings, cands, history, now, args):
         script = load_json(os.path.join(ROOT, f"sample_{track['style']}.json"), None)
     else:
         seen = {h["key"] for h in history[name]["stories"]}
+        if name == "deepdive":  # keep it distinct from today's other videos
+            seen |= {h["key"] for k in ("youtube", "instagram") for h in history[k]["stories"]
+                     if h.get("date") == day}
         fresh = [c for c in cands if c["key"] not in seen]
         print(f"  {len(fresh)} fresh candidates")
-        if len(fresh) < 3:
+        if len(fresh) < (1 if track["stories"] == 1 else 3):
             raise RuntimeError("Not enough fresh news")
         from .script_writer import write_script
         script = write_script(fresh, settings, track, now.strftime("%A, %d %B %Y"))
@@ -175,7 +185,7 @@ def run_track(name, track, settings, cands, history, now, args):
             out_yt = os.path.join(workdir, f"{name}_for_youtube_{day}.mp4")
             render.render_video(script, segs, kinds, total, audio, variant, date_label, out_yt)
             tags = list(dict.fromkeys(script.get("tags", []) + yt_track.get("extra_tags", []) + track.get("hashtags", [])))
-            yt_id = upload(out_yt, script["title"], youtube_description(script, settings, exam=True), tags, yt_track)
+            yt_id = upload(out_yt, script["title"], youtube_description(script, settings, exam=track["style"] == "exam", deep=track["style"] == "deep"), tags, yt_track)
             history["youtube"]["videos"].append({"date": day, "title": script["title"], "id": yt_id, "from": name})
         except Exception:  # the Instagram post already succeeded; never let this undo it
             traceback.print_exc()

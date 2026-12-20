@@ -1,0 +1,38 @@
+{
+ "title": "El Nino 2027 tak, France ka record garmi saal & more #Shorts",
+ "description": "Aaj ki 3 badi world news: El Nino ka asar, France mein record garmi aur Senegal navy ka rescue mission.",
+ "tags": [
+  "world news",
+  "el nino",
+  "climate",
+  "france",
+  "senegal"
+ ],
+ "hook": {
+  "narration": "एक खबर, जो आपके खाने की थाली तक पहुँच सकती है!",
+  "caption": "Ek khabar, jo aapki khane ki thali tak pahunch sakti hai!"
+ },
+ "stories": [
+  {
+   "source_index": 0,
+   "category": "CLIMATE",
+   "location": "Geneva, Switzerland",
+   "lat": 46.2,
+   "lon": 6.14,
+   "headline": "Super El Nino 2027 tak rahega",
+   "key_fact": "2027",
+   "key_fact_label": "tak El Nino",
+   "narration": "World Meteorological Organization का कहना है कि बहुत strong El Niño अगले साल तक चलेगा। मतलब extreme weather, heatwaves और बारिश में गड़बड़ी का खतरा अभी बना रहेगा।World Meteorological Organization का कहना है कि बहुत strong El Niño अगले साल तक चलेगा। मतलब extreme weather, heatwaves और बारिश में गड़बड़ी का खतरा अभी बना रहेगा।",
+   "caption": "WMO ka kehna hai ki bahut strong El Nino agle saal tak chalega. Matlab extreme weather, heatwaves aur baarish mein gadbad ka khatra abhi bana rahega.WMO ka kehna hai ki bahut strong El Nino agle saal tak chalega. Matlab extreme weather, heatwaves aur baarish mein gadbad ka khatra abhi bana rahega.",
+   "source_title": "Supersized El Nino to persist into 2027, WMO says",
+   "source_name": "Reuters",
+   "source_link": "https://example.com",
+   "key": "demo1",
+   "why": "Global food aur fuel ke daam par asar ho sakta hai"
+  }
+ ],
+ "outro": {
+  "narration": "रोज़ की world news simple Hinglish में पाने के लिए follow ज़रूर करें!",
+  "caption": "Roz ki world news simple Hinglish mein paane ke liye follow zaroor karein!"
+ }
+}

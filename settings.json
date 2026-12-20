@@ -1,12 +1,14 @@
 {
   "site_url": "https://theworldbriefdaily.github.io/news-shorts/",
   "site_title": "Planet Wise Daily - Links, Notes & Books",
-
-  "gemini_models": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"],
+  "gemini_models": [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite"
+  ],
   "voice": "hi-IN-SwaraNeural",
   "voice_rate": "+8%",
   "music_volume": 0.07,
-
   "tracks": {
     "youtube": {
       "enabled": true,
@@ -16,8 +18,16 @@
       "handle": "@planetwisedaily",
       "stories": 3,
       "max_duration_sec": 80,
-      "accent": [255, 197, 61],
-      "base": [8, 12, 28],
+      "accent": [
+        255,
+        197,
+        61
+      ],
+      "base": [
+        8,
+        12,
+        28
+      ],
       "intro_l1": "DUNIYA KI KHABAR",
       "intro_l2": "AAPKE PAISE PAR ASAR",
       "outro_l1": "SUBSCRIBE KARO",
@@ -26,7 +36,13 @@
       "privacy_status": "public",
       "category_id": "25",
       "contains_synthetic_media": false,
-      "extra_tags": ["world news", "hindi news", "economy", "business news", "news shorts"]
+      "extra_tags": [
+        "world news",
+        "hindi news",
+        "economy",
+        "business news",
+        "news shorts"
+      ]
     },
     "instagram": {
       "enabled": true,
@@ -36,8 +52,16 @@
       "handle": "@planetwisedaily",
       "stories": 4,
       "max_duration_sec": 85,
-      "accent": [34, 211, 238],
-      "base": [14, 8, 32],
+      "accent": [
+        34,
+        211,
+        238
+      ],
+      "base": [
+        14,
+        8,
+        32
+      ],
       "intro_l1": "AAJ KA",
       "intro_l2": "CURRENT AFFAIRS",
       "outro_l1": "SAVE & FOLLOW",
@@ -50,19 +74,121 @@
         "outro_l2": "Roz ka world current affairs + exam quiz",
         "outro_cta": "Notes & books: description mein link"
       },
-      "hashtags": ["currentaffairs", "upsc", "ssc", "bankexam", "gk", "worldnews", "dailyquiz", "upsc2027"]
+      "hashtags": [
+        "currentaffairs",
+        "upsc",
+        "ssc",
+        "bankexam",
+        "gk",
+        "worldnews",
+        "dailyquiz",
+        "upsc2027"
+      ]
+    },
+    "deepdive": {
+      "enabled": true,
+      "publish": true,
+      "style": "deep",
+      "brand": "PLANET WISE EXPLAINED",
+      "handle": "@planetwisedaily",
+      "stories": 1,
+      "max_duration_sec": 70,
+      "accent": [
+        255,
+        159,
+        28
+      ],
+      "base": [
+        24,
+        10,
+        10
+      ],
+      "intro_l1": "EK KHABAR",
+      "intro_l2": "GEHRAI SE",
+      "outro_l1": "FOLLOW KARO",
+      "outro_l2": "Roz ek badi khabar, poori samajh ke saath",
+      "outro_cta": "Notes & updates: link in bio",
+      "is_ai_generated": true,
+      "also_youtube": true,
+      "youtube_variant": {
+        "outro_l1": "SUBSCRIBE KARO",
+        "outro_l2": "Roz ek badi khabar, poori samajh ke saath",
+        "outro_cta": "Sources: description mein"
+      },
+      "hashtags": [
+        "worldnews",
+        "explained",
+        "currentaffairs",
+        "upsc",
+        "geopolitics",
+        "hindinews",
+        "dailynews"
+      ]
     }
   },
-
   "affiliate_disclosure": "Some links on this page are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases.",
   "affiliate_products": [
-    {"name": "Monthly Current Affairs Magazine", "url": "", "note": "Har mahine ka revision", "tracks": ["instagram"], "topics": ["*"]},
-    {"name": "Lucent's General Knowledge", "url": "", "note": "Static GK ka best base", "tracks": ["instagram"], "topics": ["*"]},
-    {"name": "Indian Economy book (for beginners)", "url": "", "note": "Economy samajhne ke liye", "tracks": ["youtube", "instagram"], "topics": ["ECONOMY", "DIPLOMACY"]},
-    {"name": "World Atlas", "url": "", "note": "Map-based questions ke liye", "tracks": ["instagram"], "topics": ["WORLD", "DIPLOMACY", "CLIMATE", "DISASTER"]},
-    {"name": "Personal finance book (beginner)", "url": "", "note": "Paise ki samajh badhane ke liye", "tracks": ["youtube"], "topics": ["*"]}
+    {
+      "name": "Monthly Current Affairs Magazine",
+      "url": "",
+      "note": "Har mahine ka revision",
+      "tracks": [
+        "instagram"
+      ],
+      "topics": [
+        "*"
+      ]
+    },
+    {
+      "name": "Lucent's General Knowledge",
+      "url": "",
+      "note": "Static GK ka best base",
+      "tracks": [
+        "instagram"
+      ],
+      "topics": [
+        "*"
+      ]
+    },
+    {
+      "name": "Indian Economy book (for beginners)",
+      "url": "",
+      "note": "Economy samajhne ke liye",
+      "tracks": [
+        "youtube",
+        "instagram"
+      ],
+      "topics": [
+        "ECONOMY",
+        "DIPLOMACY"
+      ]
+    },
+    {
+      "name": "World Atlas",
+      "url": "",
+      "note": "Map-based questions ke liye",
+      "tracks": [
+        "instagram"
+      ],
+      "topics": [
+        "WORLD",
+        "DIPLOMACY",
+        "CLIMATE",
+        "DISASTER"
+      ]
+    },
+    {
+      "name": "Personal finance book (beginner)",
+      "url": "",
+      "note": "Paise ki samajh badhane ke liye",
+      "tracks": [
+        "youtube"
+      ],
+      "topics": [
+        "*"
+      ]
+    }
   ],
-
   "feeds": [
     "https://feeds.bbci.co.uk/news/world/rss.xml",
     "https://feeds.bbci.co.uk/news/business/rss.xml",
@@ -76,4 +202,4 @@
     "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en",
     "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en"
   ]
-}
+}

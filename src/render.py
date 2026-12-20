@@ -374,6 +374,8 @@ class Renderer:
             strip = None
             if t["style"] == "money" and st.get("impact"):
                 strip = self._strip("₹  AAPKI JEB PAR ASAR", st["impact"], GOLD)
+            elif t["style"] == "deep" and st.get("why"):
+                strip = self._strip("KYUN ZAROORI HAI", st["why"], self.brand_acc)
             elif t["style"] == "exam" and st.get("exam_fact"):
                 strip = self._strip("EXAM FACT", st["exam_fact"], self.brand_acc)
             self.scene_imgs.append({
@@ -575,7 +577,8 @@ class Renderer:
     def draw_story(self, frame, d, k, lt, lat0, lon0):
         st, im = self.s["stories"][k], self.scene_imgs[k]
         a_in = ease_out((lt - 0.15) / 0.4)
-        paste(frame, im["num"], 70, 270 + (1 - a_in) * -20, a_in)
+        if self.n > 1:
+            paste(frame, im["num"], 70, 270 + (1 - a_in) * -20, a_in)
         x, y, v = project(np.array([st["lat"]]), np.array([st["lon"]]), lat0, lon0, GLOBE_R)
         if v[0] > 0.1:
             draw_pin(frame, d, GLOBE_C[0] + x[0], GLOBE_C[1] + y[0], lt, (255, 77, 77))
