@@ -139,8 +139,44 @@ def _via_resumable(ig, token, path, caption, track):
     return _wait_and_publish(ig, token, container)
 
 
+def _diagnose(ig, token):
+    """Print what Meta says about this account/token (never prints the token itself)."""
+    def get(path, **params):
+        r = requests.get(f"{GRAPH}/{path}", params={**params, "access_token": token}, timeout=30)
+        try:
+            body = r.json()
+        except ValueError:
+            body = {"raw": r.text[:200]}
+        usage = {k: v for k, v in r.headers.items() if k.lower().startswith("x-") and "usage" in k.lower()}
+        return r.status_code, body, usage
+    checks = [
+        ("account", ig, {"fields": "username,media_count,followers_count"}),
+        ("token owner", "me", {"fields": "id,name"}),
+        ("permissions", "me/permissions", {}),
+        ("token info", "debug_token", {"input_token": token}),
+    ]
+    for label, path, params in checks:
+        try:
+            code, body, usage = get(path, **params)
+            if "error" in body:
+                e = body["error"]
+                print(f"  [ig-check] {label}: HTTP {code} error {e.get('code')}/{e.get('error_subcode')}: {e.get('message')}")
+            else:
+                data = body.get("data", body)
+                if label == "permissions":
+                    data = {d["permission"]: d["status"] for d in body.get("data", [])}
+                if label == "token info":
+                    data = {k: data.get(k) for k in ("is_valid", "type", "app_id", "expires_at", "data_access_expires_at", "scopes")}
+                print(f"  [ig-check] {label}: HTTP {code} {json.dumps(data)[:600]}")
+            if usage:
+                print(f"  [ig-check] {label} usage headers: {usage}")
+        except Exception as ex:  # noqa: BLE001 - diagnostics must never break posting
+            print(f"  [ig-check] {label}: could not check ({ex})")
+
+
 def publish_reel(path, caption, track):
     ig, token = os.environ["IG_USER_ID"], os.environ["IG_PAGE_TOKEN"]
+    _diagnose(ig, token)
     try:
         return _via_video_url(ig, token, path, caption, track)
     except Exception as e:  # noqa: BLE001 - fall back to the other method
