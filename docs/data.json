@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-21",
+  "label": "21 Dec 2026",
+  "tracks": {
+   "youtube": {
+    "title": "Chips, Crude Oil Aur Copper: Jeb Par Asar?",
+    "stories": [
+     {
+      "headline": "US Senate Chip Export Restrictions",
+      "location": "Washington, United States",
+      "category": "TECH",
+      "impact": "Gadgets aur electronics ke daam par asar ho sakta hai",
+      "exam_fact": "",
+      "caption": "US Senate ne advanced AI chips ke export par 3 bills pass kiye hain. Is strict tracking rule se global chip supply prabhavit ho sakti hai, jisse electronics aur gadgets ke daam par asar pad sakta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece"
+     },
+     {
+      "headline": "Ships Struck in Hormuz Strait",
+      "location": "Strait of Hormuz, Oman",
+      "category": "ECONOMY",
+      "impact": "Crude oil aur fuel ke daam par asar pad sakta hai",
+      "exam_fact": "",
+      "caption": "Strait of Hormuz mein projectiles lagne se 2 vessels par aag ki khabar UKMTO ne di. Yeh route global oil trade ke liye key hai, jisse crude oil aur fuel ke daam par asar pad sakta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece"
+     },
+     {
+      "headline": "Chile Suspends Major Copper Mine",
+      "location": "Santiago, Chile",
+      "category": "ECONOMY",
+      "impact": "Electrical appliances ke daam par asar pad sakta hai",
+      "exam_fact": "",
+      "caption": "Chile ne river pollution ke baad Anglo American ki Los Bronces copper mine ka operation suspend kar diya hai. Copper supply baadhit hone se wires aur home appliances ki production cost badhne se aapki jeb par asar pad sakta hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2026-12-20",
   "label": "20 Dec 2026",
   "tracks": {
