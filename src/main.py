@@ -161,6 +161,7 @@ def run_track(name, track, settings, cands, history, now, args):
     print(f"  saved {out}")
 
     post_id = None
+    ig_error = None
     if track.get("publish") and not args.no_publish and not args.sample:
         if name == "youtube":
             from .upload import upload
@@ -168,7 +169,12 @@ def run_track(name, track, settings, cands, history, now, args):
             post_id = upload(out, script["title"], youtube_description(script, settings), tags, track)
         else:
             from .instagram import publish_reel
-            post_id = publish_reel(out, instagram_caption(script, track), track)
+            try:
+                post_id = publish_reel(out, instagram_caption(script, track), track)
+            except Exception as e:  # don't let an Instagram problem stop the YouTube copy below
+                traceback.print_exc()
+                ig_error = e
+                print("  Instagram post failed; still doing the YouTube upload for this video")
     else:
         print("  publishing skipped")
         with open(os.path.join(workdir, "post_text.txt"), "w", encoding="utf-8") as f:
@@ -176,6 +182,7 @@ def run_track(name, track, settings, cands, history, now, args):
                                                  else instagram_caption(script, track)))
 
     # optional: also post this track's video to the YouTube channel (own outro text: no "link in bio")
+    yt_ok = False
     if (track.get("also_youtube") and track.get("publish") and not args.no_publish
             and not args.sample and "youtube" in settings["tracks"]):
         try:
@@ -187,16 +194,20 @@ def run_track(name, track, settings, cands, history, now, args):
             tags = list(dict.fromkeys(script.get("tags", []) + yt_track.get("extra_tags", []) + track.get("hashtags", [])))
             yt_id = upload(out_yt, script["title"], youtube_description(script, settings, exam=track["style"] == "exam", deep=track["style"] == "deep"), tags, yt_track)
             history["youtube"]["videos"].append({"date": day, "title": script["title"], "id": yt_id, "from": name})
-        except Exception:  # the Instagram post already succeeded; never let this undo it
+            yt_ok = True
+        except Exception:  # never let this undo a successful Instagram post
             traceback.print_exc()
             print("  extra YouTube upload failed (Instagram post is unaffected)")
 
-    if not args.sample:
+    # remember today's stories if the video went out anywhere (so tomorrow does not repeat them)
+    if not args.sample and (ig_error is None or yt_ok):
         for s in script["stories"]:
             history[name]["stories"].append({"key": s["key"], "title": s["source_title"], "date": day})
         history[name]["videos"].append({"date": day, "title": script["title"], "id": post_id})
         history[name]["stories"] = history[name]["stories"][-400:]
         history[name]["videos"] = history[name]["videos"][-400:]
+    if ig_error is not None:
+        raise ig_error  # keep the run marked as failed so the problem stays visible
     return script, post_id
 
 
