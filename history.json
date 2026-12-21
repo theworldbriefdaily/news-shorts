@@ -120,6 +120,21 @@
         "key": "65f2f9a1baa4289f",
         "title": "Chile suspends Anglo American copper mine after toxic river spill",
         "date": "2026-12-21"
+      },
+      {
+        "key": "4986d37b690f640b",
+        "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+        "date": "2026-12-21"
+      },
+      {
+        "key": "c456de111c549550",
+        "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
+        "date": "2026-12-21"
+      },
+      {
+        "key": "b1d306ac5e2218c8",
+        "title": "US Senate passes chip export controls amid Nvidia scandal",
+        "date": "2026-12-21"
       }
     ],
     "videos": [
@@ -162,6 +177,23 @@
         "date": "2026-12-21",
         "title": "Chips, Crude Oil Aur Copper: Jeb Par Asar? #Shorts",
         "id": "z-UOcLuQTJ0"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Crude Oil, Iron Ore Aur Chip Rules: Global Market News #Shorts",
+        "id": "ymuyvj27tCI"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Daily International Current Affairs: 21 Dec 2026 #Shorts",
+        "id": "kThgl-w7b1Y",
+        "from": "instagram"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "OpenAI Ne Kyun Roka Apna Naya Model? #Shorts",
+        "id": "_8Lrx6Ef4lE",
+        "from": "deepdive"
       }
     ]
   },
@@ -261,6 +293,21 @@
         "key": "b65bb24d4a464e0b",
         "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
         "date": "2026-12-20"
+      },
+      {
+        "key": "c456de111c549550",
+        "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
+        "date": "2026-12-21"
+      },
+      {
+        "key": "960347c676fa9733",
+        "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+        "date": "2026-12-21"
+      },
+      {
+        "key": "3ddbf60d21bc2ebd",
+        "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+        "date": "2026-12-21"
       }
     ],
     "videos": [
@@ -293,11 +340,28 @@
         "date": "2026-12-20",
         "title": "Daily International Current Affairs | 20 Dec 2026 #Shorts",
         "id": "18125355161046026"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Daily International Current Affairs: 21 Dec 2026 #Shorts",
+        "id": "17903769717398850"
       }
     ]
   },
   "deepdive": {
-    "stories": [],
-    "videos": []
+    "stories": [
+      {
+        "key": "7e626f35495536d2",
+        "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+        "date": "2026-12-21"
+      }
+    ],
+    "videos": [
+      {
+        "date": "2026-12-21",
+        "title": "OpenAI Ne Kyun Roka Apna Naya Model? #Shorts",
+        "id": "17878732353639300"
+      }
+    ]
   }
 }
