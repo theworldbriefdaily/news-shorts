@@ -1,5 +1,110 @@
 [
  {
+  "date": "2026-12-22",
+  "label": "22 Dec 2026",
+  "tracks": {
+   "youtube": {
+    "title": "H-1B Visa, Oil Threat & AI Chip War",
+    "stories": [
+     {
+      "headline": "US H1B Visa Cost Hike",
+      "location": "Washington, United States",
+      "category": "ECONOMY",
+      "impact": "US IT jobs aur foreign package par asar",
+      "exam_fact": "",
+      "caption": "US mein companies ke liye H-1B workers ko hire karne ka kharch $55,000 tak ho sakta hai. Is naye wage rule ke karan Indian IT professionals ki US jobs aur foreign package par seedha asar pad sakta hai.",
+      "source_name": "India Today",
+      "source_link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOX3F4OG82VkZOZnlTb1o3ckhpanpBOXRUVTJKMzUxa0tic0IyZGJfeU5GcXlNTzNkanlQbWliZFR1LWhWbGtOVTJ0RVJzdFBqcmFpcEUyRUJ3UmRNdmNjRjBNcTFRdmpmaHNqWlFXd2t1X25URXpLZGJxakhMSU1UY0RQTEZSbUJ1SW9BV1A0MjBXWHRkeUEteWl1X21xTk8zMW9mOUhoTGIyeG5ybVNRVnJqcmtaeHBKWjgwR1JSUjlIWkFYS0pCeVpOTHN6cVlHYm9veUo1VGpzS2h1Wnhpc2h3dGNXenFuQXJFbXQ3dVZzRzFnSnhrRThuSHHSAYICQVVfeXFMTkI5bXlYRmxIMGVRQlFBaHU4SkpEd3EyS0NuVExWcTVCV0IwcnlFSDdWTEZwSmZLSXc5WUplTURXZ192TWVaYTIzUUhtR0hHcnJmT1NNaXFRREZUczJ4b085bjJGbm1SaFliNWtPamhpMlZuR2syMWNRTk43UUlYcWFyTy1TSVdPUExZVGN4cW1IbGRTSnFKMjVPSzJGdmg2SWxxc0Y0ZUpIczIzYXBSUm9zRHRKLWoyaEtKamRPNkxJX2dFWnJZYV8xdGMzLXNrWnpNVnAwZ2tOdVg0N2JyNFA5SUhnTnZDN05DaFlWVUI3cTVhOWJwV3EwTGNJX3JiaktB?oc=5"
+     },
+     {
+      "headline": "Iran Drone Strike in Kuwait",
+      "location": "Kuwait City, Kuwait",
+      "category": "WORLD",
+      "impact": "Petrol-diesel ke daam par asar ho sakta hai",
+      "exam_fact": "",
+      "caption": "Iran ne Kuwait mein US military ke air base par drone attack ka dawa kiya hai. Gulf region mein tanav badhne se crude oil supply par asar pad sakta hai, jisse petrol-diesel ke daam badh sakte hain.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-military-12496793#publisher=newsstand"
+     },
+     {
+      "headline": "US Bans AI Chips to China",
+      "location": "Beijing, China",
+      "category": "TECH",
+      "impact": "Gadgets aur tech products ke daam badh sakte hain",
+      "exam_fact": "",
+      "caption": "US House ne China ke liye advanced semiconductor aur AI chips ke export par kade pratibandh pass kiye hain. Is tech trade restriction se global electronics supply chain par asar pad sakta hai, jisse gadgets mahange ho sakte hain.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/us-congress-passes-chip-export-restrictions-amid-china-concerns-12496665#publisher=newsstand"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "Interim UN Chief & Top Global News | Daily Current Affairs",
+    "stories": [
+     {
+      "headline": "UNSC Picks Interim UN Chief",
+      "location": "New York, USA",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "UN HQ: New York | Formed: 24 Oct 1945 | Members: 193",
+      "caption": "UN Security Council ne senior official Catherine Pollard ko two months ke liye interim UN Secretary-General chuna hai. New York mein G-20 meeting ke baad yeh faisla samne aaya.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece"
+     },
+     {
+      "headline": "India Egypt Defence Partnership Talks",
+      "location": "New Delhi, India",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "Egypt Capital: Cairo | Currency: Egyptian Pound",
+      "caption": "New Delhi mein Defence Minister Rajnath Singh aur Egyptian counterpart Ashraf Salem Zaher ke beech bilateral talks huin. Dono countries ne joint defence production aur supply chain integration par charcha ki.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/national/india-egypt-explore-joint-defence-production-and-supply-chain-integration/article71842230.ece"
+     },
+     {
+      "headline": "SpaceX Launches 16th Starship Flight",
+      "location": "Texas, USA",
+      "category": "SPACE",
+      "impact": "",
+      "exam_fact": "SpaceX Founded: 2002 | Headquarters: Hawthorne, California",
+      "caption": "SpaceX ne Texas ke Starbase facility se apna 16th Starship rocket launch kiya. Is mega test flight ka main aim pad par booster ka first double-catch achieve karna tha.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/spacex-launches-16th-starship-aiming-for-1st-tower-catch-of-entire-vehicle-12496609#publisher=newsstand"
+     }
+    ],
+    "quiz": {
+     "question": "UN Security Council ne kise interim UN Chief chuna hai?",
+     "options": [
+      "Catherine Pollard",
+      "Jensen Huang",
+      "Gadi Eisenkot",
+      "Ashraf Salem Zaher"
+     ],
+     "answer_index": 0,
+     "narration": "UN Security Council ने किसे interim UN Chief चुना है? Option A Catherine Pollard, Option B Jensen Huang, Option C Gadi Eisenkot, Option D Ashraf Salem Zaher.",
+     "caption": "UN Security Council ne kise interim UN Chief chuna hai?"
+    }
+   },
+   "deepdive": {
+    "title": "US AI Chip Export Restrictions Explained",
+    "stories": [
+     {
+      "headline": "US Curbs AI Chip Exports",
+      "location": "Washington, United States",
+      "category": "TECH",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "US Congress ne China ke liye AI chip export par naye restrictions pass kiye hain. Yeh kadam haaliya Nvidia scandal ke baad uthaya gaya hai. American lawmakers ko chinta hai ki chip technology ki vaishvik race mein America apna dabdaba banaye rakhe. Naye niyamon ke mutabik companies ko chuninda chips track karni hongi aur Congress ko export par kadi oversight milegi. Isse global tech supply chains aur AI development ki raftar par bada asar pad sakta hai. Ab dekhna hoga ki China aur global chip industry is naye faisle par kya rukh apnate hain.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2026-12-21",
   "label": "21 Dec 2026",
   "tracks": {
