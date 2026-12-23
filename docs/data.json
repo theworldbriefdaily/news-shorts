@@ -3,101 +3,18 @@
   "date": "2026-12-23",
   "label": "23 Dec 2026",
   "tracks": {
-   "youtube": {
-    "title": "SpaceX Record, Hormuz Oil Alert & TV Prices",
-    "stories": [
-     {
-      "headline": "SpaceX Starship Double Catch Record",
-      "location": "Texas, United States",
-      "category": "SPACE",
-      "impact": "Tech aur internet services sasti ho sakti hain",
-      "exam_fact": "",
-      "caption": "SpaceX ne Starship Flight 16 ke dono rocket stages ko pehli baar successfully land aur catch kiya hai. Is reusable tech se satellite launches saste ho sakte hain, jisse global internet aur tech services ki cost ghat sakti hai.",
-      "source_name": "BBC News",
-      "source_link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "headline": "Strait of Hormuz Tanker Mine Incident",
-      "location": "Strait of Hormuz, Iran",
-      "category": "WORLD",
-      "impact": "Fuel aur transport kharcha badh sakta hai",
-      "exam_fact": "",
-      "caption": "Iran ki Mizan News ke anusar Strait of Hormuz mein ek oil tanker mine se takraya hai. Is vital route par tanaav se global crude oil supply prabhavit ho sakti hai, jisse India mein petrol-diesel ke prices badh sakte hain.",
-      "source_name": "Forex Factory",
-      "source_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNlpFaU1QaW5CS2pIZXNVaUt6ZmRybHpFZjdPRU0xZWdiNTZuc2R2a3dPdkYwNDd2eVJMa2staG1xWmxxNXp2S2RDaUVIRUZVM0JnNWZOUFNQUm1GOWFGTUNXV1ZKRVVJUjQzVVBsOGlhcE4tVjJsTWdaWTg1TVZINzdvUy1KZ9IBiwFBVV95cUxQV2VpTDcwTnFPRFNDYWhSOGVYNXpWYmRRSW4xU3FXTHpWY2dOSThxaUhWb3ZnVVVGX2Y5ZXNCRjdhY2pWSFFKYzRCZGF0aUFfT0JQV2FuSkNNNDhXTVlVSDAweGR5U21kYmxBQ0wzMG45WHp0Q2p3V3pja2htb2hFeGdfdTBDNEUxMVRj?oc=5"
-     },
-     {
-      "headline": "Why TV Prices Beat High Inflation",
-      "location": "London, United Kingdom",
-      "category": "ECONOMY",
-      "impact": "Smart TVs aur electronics saste mil sakte hain",
-      "exam_fact": "",
-      "caption": "BBC report ke anusar mehangai badhne ke bavajood TVs ki prices kaafi affordable bani hui hain. Better manufacturing value aur tech updates ke karan electronics market mein smart TVs khareedna Indian middle-class buyers ke liye lagataar sasta pad sakta hai.",
-      "source_name": "BBC News",
-      "source_link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "quiz": null
-   },
-   "instagram": {
-    "title": "Today's International Current Affairs for UPSC & SSC | 23 Dec 2026",
-    "stories": [
-     {
-      "headline": "SpaceX Achieves Historic Double Rocket Catch",
-      "location": "Boca Chica, USA",
-      "category": "SPACE",
-      "impact": "",
-      "exam_fact": "SpaceX Founder: Elon Musk | HQ: California, USA",
-      "caption": "SpaceX ne Starship spacecraft aur iske booster stage dono ko safaltapoorvak catch karke itihas rach diya hai. Yeh reusable orbital rockets ki disha mein ek bahut bada milestone hai.",
-      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-      "source_link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
-     },
-     {
-      "headline": "Ethiopia Demands $22.5B From Egypt Over Nile",
-      "location": "Addis Ababa, Ethiopia",
-      "category": "DIPLOMACY",
-      "impact": "",
-      "exam_fact": "Grand Ethiopian Renaissance Dam (GERD) is on Blue Nile.",
-      "caption": "Ethiopia ne Egypt se 22.5 billion dollars se adhik ke muavze ki mang ki hai. Ethiopia ka aarop hai ki Cairo ne uski 23 se adhik jal pariyojnaon mein badha dali hai.",
-      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-      "source_link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss"
-     },
-     {
-      "headline": "Arindam Bagchi Named Envoy To Sri Lanka",
-      "location": "Colombo, Sri Lanka",
-      "category": "DIPLOMACY",
-      "impact": "",
-      "exam_fact": "Capital of Sri Lanka: Sri Jayawardenepura Kotte",
-      "caption": "Videsh mantralaya ke poorv pravakta aur UN Geneva mein Bharat ke pratinidhi Arindam Bagchi ko Sri Lanka mein Bharat ka naya High Commissioner niyukt kiya gaya hai.",
-      "source_name": "World News: Latest International News & Updates | The Hindu",
-      "source_link": "https://www.thehindu.com/news/national/former-mea-spokesperson-permanent-representative-of-india-in-un-arindam-bagchi-named-next-high-commissioner-to-sri-lanka/article71846584.ece"
-     }
-    ],
-    "quiz": {
-     "question": "Which country demanded $22.5bn compensation from Egypt over Nile water projects?",
-     "options": [
-      "Ethiopia",
-      "Sudan",
-      "Kenya",
-      "Uganda"
-     ],
-     "answer_index": 0,
-     "narration": "Nile river projects पर Egypt से 22.5 billion dollars की मांग किस देश ने की है? Option A Ethiopia, Option B Sudan, Option C Kenya, या Option D Uganda?",
-     "caption": "Which country demanded $22.5bn compensation from Egypt over Nile water projects?"
-    }
-   },
    "deepdive": {
-    "title": "SpaceX Starship Booster Double Catch Explained",
+    "title": "Naseeruddin Shah vs Dhurandhar: kya hai bahas?",
     "stories": [
      {
-      "headline": "SpaceX Catches Both Starship Rocket Stages",
-      "location": "Texas, USA",
-      "category": "SPACE",
+      "headline": "Shah vs Dhurandhar: bahas",
+      "location": "Mumbai, India",
+      "category": "CULTURE",
       "impact": "",
       "exam_fact": "",
-      "caption": "SpaceX ne Flight 16 ke dauran apne Starship upper stage aur Super Heavy booster dono ko safalta se recover karke itihas bana diya hai. Yeh pehli baar hai jab rocket ke dono hisson ko catch aur land karaya gaya. Space travel mein reusability ka sapna bahut purana hai, kyunki aam taur par rockets single-use hote hain jisse launches kaafi mehangey padte hain. Is aitihasik success se future space missions aur satellite launches ki cost kaafi kam ho sakti hai, jisse India samet poori duniya ke space science programmes ko fayda ho sakta hai. Aage yeh dekhna hoga ki Starship ka commercial production kab shuru hota hai.",
-      "source_name": "India Today",
-      "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRUI1cmtpREhIaXZwaHhHSUd3SnhucmdPb2ZrUnBPcWoxanROQXdILTdlZUVNdHdUbDBUQmFnUWxGRFA4azczM1hMbW9wYUhEMGFxdVEtbU1lVU9OSXZ2U0lVRjhXSzBOajNZLU93MDM0cnhLNjhpTmltT3FBUmx3emwtQ05ONFZTMzFEQzhDZHl5cUdway1iLUNSX3RMcmZ1LWstR25hQ0JSNWVxaHQtSEJ3ZFBLZFByeVUtWWpBNk1od3dNZEI4dUJRb1NNemdt?oc=5"
+      "caption": "Ek karyakram mein Naseeruddin Shah ne kaha ki wo aisi film kabhi nahi karenge jo patriarchy ko glorify kare ya mahilaon ka mazaak udaye, chahe kitne bhi paise milein. Dhurandhar ka naam lekar unhone kaha ki aisa offer aaya, to wo offer dene wale ko ghar se nikal denge. Reports ke mutabik X par iska kaafi virodh hua. Rakesh Bedi ne poochha ki unhe ye film offer kisne ki thi, aur Sandeep Reddy Vanga aur Karan Johar ke cryptic posts ki bhi charcha hai. Kuch film associations ne unconditional apology ki maang ki hai. Doosri taraf, kai log Dhurandhar ko propaganda kehte aaye hain, jabki film ke pehle part ne 1,300 crore rupaye se zyada kamaaye. Aap kya sochte hain? Comment mein bataiye.",
+      "source_name": "India TV News / ETV Bharat / NewsBytes",
+      "source_link": "https://www.indiatvnews.com/entertainment/news/naseeruddin-shah-dhurandhar-remark-sparks-industry-backlash-rakesh-bedi-sandeep-reddy-vanga-karan-johar-share-cryptic-posts-2026-12-23-1062630"
      }
     ],
     "quiz": null
