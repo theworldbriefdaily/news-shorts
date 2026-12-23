@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-23",
+ "track": "deepdive",
+ "script": {
+  "title": "Naseeruddin Shah vs Dhurandhar: kya hai bahas? #Shorts",
+  "description": "Naseeruddin Shah ke Dhurandhar par bayaan ke baad Bollywood mein bahas: unhone kya kaha, kisne kya reaction diya, aur dono taraf ke tark.",
+  "tags": ["naseeruddin shah", "dhurandhar", "bollywood news", "ranveer singh", "aditya dhar", "film controversy", "entertainment news", "hindi news"],
+  "hook": {
+   "narration": "नसीरुद्दीन शाह के एक बयान पर Bollywood में बहस छिड़ गई है!",
+   "caption": "Naseeruddin Shah ke ek bayaan par Bollywood mein bahas chhid gayi hai!"
+  },
+  "stories": [
+   {
+    "source_index": 0,
+    "category": "CULTURE",
+    "location": "Mumbai, India",
+    "lat": 19.07,
+    "lon": 72.88,
+    "headline": "Shah vs Dhurandhar: bahas",
+    "key_fact": "",
+    "key_fact_label": "",
+    "narration": "एक कार्यक्रम में नसीरुद्दीन शाह ने कहा कि वो ऐसी फिल्म कभी नहीं करेंगे जो patriarchy को glorify करे या महिलाओं का मज़ाक उड़ाए, चाहे कितने भी पैसे मिलें। Dhurandhar का नाम लेकर उन्होंने कहा कि ऐसा ऑफर आया, तो वो ऑफर देने वाले को घर से निकाल देंगे। रिपोर्ट्स के मुताबिक X पर इसका काफी विरोध हुआ। Rakesh Bedi ने पूछा कि उन्हें ये फिल्म ऑफर किसने की थी, और Sandeep Reddy Vanga और Karan Johar के cryptic posts की भी चर्चा है। कुछ film associations ने unconditional apology की मांग की है। दूसरी तरफ, कई लोग Dhurandhar को propaganda कहते आए हैं, जबकि फिल्म के पहले part ने एक हज़ार तीन सौ करोड़ रुपये से ज़्यादा कमाए। आप क्या सोचते हैं? Comment में बताइए।",
+    "caption": "Ek karyakram mein Naseeruddin Shah ne kaha ki wo aisi film kabhi nahi karenge jo patriarchy ko glorify kare ya mahilaon ka mazaak udaye, chahe kitne bhi paise milein. Dhurandhar ka naam lekar unhone kaha ki aisa offer aaya, to wo offer dene wale ko ghar se nikal denge. Reports ke mutabik X par iska kaafi virodh hua. Rakesh Bedi ne poochha ki unhe ye film offer kisne ki thi, aur Sandeep Reddy Vanga aur Karan Johar ke cryptic posts ki bhi charcha hai. Kuch film associations ne unconditional apology ki maang ki hai. Doosri taraf, kai log Dhurandhar ko propaganda kehte aaye hain, jabki film ke pehle part ne 1,300 crore rupaye se zyada kamaaye. Aap kya sochte hain? Comment mein bataiye.",
+    "source_title": "Naseeruddin Shah's 'Dhurandhar' remark sparks industry backlash",
+    "source_name": "India TV News / ETV Bharat / NewsBytes",
+    "source_link": "https://www.indiatvnews.com/entertainment/news/naseeruddin-shah-dhurandhar-remark-sparks-industry-backlash-rakesh-bedi-sandeep-reddy-vanga-karan-johar-share-cryptic-posts-2026-12-23-1062630",
+    "key": "custom-naseer-dhurandhar-20261223",
+    "why": "Dono taraf ke tark: kalakaar ki apni raay aur industry ka virodh"
+   }
+  ],
+  "outro": {
+   "narration": "रोज़ की world news simple Hinglish में पाने के लिए follow ज़रूर करें!",
+   "caption": "Roz ki world news simple Hinglish mein paane ke liye follow zaroor karein!"
+  }
+ }
+}

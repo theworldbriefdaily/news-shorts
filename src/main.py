@@ -118,6 +118,8 @@ def run_track(name, track, settings, cands, history, now, args):
 
     if args.sample:
         script = load_json(os.path.join(ROOT, f"sample_{track['style']}.json"), None)
+    elif CUSTOM:
+        script = CUSTOM["script"]
     else:
         seen = {h["key"] for h in history[name]["stories"]}
         if name == "deepdive":  # keep it distinct from today's other videos
@@ -211,7 +213,22 @@ def run_track(name, track, settings, cands, history, now, args):
     return script, post_id
 
 
+CUSTOM = None
+
+
+def load_custom(history, day):
+    """One-off hand-written video: custom/pending.json is used only on its own date, only once."""
+    c = load_json(os.path.join(ROOT, "custom", "pending.json"), None)
+    if not c or c.get("date") != day:
+        return None
+    keys = {h["key"] for t in history.values() for h in t.get("stories", [])}
+    if any(s["key"] in keys for s in c["script"]["stories"]):
+        return None
+    return c
+
+
 def main():
+    global CUSTOM
     ap = argparse.ArgumentParser()
     ap.add_argument("--track", default="all")
     ap.add_argument("--no-publish", action="store_true")
@@ -225,8 +242,13 @@ def main():
 
     names = [n for n, t in settings["tracks"].items()
              if t.get("enabled", True) and args.track in ("all", n)]
-    cands = []
     if not args.sample:
+        CUSTOM = load_custom(history, now.strftime("%Y-%m-%d"))
+    if CUSTOM:
+        print("Custom one-off video found: only the", CUSTOM["track"], "track will run")
+        names = [CUSTOM["track"]]
+    cands = []
+    if not args.sample and not CUSTOM:
         print("Fetching news")
         cands = news.get_candidates(settings["feeds"], [], limit=60)
         print(f"  {len(cands)} candidates")
