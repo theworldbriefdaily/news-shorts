@@ -1,5 +1,120 @@
 [
  {
+  "date": "2026-12-24",
+  "label": "24 Dec 2026",
+  "tracks": {
+   "youtube": {
+    "title": "Global Market & Trade Updates Ko Samjho",
+    "stories": [
+     {
+      "headline": "US China Trade Truce Extended",
+      "location": "Washington, USA",
+      "category": "ECONOMY",
+      "impact": "Global supply chain stable rehne se imported goods saste ho sakte hain",
+      "exam_fact": "",
+      "caption": "US aur China ne apne trade truce ko 6 months ke liye extend karne ka faisla kiya hai. Is deal ke aage badhne se global supply chain stable reh sakti hai, jiska asar India ke imports aur market prices par pad sakta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece"
+     },
+     {
+      "headline": "Chile Closes Major Copper Mine",
+      "location": "Santiago, Chile",
+      "category": "ECONOMY",
+      "impact": "Copper ki supply kam hone se electronics aur wiring ke daam badh sakte",
+      "exam_fact": "",
+      "caption": "Chile ne environmental crisis ki wajah se ek major copper mine ko band kar diya hai. Copper global manufacturing ke liye bohot zaroori hai, isiliye iske production rukne se electronics aur electrical items ki manufacturing cost par asar pad sakta hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss"
+     },
+     {
+      "headline": "US Core Inflation Hits High",
+      "location": "Washington, USA",
+      "category": "ECONOMY",
+      "impact": "US inflation badhne se global interest rates aur import costs par asar",
+      "exam_fact": "",
+      "caption": "US mein core inflation teen saal ke high par pahunch gayi hai, halanki gasoline prices ne monthly PCE inflation ko thoda temper kiya hai. US ki monetary policy mein badlav aane se global markets aur Indian financial sector par bhi asar pad sakta hai.",
+      "source_name": "Reuters",
+      "source_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "International Current Affairs: US-China Trade Truce & More",
+    "stories": [
+     {
+      "headline": "US, China Extend Trade Truce",
+      "location": "Washington, USA",
+      "category": "ECONOMY",
+      "impact": "",
+      "exam_fact": "US Trade Representative: Jamieson Greer | US Treasury Sec: Scott Bessent",
+      "caption": "US, China extend trade truce by 6 months until July 10, 2027.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece"
+     },
+     {
+      "headline": "Catherine Pollard Leads UN",
+      "location": "New York, USA",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "UN Headquarters: New York | Founded: 1945",
+      "caption": "Catherine Pollard becomes first woman to lead UN on interim basis.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss"
+     },
+     {
+      "headline": "Sam Altman Seeks AI Oversight",
+      "location": "San Francisco, USA",
+      "category": "TECH",
+      "impact": "",
+      "exam_fact": "OpenAI HQ: San Francisco | CEO: Sam Altman",
+      "caption": "Sam Altman wants US oversight of AI systems to prevent harm.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/openais-sam-altman-wants-us-oversight-of-ai-systems-to-prevent-catastrophic-harm-12506457#publisher=newsstand"
+     },
+     {
+      "headline": "Canada Targets Overstayers",
+      "location": "Ottawa, Canada",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "Canada Capital: Ottawa | Currency: Canadian Dollar",
+      "caption": "Canada immigration crackdown puts 11,000 Indians on exit list.",
+      "source_name": "The Times of India",
+      "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMDNacXpQV0poc0xWeFRpZjR1dUtIZUhmc2dHcDM3emZ4NVhpaVpCZ2NUTTF5QXllbkluYjNzdEtWaUh5R2FFdzB0NGt4TV8zNl9NX3RCWDhuY1ZFWmVzd2tFLUU3YTBxUm02emR1Q2xxY1A0bWMwSEd1eWtObC0zWFlMNmc0SjhQTGV0c2d3ZWpUWFJUN3Z2Z2tyQVJDT0Y2ajdrdERWb0djUVdQM016VnlFVDVTbXVnZUh0bnR1N3VkVmJ0SnlBbjh3SGlWN3QyWXVfeWdFVDk?oc=5"
+     }
+    ],
+    "quiz": {
+     "question": "Who became the first woman to lead the UN on an interim basis?",
+     "options": [
+      "Catherine Pollard",
+      "Lianys Torres Rivera",
+      "Anita Anand",
+      "Maggie Eileen"
+     ],
+     "answer_index": 0,
+     "narration": "Option A Catherine Pollard, option B Lianys Torres Rivera, option C Anita Anand, option D Maggie Eileen.",
+     "caption": "Who became the first woman to lead the UN on an interim basis?"
+    }
+   },
+   "deepdive": {
+    "title": "US Aur China Ke Beech Trade Truce Extension",
+    "stories": [
+     {
+      "headline": "US, China Extend Trade Truce",
+      "location": "Washington, USA",
+      "category": "ECONOMY",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "US aur China ne apne trade truce ko six months ke liye extend karne ka faisla kiya hai. Yeh kadam tab uthaya gaya hai jab US President Donald Trump dwara naye chip restrictions lagane par vichar kiya ja raha hai, jiska Beijing dwara virodh kiya gaya hai. Is agreement ke baad global markets mein stability aane ki umeed ki ja rahi hai, aur ho sakta hai ki aane wale dino mein dono deshon ke beech tensions kuch kam hon. Agle kuch mahino mein yeh dekhna hoga ki kya naye tariffs par koi permanent solution nikalta hai ya nahi.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2026-12-23",
   "label": "23 Dec 2026",
   "tracks": {
