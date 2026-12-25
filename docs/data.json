@@ -1,5 +1,120 @@
 [
  {
+  "date": "2026-12-25",
+  "label": "25 Dec 2026",
+  "tracks": {
+   "youtube": {
+    "title": "US GCC Jobs Review Aur Hormuz Oil Tension!",
+    "stories": [
+     {
+      "headline": "US Reviews Offshore Jobs Policy",
+      "location": "Washington, United States",
+      "category": "ECONOMY",
+      "impact": "Indian GCC jobs aur salary par asar pad sakta hai",
+      "exam_fact": "",
+      "caption": "US mein Trump ne GCCs ke zariye jobs ki offshoring review karne ka order diya. Labour Department American jobs bahar bhejna band karna chahta hai, jisse Indian GCC sector ki jobs par asar pad sakta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/article71855421.ece"
+     },
+     {
+      "headline": "Tension Near Strait Of Hormuz",
+      "location": "Strait of Hormuz, Iran",
+      "category": "WORLD",
+      "impact": "Petrol-diesel aur inflation par asar pad sakta hai",
+      "exam_fact": "",
+      "caption": "Iran ka dawa hai ki Strait of Hormuz mein do dino mein 14 tankers mines se takraye, jise US ne false bataya. Is oil route mein tanav badhne se Bharat mein petrol diesel ke daam badh sakte hain.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+     },
+     {
+      "headline": "Trump To Sign Chip Bill",
+      "location": "Beijing, China",
+      "category": "TECH",
+      "impact": "Electronics aur gadgets mehenge ho sakte hain",
+      "exam_fact": "",
+      "caption": "Trump ne China ko chip exports rokne wale bill par sign karne ki baat kahi, aur chetwani di ki isse trade war aur stock prices gir sakte hain. Global tech trade prabhavit hone se electronics mehenge ho sakte hain.",
+      "source_name": "The Times of India",
+      "source_link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYzVPMkpCaENVVWdVZkZRUlQwaEp2V3F1eVZpbWlzZldZRG80QUoxNG5BOEhHemxQWExtRExwal9UalNmRnBHTkRaRmpqSTlFaDZQRl9yUnZqZnVLQ2U2OEY1N0w0ZXZMcTMxbUFFWWYzSzFWTC1WaVFpWUpsNFdHalM5aEpvVGQ2X3RlYkJvbl9sZGlWT3dIUmdvVEhKUHp3SzIzRUdUcDEtbHNkX3Z2dV95eFFrWmlwVFlMdjh3bmFTeVNjV3I1N3EyaWliT3FhdWMtcENVa1RTYVRtbGpkRW9jc01wVkVuUkxtd0FSNA?oc=5"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "25 Dec 2026: Top International Current Affairs",
+    "stories": [
+     {
+      "headline": "Bangladesh China Fighter Jet Deal",
+      "location": "Dhaka, Bangladesh",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "Bangladesh Capital: Dhaka | Currency: Taka",
+      "caption": "Bangladesh Air Force ne China ki state-owned company ke saath 20 J-10CE fighter jets khareedne ke liye ek $2.3 billion ki major defense deal sign ki hai.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/bangladesh-signs-2-3-billion-deal-to-acquire-20-chinese-j-10ce-fighter-jets-12510486#publisher=newsstand"
+     },
+     {
+      "headline": "Tripoli Airport Reopens After 12 Years",
+      "location": "Tripoli, Libya",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "Libya Capital: Tripoli | Currency: Libyan Dinar",
+      "caption": "Libya ke Prime Minister Dbeibah ne 12 saal ke closure ke baad Tripoli International Airport ke Terminal 1 ko wapas khol diya hai aur second terminal ka kaam jald shuru hoga.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss"
+     },
+     {
+      "headline": "ISS Astronauts Conduct Urgent Spacewalk",
+      "location": "International Space Station",
+      "category": "SPACE",
+      "impact": "",
+      "exam_fact": "ISS First Module Launched: 1998",
+      "caption": "US aur Canadian astronauts ne International Space Station par ek spacewalk ki hai taaki do cooling systems mein se ek ke faulty pump ko replace kiya ja sake.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss"
+     },
+     {
+      "headline": "Severe Flooding Hits Kinshasa",
+      "location": "Kinshasa, DRC",
+      "category": "DISASTER",
+      "impact": "",
+      "exam_fact": "DR Congo Capital: Kinshasa | Currency: Congolese Franc",
+      "caption": "Congo ki capital Kinshasa mein heavy flooding ke karan kam se kam 115 logon ki death hui hai aur report ke mutabiq 5,600 households isse affect hue hain.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece"
+     }
+    ],
+    "quiz": {
+     "question": "Kinshasa kis desh ki rajdhani hai jahan severe flooding hui hai?",
+     "options": [
+      "Democratic Republic of Congo",
+      "Libya",
+      "Ethiopia",
+      "Sudan"
+     ],
+     "answer_index": 0,
+     "narration": "Kinshasa kis desh ki rajdhani hai jahan severe flooding hui hai? Option A Democratic Republic of Congo, option B Libya, option C Ethiopia, ya option D Sudan?",
+     "caption": "Kinshasa kis desh ki rajdhani hai jahan severe flooding hui hai?"
+    }
+   },
+   "deepdive": {
+    "title": "US EB-5 Green Card Rule Change: Cost Badhakar $1.25M Ki",
+    "stories": [
+     {
+      "headline": "US Hikes EB5 Green Card Cost",
+      "location": "Washington, United States",
+      "category": "ECONOMY",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "US ne investor-linked EB-5 green card ke liye minimum investment amount badhakar $1.25 million kar di hai. Isme $200,000 ka izafa hua hai, jo non-priority sector ke investments par laagu hoga. Background yeh hai ki EB-5 program videshi nagrikon ko business investment ke zariye US me permanent residency pane ka rasta deta hai. Is hike se Indian applicants par bada asar pad sakta hai, jahan logon ke liye qualification cost kaafi badh jayegi. Aage dekhna hoga ki 2027 me is rule ke laagu hone se pehle applications me kitni tezi aati hai.",
+      "source_name": "The Times of India",
+      "source_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMjhicmdBWDEzc2pXYXBzbU9BVGN5dWlDVHNvVVFpS0pGajFLckI4RlBhWXdMRXJTQ3hmVnlvUjhSdGtsTWpYY3NBMHNSeWdLaFBEMVc4Y3BSa2FXWnE4Qkh0NzVEM1FqLUR6WVlhQThMcDVXWFhZSzBHNHBSOHY3U1ZoTnhzSE5DdUpiXy10MW5nc1FFS01NYlVJS2xqVnJ3OHpQX0NmejAwUkItUUdUbHpPYk1BMWloYURhVlU3d0tyeWZKYUVleDI1NmU0Vi0yZGJyQjdKS2toSjEtWXh4Q0hhNU15aE1RNkZlNHhzWU8wX3dTMFlILWtqQdIBgAJBVV95cUxPY2sxcUhHdlk0M1lpWE9ieEJUTTRZd2cycmNiQnJ2dzAwVWhiS1RleTlZTVA3d2xOalVvNFFHZG43ZUoxNFJPeThmY1B3QVozLTEwLVZ1ZDRNT052MVdSZjNBV3FwaFNHY05GOGdMZ2lXRGhmWklwRnY0X0txX3pFTi14WEl0UjlCTlVKRlNhY0hKMjVGMk1SdHdINlZ4NVk3ZE5nSVB1dEt2VzIxWmlVOHhfSXVRQlJtSVlXMmVjZDcxUzdqclFfMUNDS3Z1emhiNGNjcGhGdjY0U2d4Rm5FMzZpOWhWeDNpazVCaFcybklPS0tXdjNra3dEdGwzMVRK?oc=5"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2026-12-24",
   "label": "24 Dec 2026",
   "tracks": {
