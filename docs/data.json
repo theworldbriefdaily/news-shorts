@@ -1,5 +1,110 @@
 [
  {
+  "date": "2026-12-26",
+  "label": "26 Dec 2026",
+  "tracks": {
+   "youtube": {
+    "title": "Global News: Hormuz Oil Tankers, Kyiv Strikes & US Storms",
+    "stories": [
+     {
+      "headline": "2 Oil Tankers Explode In Hormuz",
+      "location": "Strait of Hormuz, Iran",
+      "category": "ECONOMY",
+      "impact": "Petrol aur diesel ke daam badh sakte hain",
+      "exam_fact": "",
+      "caption": "Strait of Hormuz mein 2 oil tankers mein explosion hua hai. Global oil supply ke liye yeh route bahut aham hai. Tension badhne se crude oil mehanga ho sakta hai, jisse petrol, diesel aur shipping costs badh sakte hain.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/iran-claims-2-more-oil-tankers-explode-in-strait-of-hormuz-12513534#publisher=newsstand"
+     },
+     {
+      "headline": "Missiles Hit Kyiv Infrastructure Facility",
+      "location": "Kyiv, Ukraine",
+      "category": "WORLD",
+      "impact": "Global supply chain par asar pad sakta hai",
+      "exam_fact": "",
+      "caption": "48-hour Christmas ceasefire khatam hote hi Kyiv mein ballistic missile attack hua hai, jisse infrastructure facility ko nuksan pahuncha. Europe mein conflict lamba kheenche se global supply chain aur commodity prices prabhavit ho sakti hain.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+     },
+     {
+      "headline": "US Storms Disrupt Flights Freight",
+      "location": "Washington, United States",
+      "category": "DISASTER",
+      "impact": "Global travel aur cargo logistics delay ho sakte hain",
+      "exam_fact": "",
+      "caption": "US mein bhaari storm ke kaaran 2,700 se zyada flights delay hui hain aur 400 cancel ho chuki hain. Festive season mein air travel aur cargo operations baadhit hone se global trade aur logistics shipments delay ho sakte hain.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "International Current Affairs 26 Dec 2026",
+    "stories": [
+     {
+      "headline": "India Nepal Relations Take New Leap",
+      "location": "Kathmandu, Nepal",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "Nepal Capital: Kathmandu | Currency: Nepalese Rupee",
+      "caption": "Prime Minister Modi ne Nepal ke Prime Minister Balendra Shah se phone par baat ki. Dono netaon ne India aur Nepal ke bilateral ties ko nayi unchaiyon par le jane ka commitment jataya.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece"
+     },
+     {
+      "headline": "Deadly Floods Hit DR Congo Capital",
+      "location": "Kinshasa, DR Congo",
+      "category": "DISASTER",
+      "impact": "",
+      "exam_fact": "DR Congo Capital: Kinshasa | Major River: Congo River",
+      "caption": "Democratic Republic of Congo ke capital Kinshasa mein torrential rains ke baad severe floods aaye. Rivers overflow hone aur buildings collapse hone se kam se kam 115 logon ki death ho gayi.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece"
+     },
+     {
+      "headline": "Oil Tankers Explode Near Hormuz Strait",
+      "location": "Strait of Hormuz, Iran",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "Strait of Hormuz connects Persian Gulf and Gulf of Oman",
+      "caption": "Iran ke IRGC ne claim kiya ki Strait of Hormuz ke paas mines se 2 oil tankers mein aag lag gayi. US-Iran tension ke beech maritime trade par gehra asar pada hai.",
+      "source_name": "The Indian Express",
+      "source_link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbmdFT2k4UldvTUFoeFN5UkVVcXRMMWhGbk5pcVVtMi1QX2RXZnVvS2xRNHNxWUxYeEs3ZDdYTlM2STU5Y183cFRjWE5TVHI3M3VBaGpCbTJIenliUXBQdm9mbk01c2YzbDh3UUY2SkRsdHV6aGFEWlVfWnFTSl93NTJZRHdURUxzektNREpPMENBNW4wYkJ5Yi03REY4N09zcFhKQzJzcUJLVkthbWhfQlNDcWR0UHJBcXJmTnBaYVBoYkh3bFU0c2FvaHZsb3B2RmpYWjFVVEgxbzJGcEs4blZuYi1tckdCWFR3NHUxYXN2MWfSAfoBQVVfeXFMT1pBZ2ZlS3I4WVBKS1NaSm1jY3J0b1NjMjhPdTRTcUpwSkQxSUNjYjc0ekVLSGZLTEcxWUh3TzV2QmltSjBISGR3akladHVKMGhBNEJtdnR2NENKUnVYMXNKR2tMS1dkTGRfeGtYU2xaT2lsSWd4cWlJUmkxVHM2TG90blZpbFVjSG9IMGg2TzRzREp5Y0hDSG5lQm93RkN5NUJlNkdHdHl4U3BYNzdfb0VkeXozTUg1MzlWWDk1cGlUM1VOUlNXYXpqQTBCNXBVNzdWcTlidmlBZTlsM0ZUUnIwaVkzNzVBOTk4UjNzMDloYjM0YXNDRjVYZw?oc=5"
+     }
+    ],
+    "quiz": {
+     "question": "Strait of Hormuz Persian Gulf ko kis Gulf se joodta hai?",
+     "options": [
+      "Gulf of Oman",
+      "Red Sea",
+      "Gulf of Aden",
+      "Persian Sea"
+     ],
+     "answer_index": 0,
+     "narration": "Strait of Hormuz Persian Gulf को किस gulf से जोड़ता है? Option A Gulf of Oman, Option B Red Sea, Option C Gulf of Aden, Option D Persian Sea.",
+     "caption": "Strait of Hormuz Persian Gulf ko kis gulf se joodta hai?"
+    }
+   },
+   "deepdive": {
+    "title": "Sheikh Hasina Return Plan Sparks Tension in Bangladesh",
+    "stories": [
+     {
+      "headline": "Sheikh Hasina Plans Bangladesh Return",
+      "location": "Dhaka, Bangladesh",
+      "category": "POLITICS",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "Awami League ke mutabiq, 79-year-old Sheikh Hasina 28 December 2026 ko India-Bangladesh border ke Benapole land port se Bangladesh wapas laut sakti hain. Sheikh Hasina par death sentence ke bawajood is return plan ki wajah se Bangladesh mein tension kafi badh gayi hai. Stithi ko dekhte hue Awami League ne 26 aur 27 December ko 2-day nationwide lockdown ka elaan kiya hai, jisse security agencies alert par hain. Yeh political development South Asia ki geopolitics aur regional stability ke lihaz se kafi critical sabit ho sakta hai. Ab dekhna yeh hoga ki December 28 ko border par kya hota hai.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/bangladesh-tightens-security-ahead-of-ousted-pm-hasinas-new-return-date-12513495#publisher=newsstand"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2026-12-25",
   "label": "25 Dec 2026",
   "tracks": {
