@@ -162,8 +162,26 @@ def _load_land_points(step=2.0):
         return np.load(cache)
     if not os.path.exists(LAND_PATH):
         return None
-    with open(LAND_PATH) as f:
-        gj = json.load(f)
+    gj = None
+    for attempt in range(2):  # a bad/partial download must never stop the videos
+        try:
+            with open(LAND_PATH, encoding="utf-8") as f:
+                gj = json.load(f)
+            break
+        except (ValueError, OSError):
+            if attempt == 0:
+                try:
+                    import requests
+                    r = requests.get("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson", timeout=60)
+                    r.raise_for_status()
+                    json.loads(r.text)
+                    with open(LAND_PATH, "w", encoding="utf-8") as f:
+                        f.write(r.text)
+                    continue
+                except Exception:  # noqa: BLE001
+                    pass
+            print("  land map unusable; drawing the globe without land dots")
+            return None
     lons = np.arange(-180 + step / 2, 180, step)
     lats = np.arange(-60 + step / 2, 84, step)
     LO, LA = np.meshgrid(lons, lats)
