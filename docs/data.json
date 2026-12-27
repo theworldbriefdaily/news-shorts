@@ -1,5 +1,110 @@
 [
  {
+  "date": "2026-12-27",
+  "label": "27 Dec 2026",
+  "tracks": {
+   "youtube": {
+    "title": "World News Today: Crude Oil, AI Chips & Global Market Impact",
+    "stories": [
+     {
+      "headline": "Oil Tanker Blaze In Strait Of Hormuz",
+      "location": "Strait of Hormuz",
+      "category": "WORLD",
+      "impact": "Petrol aur diesel ke daam badh sakte hain",
+      "exam_fact": "",
+      "caption": "Strait of Hormuz mein ek oil tanker naval mine se takraakar haadse ka shikaar ho gaya. Yeh ilaaka global oil transport ke liye behad aham hai, jisse global crude oil expensive ho sakta hai aur India mein petrol-diesel ke prices par asar pad sakta hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+     },
+     {
+      "headline": "US Tightens AI Chip Export Controls",
+      "location": "Washington, United States",
+      "category": "TECH",
+      "impact": "Gadgets aur tech services mehangae ho sakte hain",
+      "exam_fact": "",
+      "caption": "US administration China ko AI chips ki supply rokne ke liye sakht export rules wala bill sign karne ja rahi hai. Isse global tech supply chain prabhavit ho sakti hai aur gadgets tatha AI services mahange hone ka khatra badh sakta hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss"
+     },
+     {
+      "headline": "UK Boxing Day Sales Drop Significantly",
+      "location": "London, United Kingdom",
+      "category": "ECONOMY",
+      "impact": "IT aur export jobs par asar pad sakta hai",
+      "exam_fact": "",
+      "caption": "UK mein Boxing Day sales ke dauraan retail footfall pichhle saal ke muqaable 11% gir gaya hai. Western markets mein shopping kam hone ka asar IT services aur export companies ke business par dikh sakta hai, jisse Indian job market prabhavit ho sakti hai.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "International Current Affairs 27 Dec 2026",
+    "stories": [
+     {
+      "headline": "First Female UN Secretary General Named",
+      "location": "New York, USA",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "UN HQ: New York, USA | Founded: 24 Oct 1945",
+      "caption": "UN ne 2027 ki shuruat ke liye apni pehli female Secretary-General ko appoint kiya hai. Halanki yah appointment temporary basis par sirf 2 months ke liye kiya gaya hai.",
+      "source_name": "NPR Topics: World",
+      "source_link": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027"
+     },
+     {
+      "headline": "Lula Returns To Davos After 20 Years",
+      "location": "Davos, Switzerland",
+      "category": "ECONOMY",
+      "impact": "",
+      "exam_fact": "WEF HQ: Cologny, Switzerland | Founded: 1971",
+      "caption": "Brazil ke President Lula da Silva 20 years ke baad Davos mein World Economic Forum attend karenge. Unka main focus multilateralism ko push karna aur global economic issues par baat karna hoga.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism/article71860184.ece"
+     },
+     {
+      "headline": "Paraguay Evacuation Ahead Of El Nino Flooding",
+      "location": "Paraguay",
+      "category": "CLIMATE",
+      "impact": "",
+      "exam_fact": "Paraguay Capital: Asuncion | Currency: Guarani",
+      "caption": "Paraguay ne anticipated El Nino flooding ke dar se ek town ka voluntary evacuation announce kiya hai. Powerful El Nino continuous Latin America mein extreme weather aur heavy floods create kar raha hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+     }
+    ],
+    "quiz": {
+     "question": "Which organization avoided institutional breakdown through a diplomatic compromise in Vienna?",
+     "options": [
+      "A) UN",
+      "B) OSCE",
+      "C) WEF",
+      "D) NATO"
+     ],
+     "answer_index": 1,
+     "narration": "Vienna में diplomatic compromise से किस organization ने breakdown avoid किया? Option A UN, option B OSCE, option C WEF, option D NATO.",
+     "caption": "Vienna mein diplomatic compromise se kis organization ne breakdown avoid kiya?"
+    }
+   },
+   "deepdive": {
+    "title": "Indian Banks Hit By Cyberattacks",
+    "stories": [
+     {
+      "headline": "Indian Banks Face Cyberattacks",
+      "location": "India",
+      "category": "TECH",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "Kya aapka bank account safe hai? India ke kai pramukh banks par fresh cyberattacks ki khabar samne aayi hai. BoI, CSB Bank aur SBI samet aath Indian banks mein security breaches darj kiye gaye hain. Digital banking badhne ke saath hacking targets bhi badh rahe hain. Cyber attacks se customer data aur financial security par direct asar pad sakta hai. Isiliye online banking istemaal karte samay extra careful rehna zaroori hai. Aapko apne passwords update rakhne chahiye aur unverified links se bachna chahiye.",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDNlMnliMHZ0NWtvTnpGczEtcTd3dU1EMVd2NFc3dU9VMUhjSmdoZmZDRjVLbTBLSmxsellNT2FJQm9RNWcyZnZXSXJqM09Qa2lIdlltSk1EMC1NcHZLamo0WU1FQzZuUThLR1UtX3QzYUlYUGVMa0RRb254aFlXZkRWTWRxeEV3c1NGLUQ3V1J1ZG1zQi1IQXpjMTNkZDBTSFF4akU4WmsweHBnZF9QN0xZZkN0MnlmVnBmcjVURmV5dUE5bmk1WEplTTdBS0HSAdQBQVVfeXFMT19XM1pvanI2eFBjaGZFbWhGd3Z1a2E1VzRyNlFKZ2U1cktzR0FfVWlMS2d4SVJHYXZGRzZ0MHZhRHd3SklsTHQzLVBsakJLN2xUNXdubGNOb1IzelozNDRXUlJRNWV5WUpqcWhvUmdEZDNOUGNKX2RhVDdBNkViWmRKOENCd1NRNjJuYWxfUXpoRWk1anNIX1RpNGd1ZnlPYV9SNk1qZXdLbmxSOF9yOEZ4Z0htMkFjeXVNSlRWOEprSG5Na3QtN3BKLVhsajRHWk5xNVc?oc=5"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2026-12-26",
   "label": "26 Dec 2026",
   "tracks": {
