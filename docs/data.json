@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-29",
+  "label": "29 Dec 2026",
+  "tracks": {
+   "deepdive": {
+    "title": "Sheikh Hasina border par roki gayin: ab aage kya?",
+    "stories": [
+     {
+      "headline": "Hasina border par roki gayin",
+      "location": "Petrapole, India-Bangladesh border",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "Somvar 28 December ko Bangladesh ki purv PM Sheikh Hasina Delhi se Kolkata pahunchin aur phir Petrapole border aayin. Reports ke mutabik Bangladesh ki taraf ka gate band raha aur wo andar nahi ja sakin. Unhone kaha ki wo agle mahine phir koshish karengi.",
+      "source_name": "The Daily Star / Reuters / The Week",
+      "source_link": "https://www.thedailystar.net/news/news/bangladeshs-ousted-pm-hasina-arrives-border-reuters-4371681"
+     },
+     {
+      "headline": "Maut ki saza aur extradition",
+      "location": "Dhaka, Bangladesh",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "2024 mein satta jaane ke baad wo Bharat aa gayi thin. Bangladesh ke tribunal ne unhe gairmaujoodgi mein maut ki saza sunayi hai, jise wo kangaroo court kehti hain. Dhaka extradition chahta hai, jabki Bharat kehta hai ki unki swaichhik wapsi aur extradition alag mamle hain.",
+      "source_name": "Al Jazeera / The Week",
+      "source_link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+     },
+     {
+      "headline": "Hinsa aur agla sawaal",
+      "location": "Bangladesh",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "Is beech Bangladesh mein kai jagah hinsa ki khabrein hain. Reports ke mutabik kai log maare gaye, jinmein ek police adhikari bhi tha, aur aankde alag-alag hain. Awami League par ban hai, aur Hasina ki maangon mein use hatana bhi hai. Aapke hisaab se aage kya hona chahiye?",
+      "source_name": "Al Jazeera / The Week / Daily Jagran",
+      "source_link": "https://www.theweek.in/news/world/2026/12/28/sheikh-hasina-bangladesh-return-crisis.html"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2026-12-28",
   "label": "28 Dec 2026",
   "tracks": {
