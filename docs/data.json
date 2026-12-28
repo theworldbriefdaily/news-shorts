@@ -1,5 +1,110 @@
 [
  {
+  "date": "2026-12-28",
+  "label": "28 Dec 2026",
+  "tracks": {
+   "youtube": {
+    "title": "World News & Your Money: US Fed, Iran Budget, Bangladesh Trade",
+    "stories": [
+     {
+      "headline": "Trump Slams US Fed Rate Hikes",
+      "location": "Washington, D.C., United States",
+      "category": "ECONOMY",
+      "impact": "Rupee value aur market cash flow par asar",
+      "exam_fact": "",
+      "caption": "Donald Trump ne US Fed ko America ka sabse bada enemy bataya hai. Fed ne persistent inflation ke karan rates badhakar 4.25% kar diye hain. High US interest rates se Rupee strength aur global markets par asar pad sakta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece"
+     },
+     {
+      "headline": "Iran Hikes Defense Budget",
+      "location": "Tehran, Iran",
+      "category": "ECONOMY",
+      "impact": "Petrol aur diesel ke daam par asar",
+      "exam_fact": "",
+      "caption": "Iran ne severe economic strains ke bawajood apne military expansion ke liye budget mein 13% hike ka plan banaya hai. Middle East tension se crude oil prices mein tezi aa sakti hai, jiska asar India mein petrol-diesel daam par pad sakta hai.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/iran-plans-13-budget-increase-for-military-expansion-despite-economic-strains-12519032#publisher=newsstand"
+     },
+     {
+      "headline": "Bangladesh Border Unrest Risks Trade",
+      "location": "Benapole, Bangladesh",
+      "category": "DIPLOMACY",
+      "impact": "India-Bangladesh border trade par asar",
+      "exam_fact": "",
+      "caption": "Sheikh Hasina ki Benapole land port ke raste Bangladesh wapsi ki announcement ke baad hinsa bhadak uthi hai. India-Bangladesh border point par unrest se dono deshon ke beech cross-border trade aur supply chain par asar pad sakta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/bangladesh-sends-fresh-request-for-hasinas-extradition/article71863146.ece"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "Daily International Current Affairs 28 Dec 2026",
+    "stories": [
+     {
+      "headline": "Radomir Saicic Wins Serbia Presidential Polls",
+      "location": "Belgrade, Serbia",
+      "category": "POLITICS",
+      "impact": "",
+      "exam_fact": "Serbia Capital: Belgrade | Currency: Serbian Dinar",
+      "caption": "Serbia mein student-led movement ke candidate Radomir Saicic ne presidential election jeet liya hai. Chemistry professor Saicic ne preliminary data ke mutabiq around 83.7% votes hasil kiye hain.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "headline": "Astronauts Complete ISS Pump Spacewalk",
+      "location": "Houston, United States",
+      "category": "SPACE",
+      "impact": "",
+      "exam_fact": "ISS launched: 1998 | Orbit altitude: ~400 km in LEO",
+      "caption": "Astronauts Anil Menon aur Joshua Kutryk ne International Space Station par six-hour lambi spacewalk poori ki. Dono astronauts ne ISS par ek faulty pump ko theek karne ke liye several hours spend kiye.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "headline": "Congo Ebola Cases Surpass Fourteen Thousand",
+      "location": "Kinshasa, DR Congo",
+      "category": "HEALTH",
+      "impact": "",
+      "exam_fact": "DR Congo Capital: Kinshasa | River Congo: Africa's 2nd longest",
+      "caption": "Democratic Republic of Congo mein Ebola cases ka number 14,000 cross kar gaya hai. Health Ministry ke mutabiq May mein outbreak declare hone ke baad se 14,001 cases aur 7,066 deaths record hui hain.",
+      "source_name": "NPR Topics: World",
+      "source_link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+     }
+    ],
+    "quiz": {
+     "question": "Radomir Saicic ne kis desh ka presidential election jeeta hai?",
+     "options": [
+      "Serbia",
+      "Croatia",
+      "Bulgaria",
+      "Slovakia"
+     ],
+     "answer_index": 0,
+     "narration": "Radomir Saicic ने किस देश का presidential election जीता है? Option A Serbia, Option B Croatia, Option C Bulgaria, Option D Slovakia.",
+     "caption": "Radomir Saicic ne kis desh ka presidential election jeeta hai?"
+    }
+   },
+   "deepdive": {
+    "title": "Trump Refuses To Sign China AI Chip Bill",
+    "stories": [
+     {
+      "headline": "Trump Refuses To Sign China AI Chip Bill",
+      "location": "Washington, United States",
+      "category": "TECH",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "US President Donald Trump ne China ke AI chip bill par sign karne se inkaar kar diya hai, lekin unhone ise bina signature ke law banne diya. Trump ne is legislation ko unnecessary bataya hai. Unka kehna hai ki aise restrictions se US aur China ke relations ko nuksan pahunchega aur China US technology par apni dependence kam kar lega. Is faisle ka global tech market par gahra asar pad sakta hai. Ab dekhna hoga ki is law se global AI supply chain par aage kya impact padta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2026-12-27",
   "label": "27 Dec 2026",
   "tracks": {
