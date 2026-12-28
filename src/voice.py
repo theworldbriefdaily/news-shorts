@@ -1,6 +1,7 @@
 """Text-to-speech (free Microsoft Edge neural voices, gTTS fallback) + background music bed."""
 import asyncio
 import json
+import os
 import subprocess
 import wave
 
@@ -117,6 +118,9 @@ def build_audio(segments, settings, workdir, silent=False, music_seed=0):
         if silent:  # test mode: estimate ~2.6 words/sec
             d = max(2.0, len(seg["narration"].split()) / 2.6)
             write_wav(wav, np.zeros(int(d * SR)))
+            words = []
+        elif os.path.exists(f"{workdir}/local/seg{i:02d}.wav"):  # voice made on the laptop (VoxCPM2)
+            to_wav(f"{workdir}/local/seg{i:02d}.wav", wav)
             words = []
         else:
             mp3 = f"{workdir}/seg{i:02d}.mp3"

@@ -109,6 +109,37 @@ def build_segments(script, style):
     return segs, kinds
 
 
+def post_ready(name, track, settings, history, script, day, ready):
+    """Post a video that was made on the laptop (custom/ready/*): Instagram reel + YouTube short."""
+    print("  using the video made on the laptop (custom/ready)")
+    post_id, ig_error, yt_ok = None, None, False
+    cover = ready["cover"] if os.path.exists(ready["cover"]) else None
+    if track.get("publish"):
+        from .instagram import publish_reel
+        try:
+            post_id = publish_reel(ready["ig"], instagram_caption(script, track), track, cover)
+        except Exception as e:  # noqa: BLE001
+            traceback.print_exc()
+            ig_error = e
+        if track.get("also_youtube") and os.path.exists(ready["yt"]):
+            try:
+                from .upload import upload
+                yt_track = settings["tracks"]["youtube"]
+                tags = list(dict.fromkeys(script.get("tags", []) + yt_track.get("extra_tags", []) + track.get("hashtags", [])))
+                yt_id = upload(ready["yt"], script["title"], youtube_description(script, settings, deep=track["style"] == "deep"), tags, yt_track, cover)
+                history["youtube"]["videos"].append({"date": day, "title": script["title"], "id": yt_id, "from": name})
+                yt_ok = True
+            except Exception:  # noqa: BLE001
+                traceback.print_exc()
+    if ig_error is None or yt_ok:
+        for s_ in script["stories"]:
+            history[name]["stories"].append({"key": s_["key"], "title": s_["source_title"], "date": day})
+        history[name]["videos"].append({"date": day, "title": script["title"], "id": post_id})
+    if ig_error is not None:
+        raise ig_error
+    return script, post_id
+
+
 def run_track(name, track, settings, cands, history, now, args):
     day = now.strftime("%Y-%m-%d")
     date_label = now.strftime("%d %b %Y").upper()
@@ -133,10 +164,20 @@ def run_track(name, track, settings, cands, history, now, args):
         script = write_script(fresh, settings, track, now.strftime("%A, %d %B %Y"))
     save_json(os.path.join(workdir, "script.json"), script)
 
+    ready = None
+    if CUSTOM and not args.build_local:
+        k0 = script["stories"][0]["key"]
+        rd = os.path.join(ROOT, "custom", "ready")
+        if os.path.exists(os.path.join(rd, k0 + ".mp4")):
+            ready = {"ig": os.path.join(rd, k0 + ".mp4"), "yt": os.path.join(rd, k0 + "_yt.mp4"),
+                     "cover": os.path.join(rd, k0 + "_cover.jpg")}
+    if ready:
+        return post_ready(name, track, settings, history, script, day, ready)
+
     print("  voiceover")
     while True:
         segs, kinds = build_segments(script, track["style"])
-        audio, total = voice.build_audio(segs, settings, workdir, silent=args.sample,
+        audio, total = voice.build_audio(segs, settings, workdir, silent=args.sample or bool(os.environ.get("NS_SILENT")),
                                          music_seed=now.toordinal() + len(name))
         if total <= track.get("max_duration_sec", 85) or len(script["stories"]) <= 2:
             break
@@ -161,6 +202,18 @@ def run_track(name, track, settings, cands, history, now, args):
         return script, None
     render.render_video(script, segs, kinds, total, audio, track, date_label, out)
     print(f"  saved {out}")
+    if args.build_local:
+        import shutil
+        from .cover import make_cover
+        rd = os.path.join(ROOT, "custom", "ready")
+        os.makedirs(rd, exist_ok=True)
+        k0 = script["stories"][0]["key"]
+        shutil.copyfile(out, os.path.join(rd, k0 + ".mp4"))
+        variant = {**track, **track.get("youtube_variant", {})}
+        render.render_video(script, segs, kinds, total, audio, variant, date_label, os.path.join(rd, k0 + "_yt.mp4"))
+        make_cover(script, track, date_label, os.path.join(rd, k0 + "_cover.jpg"))
+        print(f"  READY files written to custom/ready/ ({k0})")
+        return script, None
 
     post_id = None
     ig_error = None
@@ -219,7 +272,7 @@ CUSTOM = None
 def load_custom(history, day):
     """One-off hand-written video: custom/pending.json is used only on its own date, only once."""
     c = load_json(os.path.join(ROOT, "custom", "pending.json"), None)
-    if not c or c.get("date") != day:
+    if not c or day not in (c.get("dates") or [c.get("date")]):
         return None
     keys = {h["key"] for t in history.values() for h in t.get("stories", [])}
     if any(s["key"] in keys for s in c["script"]["stories"]):
@@ -234,6 +287,7 @@ def main():
     ap.add_argument("--no-publish", action="store_true")
     ap.add_argument("--sample", action="store_true")
     ap.add_argument("--preview", action="store_true")
+    ap.add_argument("--build-local", action="store_true", help="laptop: render the custom video + save to custom/ready, post nothing")
     args = ap.parse_args()
 
     settings = load_json(os.path.join(ROOT, "settings.json"), {})

@@ -550,10 +550,17 @@ class Renderer:
         self.particles.draw(d, t, acc_now)
 
         lat0, lon0 = self.globe_center(i, lt, t)
-        gimg = self.globe.render(lat0, lon0, acc)
-        gs = Globe.SIZE
-        dim = 0.25 if kind in ("quiz_q", "quiz_a") else 1.0
-        paste(frame, gimg, GLOBE_C[0] - gs / 2, GLOBE_C[1] - gs / 2, dim)
+        panel_mode = self.s.get("visual") == "panel"
+        if not panel_mode:
+            gimg = self.globe.render(lat0, lon0, acc)
+            gs = Globe.SIZE
+            dim = 0.25 if kind in ("quiz_q", "quiz_a") else 1.0
+            paste(frame, gimg, GLOBE_C[0] - gs / 2, GLOBE_C[1] - gs / 2, dim)
+        if panel_mode and kind in ("intro", "outro") and self.s.get(kind + "_panel"):
+            from .panels import make_panel
+            pa = ease_out(lt / 0.5)
+            pimg = make_panel(self.s[kind + "_panel"], acc, min(1.0, lt / 2.5))
+            paste(frame, pimg, (W - pimg.width) / 2, 300 + (1 - pa) * 40, pa * 0.95)
 
         if kind == "story":
             self.draw_story(frame, d, self.story_index[i], lt, lat0, lon0)
@@ -597,9 +604,17 @@ class Renderer:
         a_in = ease_out((lt - 0.15) / 0.4)
         if self.n > 1:
             paste(frame, im["num"], 70, 270 + (1 - a_in) * -20, a_in)
-        x, y, v = project(np.array([st["lat"]]), np.array([st["lon"]]), lat0, lon0, GLOBE_R)
-        if v[0] > 0.1:
-            draw_pin(frame, d, GLOBE_C[0] + x[0], GLOBE_C[1] + y[0], lt, (255, 77, 77))
+        if self.s.get("visual") == "panel" and st.get("panel"):
+            from .panels import make_panel
+            pa = ease_out(lt / 0.5)
+            si_ = self.story_index.index(k)
+            dur = max(1.0, self.bounds[si_ + 1] - self.bounds[si_])
+            pimg = make_panel(st["panel"], ACCENTS.get(st["category"], GOLD), min(1.0, max(0.0, (lt - 0.3) / min(4.0, dur * 0.35))))
+            paste(frame, pimg, (W - pimg.width) / 2, 310 + (1 - pa) * 40, pa)
+        else:
+            x, y, v = project(np.array([st["lat"]]), np.array([st["lon"]]), lat0, lon0, GLOBE_R)
+            if v[0] > 0.1:
+                draw_pin(frame, d, GLOBE_C[0] + x[0], GLOBE_C[1] + y[0], lt, (255, 77, 77))
         a = ease_out((lt - 0.55) / 0.35)
         paste(frame, im["loc"], (W - im["loc"].width) / 2, 925 + (1 - a) * 30, a)
         a = ease_out((lt - 0.3) / 0.3)

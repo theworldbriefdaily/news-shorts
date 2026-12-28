@@ -1,31 +1,224 @@
 {
- "date": "2026-12-23",
+ "dates": [
+  "2026-12-28",
+  "2026-12-29",
+  "2026-12-30"
+ ],
  "track": "deepdive",
  "script": {
-  "title": "Naseeruddin Shah vs Dhurandhar: kya hai bahas? #Shorts",
-  "description": "Naseeruddin Shah ke Dhurandhar par bayaan ke baad Bollywood mein bahas: unhone kya kaha, kisne kya reaction diya, aur dono taraf ke tark.",
-  "tags": ["naseeruddin shah", "dhurandhar", "bollywood news", "ranveer singh", "aditya dhar", "film controversy", "entertainment news", "hindi news"],
+  "title": "Sheikh Hasina border par roki gayin: ab aage kya? #Shorts",
+  "description": "28 December ko Sheikh Hasina ki Petrapole border par vaapsi ki koshish roki gayi. Kya hua, maut ki saza aur extradition ka mudda, aur Bangladesh mein hinsa.",
+  "tags": [
+   "sheikh hasina",
+   "bangladesh",
+   "hasina return",
+   "petrapole",
+   "india bangladesh",
+   "awami league",
+   "world news",
+   "hindi news"
+  ],
+  "visual": "panel",
+  "intro_panel": {
+   "type": "route",
+   "left": "INDIA",
+   "right": "BANGLADESH",
+   "nodes_left": [
+    [
+     "Delhi",
+     110,
+     160
+    ],
+    [
+     "Kolkata",
+     170,
+     330
+    ],
+    [
+     "Petrapole",
+     430,
+     450
+    ]
+   ],
+   "nodes_right": [
+    [
+     "Benapole",
+     492,
+     450
+    ],
+    [
+     "Jashore",
+     640,
+     350
+    ],
+    [
+     "Dhaka",
+     780,
+     210
+    ]
+   ],
+   "gate_y": 450,
+   "gate_text": "GATE SHUT"
+  },
+  "outro_panel": {
+   "type": "cards",
+   "items": [
+    [
+     "REUTERS / ANI / NDTV",
+     "Turned back at Petrapole, 28 Dec"
+    ],
+    [
+     "AL JAZEERA",
+     "Explainer: why she wants to return"
+    ],
+    [
+     "THE WEEK",
+     "Who gained, who lost"
+    ],
+    [
+     "THE DAILY STAR",
+     "BGB statement on the border"
+    ]
+   ]
+  },
   "hook": {
-   "narration": "नसीरुद्दीन शाह के एक बयान पर Bollywood में बहस छिड़ गई है!",
-   "caption": "Naseeruddin Shah ke ek bayaan par Bollywood mein bahas chhid gayi hai!"
+   "narration": "शेख हसीना बांग्लादेश लौटने निकलीं, लेकिन बॉर्डर पर रोक दी गईं!",
+   "caption": "Sheikh Hasina Bangladesh lautne nikli, lekin border par rok di gayin!"
   },
   "stories": [
    {
     "source_index": 0,
-    "category": "CULTURE",
-    "location": "Mumbai, India",
-    "lat": 19.07,
-    "lon": 72.88,
-    "headline": "Shah vs Dhurandhar: bahas",
+    "category": "DIPLOMACY",
+    "location": "Petrapole, India-Bangladesh border",
+    "lat": 23.0,
+    "lon": 88.9,
+    "headline": "Hasina border par roki gayin",
     "key_fact": "",
     "key_fact_label": "",
-    "narration": "एक कार्यक्रम में नसीरुद्दीन शाह ने कहा कि वो ऐसी फिल्म कभी नहीं करेंगे जो patriarchy को glorify करे या महिलाओं का मज़ाक उड़ाए, चाहे कितने भी पैसे मिलें। Dhurandhar का नाम लेकर उन्होंने कहा कि ऐसा ऑफर आया, तो वो ऑफर देने वाले को घर से निकाल देंगे। रिपोर्ट्स के मुताबिक X पर इसका काफी विरोध हुआ। Rakesh Bedi ने पूछा कि उन्हें ये फिल्म ऑफर किसने की थी, और Sandeep Reddy Vanga और Karan Johar के cryptic posts की भी चर्चा है। कुछ film associations ने unconditional apology की मांग की है। दूसरी तरफ, कई लोग Dhurandhar को propaganda कहते आए हैं, जबकि फिल्म के पहले part ने एक हज़ार तीन सौ करोड़ रुपये से ज़्यादा कमाए। आप क्या सोचते हैं? Comment में बताइए।",
-    "caption": "Ek karyakram mein Naseeruddin Shah ne kaha ki wo aisi film kabhi nahi karenge jo patriarchy ko glorify kare ya mahilaon ka mazaak udaye, chahe kitne bhi paise milein. Dhurandhar ka naam lekar unhone kaha ki aisa offer aaya, to wo offer dene wale ko ghar se nikal denge. Reports ke mutabik X par iska kaafi virodh hua. Rakesh Bedi ne poochha ki unhe ye film offer kisne ki thi, aur Sandeep Reddy Vanga aur Karan Johar ke cryptic posts ki bhi charcha hai. Kuch film associations ne unconditional apology ki maang ki hai. Doosri taraf, kai log Dhurandhar ko propaganda kehte aaye hain, jabki film ke pehle part ne 1,300 crore rupaye se zyada kamaaye. Aap kya sochte hain? Comment mein bataiye.",
-    "source_title": "Naseeruddin Shah's 'Dhurandhar' remark sparks industry backlash",
-    "source_name": "India TV News / ETV Bharat / NewsBytes",
-    "source_link": "https://www.indiatvnews.com/entertainment/news/naseeruddin-shah-dhurandhar-remark-sparks-industry-backlash-rakesh-bedi-sandeep-reddy-vanga-karan-johar-share-cryptic-posts-2026-12-23-1062630",
-    "key": "custom-naseer-dhurandhar-20261223",
-    "why": "Dono taraf ke tark: kalakaar ki apni raay aur industry ka virodh"
+    "narration": "सोमवार 28 दिसंबर को बांग्लादेश की पूर्व PM शेख हसीना दिल्ली से कोलकाता पहुँचीं और फिर Petrapole border आईं। रिपोर्ट्स के मुताबिक बांग्लादेश की तरफ का गेट बंद रहा और वो अंदर नहीं जा सकीं। उन्होंने कहा कि वो अगले महीने फिर कोशिश करेंगी।",
+    "caption": "Somvar 28 December ko Bangladesh ki purv PM Sheikh Hasina Delhi se Kolkata pahunchin aur phir Petrapole border aayin. Reports ke mutabik Bangladesh ki taraf ka gate band raha aur wo andar nahi ja sakin. Unhone kaha ki wo agle mahine phir koshish karengi.",
+    "source_title": "Hasina turned back from Petrapole border",
+    "source_name": "The Daily Star / Reuters / The Week",
+    "source_link": "https://www.thedailystar.net/news/news/bangladeshs-ousted-pm-hasina-arrives-border-reuters-4371681",
+    "key": "hasina-border-20261228a",
+    "why": "Bangladesh ne gate band rakha, Hasina ne agle mahine phir aane ki baat kahi",
+    "panel": {
+     "type": "route",
+     "left": "INDIA",
+     "right": "BANGLADESH",
+     "nodes_left": [
+      [
+       "Delhi",
+       110,
+       160
+      ],
+      [
+       "Kolkata",
+       170,
+       330
+      ],
+      [
+       "Petrapole",
+       430,
+       450
+      ]
+     ],
+     "nodes_right": [
+      [
+       "Benapole",
+       492,
+       450
+      ],
+      [
+       "Jashore",
+       640,
+       350
+      ],
+      [
+       "Dhaka",
+       780,
+       210
+      ]
+     ],
+     "gate_y": 450,
+     "gate_text": "GATE SHUT"
+    }
+   },
+   {
+    "source_index": 0,
+    "category": "DIPLOMACY",
+    "location": "Dhaka, Bangladesh",
+    "lat": 23.81,
+    "lon": 90.41,
+    "headline": "Maut ki saza aur extradition",
+    "key_fact": "",
+    "key_fact_label": "",
+    "narration": "2024 में सत्ता जाने के बाद वो भारत आ गई थीं। बांग्लादेश के tribunal ने उन्हें गैरमौजूदगी में मौत की सज़ा सुनाई है, जिसे वो kangaroo court कहती हैं। ढाका extradition चाहता है, जबकि भारत कहता है कि उनकी स्वैच्छिक वापसी और extradition अलग मामले हैं।",
+    "caption": "2024 mein satta jaane ke baad wo Bharat aa gayi thin. Bangladesh ke tribunal ne unhe gairmaujoodgi mein maut ki saza sunayi hai, jise wo kangaroo court kehti hain. Dhaka extradition chahta hai, jabki Bharat kehta hai ki unki swaichhik wapsi aur extradition alag mamle hain.",
+    "source_title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+    "source_name": "Al Jazeera / The Week",
+    "source_link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+    "key": "hasina-border-20261228b",
+    "why": "Dono sarkaron ke bayaan alag hain, mudda abhi suljha nahi",
+    "panel": {
+     "type": "timeline",
+     "items": [
+      [
+       "2024",
+       "Uprising ends her rule; she flees to India"
+      ],
+      [
+       "2025",
+       "Tribunal: death sentence in absentia"
+      ],
+      [
+       "24 DEC 2026",
+       "Asks India to let her return; Dhaka: only via extradition"
+      ],
+      [
+       "28 DEC 2026",
+       "Turned back at the border gate"
+      ]
+     ]
+    }
+   },
+   {
+    "source_index": 0,
+    "category": "DIPLOMACY",
+    "location": "Bangladesh",
+    "lat": 23.68,
+    "lon": 90.35,
+    "headline": "Hinsa aur agla sawaal",
+    "key_fact": "",
+    "key_fact_label": "",
+    "narration": "इस बीच बांग्लादेश में कई जगह हिंसा की खबरें हैं। रिपोर्ट्स के मुताबिक कई लोग मारे गए, जिनमें एक पुलिस अधिकारी भी था, और आंकड़े अलग-अलग हैं। Awami League पर बैन है, और हसीना की मांगों में उसे हटाना भी है। आपके हिसाब से आगे क्या होना चाहिए?",
+    "caption": "Is beech Bangladesh mein kai jagah hinsa ki khabrein hain. Reports ke mutabik kai log maare gaye, jinmein ek police adhikari bhi tha, aur aankde alag-alag hain. Awami League par ban hai, aur Hasina ki maangon mein use hatana bhi hai. Aapke hisaab se aage kya hona chahiye?",
+    "source_title": "The politics of Sheikh Hasina's attempted return",
+    "source_name": "Al Jazeera / The Week / Daily Jagran",
+    "source_link": "https://www.theweek.in/news/world/2026/12/28/sheikh-hasina-bangladesh-return-crisis.html",
+    "key": "hasina-border-20261228c",
+    "why": "Hinsa ke aankde sources mein alag hain, isliye confirm hone tak sambhal ke",
+    "panel": {
+     "type": "cards",
+     "items": [
+      [
+       "AL JAZEERA",
+       "27 Dec: deadly riots before her planned return; a police officer killed"
+      ],
+      [
+       "REUTERS via THE WEEK",
+       "28 Dec: at least 7 more deaths, 60+ injured in Gopalganj"
+      ],
+      [
+       "THE DAILY STAR",
+       "BGB: nobody got through Benapole; she left Zero Point"
+      ],
+      [
+       "DAILY JAGRAN",
+       "Border videos on social media: not independently verified"
+      ]
+     ]
+    }
    }
   ],
   "outro": {

@@ -24,7 +24,7 @@ def youtube_client():
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
-def upload(path, title, description, tags, settings):
+def upload(path, title, description, tags, settings, cover=None):
     yt = youtube_client()
     body = {
         "snippet": {
@@ -57,4 +57,10 @@ def upload(path, title, description, tags, settings):
             raise
     vid = resp["id"]
     print(f"  uploaded: https://youtube.com/shorts/{vid}")
+    if cover:
+        try:
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(cover, mimetype="image/jpeg")).execute()
+            print("  custom thumbnail set")
+        except Exception as e:  # noqa: BLE001 - e.g. channel not phone-verified; never fail the upload
+            print(f"  thumbnail not set ({e})")
     return vid

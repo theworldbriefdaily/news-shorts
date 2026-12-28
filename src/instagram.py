@@ -73,6 +73,30 @@ def _publish_on_pages(path):
     raise RuntimeError(f"Pages did not serve the video in time ({size} bytes): {url}")
 
 
+def _publish_cover(cover):
+    """Same trick as the video: Instagram needs a public https link for the cover image."""
+    name = f"cover_{time.strftime('%Y%m%d')}_{secrets.token_hex(4)}.jpg"
+    rel = f"docs/reels/{name}"
+    os.makedirs(os.path.join(ROOT, "docs", "reels"), exist_ok=True)
+    shutil.copyfile(cover, os.path.join(ROOT, rel))
+    _git("add", rel)
+    _git("commit", "-m", f"temp cover for Instagram ({name})")
+    _git("pull", "--rebase", "--autostash", check=False)
+    _git("push")
+    url = _site_url() + f"reels/{name}"
+    for _ in range(40):
+        time.sleep(10)
+        try:
+            r = requests.get(url, timeout=30, stream=True)
+            ok = r.status_code == 200 and "image" in r.headers.get("content-type", "")
+            r.close()
+        except requests.RequestException:
+            ok = False
+        if ok:
+            return url, rel
+    raise RuntimeError("Pages did not serve the cover in time")
+
+
 def _remove_from_pages(rel):
     try:
         _git("rm", "-f", rel)
@@ -111,16 +135,26 @@ def _wait_and_publish(ig, token, container):
     return media_id
 
 
-def _via_video_url(ig, token, path, caption, track):
+def _via_video_url(ig, token, path, caption, track, cover=None):
+    cover_url = cover_rel = None
+    if cover:
+        try:
+            cover_url, cover_rel = _publish_cover(cover)
+        except Exception as e:  # noqa: BLE001 - post without a custom cover rather than not at all
+            print(f"  cover skipped ({e})")
     url, rel = _publish_on_pages(path)
     try:
         params = _base_params(caption, track, token)
         params["video_url"] = url
+        if cover_url:
+            params["cover_url"] = cover_url
         container = _check(requests.post(f"{GRAPH}/{ig}/media", data=params, timeout=60))["id"]
         print(f"  container {container} (video_url method)")
         return _wait_and_publish(ig, token, container)
     finally:
         _remove_from_pages(rel)
+        if cover_rel:
+            _remove_from_pages(cover_rel)
 
 
 def _via_resumable(ig, token, path, caption, track):
@@ -174,11 +208,11 @@ def _diagnose(ig, token):
             print(f"  [ig-check] {label}: could not check ({ex})")
 
 
-def publish_reel(path, caption, track):
+def publish_reel(path, caption, track, cover=None):
     ig, token = os.environ["IG_USER_ID"], os.environ["IG_PAGE_TOKEN"]
     _diagnose(ig, token)
     try:
-        return _via_video_url(ig, token, path, caption, track)
+        return _via_video_url(ig, token, path, caption, track, cover)
     except Exception as e:  # noqa: BLE001 - fall back to the other method
         print(f"  video_url method failed: {e}")
         print("  trying resumable upload instead")
