@@ -2,7 +2,7 @@ name: Daily News Shorts (YouTube + Instagram)
 
 on:
   schedule:
-    - cron: "0 5 * * *"      # 01:15 UTC = 06:45 AM IST, every day
+    - cron: "30 4 * * *"      # 01:15 UTC = 06:45 AM IST, every day
   workflow_dispatch:
     inputs:
       publish:
