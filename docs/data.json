@@ -3,38 +3,101 @@
   "date": "2026-12-29",
   "label": "29 Dec 2026",
   "tracks": {
-   "deepdive": {
-    "title": "Sheikh Hasina border par roki gayin: ab aage kya?",
+   "youtube": {
+    "title": "Oil Tensions, Asian Markets Aur Musk Fund Update",
     "stories": [
      {
-      "headline": "Hasina border par roki gayin",
-      "location": "Petrapole, India-Bangladesh border",
-      "category": "DIPLOMACY",
-      "impact": "",
+      "headline": "US Destroys Sea Drone",
+      "location": "Strait of Hormuz",
+      "category": "ECONOMY",
+      "impact": "Global crude prices aur fuel par asar pad sakta hai",
       "exam_fact": "",
-      "caption": "Somvar 28 December ko Bangladesh ki purv PM Sheikh Hasina Delhi se Kolkata pahunchin aur phir Petrapole border aayin. Reports ke mutabik Bangladesh ki taraf ka gate band raha aur wo andar nahi ja sakin. Unhone kaha ki wo agle mahine phir koshish karengi.",
-      "source_name": "The Daily Star / Reuters / The Week",
-      "source_link": "https://www.thedailystar.net/news/news/bangladeshs-ousted-pm-hasina-arrives-border-reuters-4371681"
+      "caption": "CENTCOM ne Strait of Hormuz mein mines bichhane ke shak mein Iranian sea drone ko destroy kiya. Chunki Hormuz duniya ka pramukh oil route hai, yahan tanaav se global crude prices par asar pad sakta hai.",
+      "source_name": "Forex Factory",
+      "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUW5GcW5ZM01ndnlLeTRVRGdub1ZIVHRNbkNzbXVCWFROVzVYUEdzWXFYeWh5b3BqblpvZ0daTEdGOVRsNHFUU3dyMHpNelN3d1gxQ2lNVndRR2R6RVJSblZOWXM1SHN0N0pocUprUEg3ZG9UU0dyOXY1UHZHeWNwWENvMUg2WXNDVnljOUJ0VUEwLU1QRVBKYzZQWS10Z9IBowFBVV95cUxONTRLMVlkUGQybGx3SDJFTWJCWnJNMkR5d2liSmo4b3JIZFVEc3IxcDg0bC0xS1d3UVN4bWhFZURlRzNnYUU2bHplNEs1Z0huaGQyR1NIRm9mc2pHY3hNX3ZHRnpjVHdqb005RWNVUkdJbGNpZ2NMWHJINUcwdzkyc0xJWVRmZkRBcnh0eUZxMTlXdEt6U0hPMkl0aHJGY1d1cl9R?oc=5"
      },
      {
-      "headline": "Maut ki saza aur extradition",
-      "location": "Dhaka, Bangladesh",
-      "category": "DIPLOMACY",
-      "impact": "",
+      "headline": "Asian Stock Markets Rebound",
+      "location": "Tokyo, Japan",
+      "category": "ECONOMY",
+      "impact": "Asian markets mein trade sentiment behtar ho sakta hai",
       "exam_fact": "",
-      "caption": "2024 mein satta jaane ke baad wo Bharat aa gayi thin. Bangladesh ke tribunal ne unhe gairmaujoodgi mein maut ki saza sunayi hai, jise wo kangaroo court kehti hain. Dhaka extradition chahta hai, jabki Bharat kehta hai ki unki swaichhik wapsi aur extradition alag mamle hain.",
-      "source_name": "Al Jazeera / The Week",
-      "source_link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+      "caption": "US ke Cuba par hamle ke bawjood Japan, South Korea, Taiwan aur Hong Kong ke stock markets chadhe. Investors ne tanaav ko darkinar kiya, jisse Asian markets aur trade sentiment ko mazbooti milne ki ummeed hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss"
      },
      {
-      "headline": "Hinsa aur agla sawaal",
-      "location": "Bangladesh",
+      "headline": "US Court Closes Musk Fund",
+      "location": "New York, United States",
+      "category": "ECONOMY",
+      "impact": "Retail investors ke rights aur suraksha par asar",
+      "exam_fact": "",
+      "caption": "US Court ne Elon Musk ke securities settlement fund ko band karte hue $41.53 million baante. Yeh rakam 3,350 investor victims ko di gayi, jisse corporate transparency aur retail investors ki suraksha ko badhava mil sakta hai.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/us-court-closes-musk-tesla-fund-created-under-securities-settlement-12523994#publisher=newsstand"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "UNSC Emergency Meet On Cuba & ICJ Verdict | 29 Dec 2026",
+    "stories": [
+     {
+      "headline": "UNSC Holds Emergency Meet On Cuba",
+      "location": "New York, United States",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "UNSC HQ: New York | 5 Permanent, 10 Non-permanent members",
+      "caption": "Cuba ke naval shipyard par US airstrike ke baad UN Security Council ne emergency meeting bulayi. UN Chief Antonio Guterres ne is hamle ko international law ka violation bataya hai.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint-12523983#publisher=newsstand"
+     },
+     {
+      "headline": "Russian Missile Enters Finland Airspace",
+      "location": "Helsinki, Finland",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "NATO HQ: Brussels, Belgium | Formed: 1949 under Washington Treaty",
+      "caption": "Russian President Vladimir Putin ne confirm kiya ki unki cruise missile Finland mein dakhil hui thi, jise Finnish jets ne maar giraya. Gaurtalab hai ki Finland 2023 mein NATO member bana tha.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/vladimir-putin-confirms-russian-missile-crossed-into-finland-last-week-12523825#publisher=newsstand"
+     },
+     {
+      "headline": "Sudan Ethiopia Border Tensions Rise",
+      "location": "Khartoum, Sudan",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "Sudan Capital: Khartoum | Ethiopia Capital: Addis Ababa",
+      "caption": "Sudan aur Ethiopia border par tanav badhne se hazaron log visthapit hue hain. UN Chief ne chetavni di hai ki yadi hostilities turant samapt nahin huin, toh iske kafi devastating consequences honge.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+     }
+    ],
+    "quiz": {
+     "question": "Decades of nonalignment ke baad 2023 mein kaun sa desh NATO ka member bana?",
+     "options": [
+      "Sweden",
+      "Finland",
+      "Ukraine",
+      "Poland"
+     ],
+     "answer_index": 1,
+     "narration": "Decades of nonalignment के बाद 2023 में कौन सा देश NATO का member बना? option A Sweden, option B Finland, option C Ukraine, option D Poland.",
+     "caption": "Decades of nonalignment ke baad 2023 mein kaun sa desh NATO ka member bana?"
+    }
+   },
+   "deepdive": {
+    "title": "US Military Strikes Cuba: Kyon Hua Attack?",
+    "stories": [
+     {
+      "headline": "US Military Strikes Cuba Naval Facility",
+      "location": "Havana, Cuba",
       "category": "DIPLOMACY",
       "impact": "",
       "exam_fact": "",
-      "caption": "Is beech Bangladesh mein kai jagah hinsa ki khabrein hain. Reports ke mutabik kai log maare gaye, jinmein ek police adhikari bhi tha, aur aankde alag-alag hain. Awami League par ban hai, aur Hasina ki maangon mein use hatana bhi hai. Aapke hisaab se aage kya hona chahiye?",
-      "source_name": "Al Jazeera / The Week / Daily Jagran",
-      "source_link": "https://www.theweek.in/news/world/2026/12/28/sheikh-hasina-bangladesh-return-crisis.html"
+      "caption": "US ne Havana mein Cuba ki naval facility par military strikes kiye hain. Is attack ke baad Cuba ne US ke saath apne diplomatic ties tod diye hain. US President Donald Trump ne is action ko justify karne ke liye Monroe Doctrine ka hawala diya, jabki Cuba ne kisi bhi military threat se saf inkaar kiya hai. Is strike se Caribbean region mein geopolitical tension kaafi badh sakti hai. Ab dekhna hoga ki UN Security Council ki emergency meeting mein aage kya faisla hota hai.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "quiz": null
