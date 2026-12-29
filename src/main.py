@@ -351,7 +351,13 @@ def daily_prep(names, settings, history, now, rday):
         print("Already done today")
         return
     os.makedirs(rday, exist_ok=True)
-    open(os.path.join(rday, "STARTED"), "w").write(now.isoformat())
+    sf = os.path.join(rday, "STARTED")
+    if os.path.exists(sf) and not os.environ.get("NS_FORCE"):
+        import time
+        if time.time() - os.path.getmtime(sf) < 90 * 60:
+            print("Another laptop run is already working on today's videos - skipping this one")
+            return
+    open(sf, "w").write(now.isoformat())
     day = now.strftime("%Y-%m-%d")
     print("Fetching news")
     cands = news.get_candidates(settings["feeds"], [], limit=60)
@@ -378,7 +384,7 @@ def daily_prep(names, settings, history, now, rday):
 
 
 def wait_for_laptop(rday):
-    """Cloud, 10:30: if the laptop has started today's videos, wait (up to 35 min) for it to finish."""
+    """Cloud: wait up to 12 min for the laptop to start today's videos, then up to 28 min for it to finish."""
     import subprocess
     import time
 
@@ -387,16 +393,22 @@ def wait_for_laptop(rday):
                            cwd=ROOT, capture_output=True, text=True)
         if r.returncode:
             print("  (no ready branch yet)", r.stderr.strip()[:120])
+    started, done = os.path.join(rday, "STARTED"), os.path.join(rday, "DONE")
     pull()
-    if not os.path.exists(os.path.join(rday, "STARTED")):
+    end = time.time() + 12 * 60
+    while not os.path.exists(started) and time.time() < end:
+        print("  waiting for the laptop to start...")
+        time.sleep(60)
+        pull()
+    if not os.path.exists(started):
         print("No laptop run today - the cloud makes the videos itself")
         return
-    end = time.time() + 35 * 60
-    while not os.path.exists(os.path.join(rday, "DONE")) and time.time() < end:
+    end = time.time() + 28 * 60
+    while not os.path.exists(done) and time.time() < end:
         print("  waiting for the laptop videos...")
         time.sleep(60)
         pull()
-    print("Laptop videos ready" if os.path.exists(os.path.join(rday, "DONE")) else "Laptop timed out - fallback")
+    print("Laptop videos ready" if os.path.exists(done) else "Laptop timed out - fallback")
 
 
 def main():
