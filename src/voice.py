@@ -109,6 +109,12 @@ def music_bed(seconds, seed=0):
     return out * fade
 
 
+def _local(workdir, i, text):
+    import hashlib
+    p = f"{workdir}/local/{hashlib.md5(text.encode('utf-8')).hexdigest()[:12]}.wav"
+    return p if os.path.exists(p) else None
+
+
 def build_audio(segments, settings, workdir, silent=False, music_seed=0):
     """segments: list of dicts with 'narration'. Adds 'start','dur','words' to each.
     Returns path to the final mixed wav and total duration."""
@@ -119,8 +125,8 @@ def build_audio(segments, settings, workdir, silent=False, music_seed=0):
             d = max(2.0, len(seg["narration"].split()) / 2.6)
             write_wav(wav, np.zeros(int(d * SR)))
             words = []
-        elif os.path.exists(f"{workdir}/local/seg{i:02d}.wav"):  # voice made on the laptop (VoxCPM2)
-            to_wav(f"{workdir}/local/seg{i:02d}.wav", wav)
+        elif _local(workdir, i, seg["narration"]):  # voice made on the laptop (VoxCPM2)
+            to_wav(_local(workdir, i, seg["narration"]), wav)
             words = []
         else:
             mp3 = f"{workdir}/seg{i:02d}.mp3"

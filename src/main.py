@@ -17,6 +17,13 @@ from datetime import datetime, timedelta, timezone
 from . import news, render, site, voice
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+try:  # laptop: keys typed by the user into .env (never committed)
+    for _l in open(os.path.join(ROOT, ".env"), encoding="utf-8"):
+        if "=" in _l and not _l.lstrip().startswith("#"):
+            _k, _v = _l.strip().split("=", 1)
+            os.environ.setdefault(_k.strip(), _v.strip().strip('"'))
+except FileNotFoundError:
+    pass
 IST = timezone(timedelta(hours=5, minutes=30))
 
 
@@ -109,12 +116,27 @@ def build_segments(script, style):
     return segs, kinds
 
 
+NO_PUBLISH = False
+
+
 def post_ready(name, track, settings, history, script, day, ready):
     """Post a video that was made on the laptop (custom/ready/*): Instagram reel + YouTube short."""
-    print("  using the video made on the laptop (custom/ready)")
+    print("  using the video made on the laptop")
+    if NO_PUBLISH:
+        print("  (no-publish: not posting)")
+        return script, None
     post_id, ig_error, yt_ok = None, None, False
     cover = ready["cover"] if os.path.exists(ready["cover"]) else None
-    if track.get("publish"):
+    if track.get("publish") and name == "youtube":
+        from .upload import upload
+        tags = list(dict.fromkeys(script.get("tags", []) + track.get("extra_tags", [])))
+        try:
+            post_id = upload(ready["ig"], script["title"], youtube_description(script, settings), tags, track, cover)
+            yt_ok = True
+        except Exception as e:  # noqa: BLE001
+            traceback.print_exc()
+            ig_error = e
+    elif track.get("publish"):
         from .instagram import publish_reel
         try:
             post_id = publish_reel(ready["ig"], instagram_caption(script, track), track, cover)
@@ -126,7 +148,7 @@ def post_ready(name, track, settings, history, script, day, ready):
                 from .upload import upload
                 yt_track = settings["tracks"]["youtube"]
                 tags = list(dict.fromkeys(script.get("tags", []) + yt_track.get("extra_tags", []) + track.get("hashtags", [])))
-                yt_id = upload(ready["yt"], script["title"], youtube_description(script, settings, deep=track["style"] == "deep"), tags, yt_track, cover)
+                yt_id = upload(ready["yt"], script["title"], youtube_description(script, settings, exam=track["style"] == "exam", deep=track["style"] == "deep"), tags, yt_track, cover)
                 history["youtube"]["videos"].append({"date": day, "title": script["title"], "id": yt_id, "from": name})
                 yt_ok = True
             except Exception:  # noqa: BLE001
@@ -151,6 +173,8 @@ def run_track(name, track, settings, cands, history, now, args):
         script = load_json(os.path.join(ROOT, f"sample_{track['style']}.json"), None)
     elif CUSTOM:
         script = CUSTOM["script"]
+    elif args.daily_build or os.path.exists(os.path.join(ROOT, "ready", day, name, "video.mp4")):
+        script = load_json(os.path.join(ROOT, "ready", day, name, "script.json"), None)
     else:
         seen = {h["key"] for h in history[name]["stories"]}
         if name == "deepdive":  # keep it distinct from today's other videos
@@ -171,6 +195,10 @@ def run_track(name, track, settings, cands, history, now, args):
         if os.path.exists(os.path.join(rd, k0 + ".mp4")):
             ready = {"ig": os.path.join(rd, k0 + ".mp4"), "yt": os.path.join(rd, k0 + "_yt.mp4"),
                      "cover": os.path.join(rd, k0 + "_cover.jpg")}
+    rdir = os.path.join(ROOT, "ready", day, name)
+    if not CUSTOM and not args.daily_build and os.path.exists(os.path.join(rdir, "video.mp4")):
+        ready = {"ig": os.path.join(rdir, "video.mp4"), "yt": os.path.join(rdir, "video_yt.mp4"),
+                 "cover": os.path.join(rdir, "cover.jpg")}
     if ready:
         return post_ready(name, track, settings, history, script, day, ready)
 
@@ -202,17 +230,25 @@ def run_track(name, track, settings, cands, history, now, args):
         return script, None
     render.render_video(script, segs, kinds, total, audio, track, date_label, out)
     print(f"  saved {out}")
-    if args.build_local:
+    if args.build_local or args.daily_build:
         import shutil
         from .cover import make_cover
-        rd = os.path.join(ROOT, "custom", "ready")
+        if args.daily_build:
+            rd = os.path.join(ROOT, "ready", day, name)
+            names = ("video.mp4", "video_yt.mp4", "cover.jpg")
+        else:
+            rd = os.path.join(ROOT, "custom", "ready")
+            k0 = script["stories"][0]["key"]
+            names = (k0 + ".mp4", k0 + "_yt.mp4", k0 + "_cover.jpg")
         os.makedirs(rd, exist_ok=True)
-        k0 = script["stories"][0]["key"]
-        shutil.copyfile(out, os.path.join(rd, k0 + ".mp4"))
-        variant = {**track, **track.get("youtube_variant", {})}
-        render.render_video(script, segs, kinds, total, audio, variant, date_label, os.path.join(rd, k0 + "_yt.mp4"))
-        make_cover(script, track, date_label, os.path.join(rd, k0 + "_cover.jpg"))
-        print(f"  READY files written to custom/ready/ ({k0})")
+        shutil.copyfile(out, os.path.join(rd, names[0]))
+        if args.build_local or track.get("also_youtube"):
+            variant = {**track, **track.get("youtube_variant", {})}
+            render.render_video(script, segs, kinds, total, audio, variant, date_label, os.path.join(rd, names[1]))
+        make_cover(script, track, date_label, os.path.join(rd, names[2]))
+        if args.daily_build:
+            save_json(os.path.join(rd, "script.json"), script)
+        print(f"  READY files written to {rd}")
         return script, None
 
     post_id = None
@@ -280,6 +316,63 @@ def load_custom(history, day):
     return c
 
 
+def daily_prep(names, settings, history, now, rday):
+    """Laptop, 10:00: news + Gemini scripts for every track; the voice/render steps come after."""
+    if now.hour * 60 + now.minute > 10 * 60 + 25 and not os.environ.get("NS_FORCE"):
+        print("Too late today (the cloud job posts at 10:30) - skipping the laptop run")
+        return
+    if os.path.exists(os.path.join(rday, "DONE")) and not os.environ.get("NS_FORCE"):
+        print("Already done today")
+        return
+    os.makedirs(rday, exist_ok=True)
+    open(os.path.join(rday, "STARTED"), "w").write(now.isoformat())
+    day = now.strftime("%Y-%m-%d")
+    print("Fetching news")
+    cands = news.get_candidates(settings["feeds"], [], limit=60)
+    from .script_writer import write_script
+    todays = set()
+    for name in names:
+        track = settings["tracks"][name]
+        try:
+            seen = {h["key"] for h in history[name]["stories"]}
+            if name == "deepdive":
+                seen |= todays
+            fresh = [c for c in cands if c["key"] not in seen]
+            if len(fresh) < (1 if track["stories"] == 1 else 3):
+                raise RuntimeError("Not enough fresh news")
+            script = write_script(fresh, settings, track, now.strftime("%A, %d %B %Y"))
+            d = os.path.join(rday, name)
+            os.makedirs(d, exist_ok=True)
+            save_json(os.path.join(d, "script.json"), script)
+            todays |= {s["key"] for s in script["stories"]}
+            print(f"  {name}: script ready")
+        except Exception:
+            traceback.print_exc()
+            print(f"  {name}: script failed - the cloud will make this one")
+
+
+def wait_for_laptop(rday):
+    """Cloud, 10:30: if the laptop has started today's videos, wait (up to 35 min) for it to finish."""
+    import subprocess
+    import time
+
+    def pull():  # the laptop keeps today's files on the throw-away branch "ready" (no repo growth)
+        r = subprocess.run("git fetch -q origin ready && git archive FETCH_HEAD | tar -x -C .", shell=True,
+                           cwd=ROOT, capture_output=True, text=True)
+        if r.returncode:
+            print("  (no ready branch yet)", r.stderr.strip()[:120])
+    pull()
+    if not os.path.exists(os.path.join(rday, "STARTED")):
+        print("No laptop run today - the cloud makes the videos itself")
+        return
+    end = time.time() + 35 * 60
+    while not os.path.exists(os.path.join(rday, "DONE")) and time.time() < end:
+        print("  waiting for the laptop videos...")
+        time.sleep(60)
+        pull()
+    print("Laptop videos ready" if os.path.exists(os.path.join(rday, "DONE")) else "Laptop timed out - fallback")
+
+
 def main():
     global CUSTOM
     ap = argparse.ArgumentParser()
@@ -288,7 +381,12 @@ def main():
     ap.add_argument("--sample", action="store_true")
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--build-local", action="store_true", help="laptop: render the custom video + save to custom/ready, post nothing")
+    ap.add_argument("--daily-prep", action="store_true", help="laptop: write today's scripts into ready/<day>/")
+    ap.add_argument("--daily-build", action="store_true", help="laptop: render today's videos from ready/<day>/*/script.json")
+    ap.add_argument("--daily-done", action="store_true", help="laptop: mark ready/<day> finished")
     args = ap.parse_args()
+    global NO_PUBLISH
+    NO_PUBLISH = args.no_publish
 
     settings = load_json(os.path.join(ROOT, "settings.json"), {})
     history = load_history()
@@ -296,13 +394,26 @@ def main():
 
     names = [n for n, t in settings["tracks"].items()
              if t.get("enabled", True) and args.track in ("all", n)]
+    day = now.strftime("%Y-%m-%d")
+    rday = os.path.join(ROOT, "ready", day)
+    if args.daily_done:
+        os.makedirs(rday, exist_ok=True)
+        open(os.path.join(rday, "DONE"), "w").write(now.isoformat())
+        return
+    if args.daily_prep:
+        return daily_prep(names, settings, history, now, rday)
+    if args.daily_build:
+        names = [n for n in names if os.path.exists(os.path.join(rday, n, "script.json"))]
+    elif not args.sample and not args.preview and not args.no_publish and not os.environ.get("NS_NO_WAIT"):
+        wait_for_laptop(rday)
     if not args.sample:
         CUSTOM = load_custom(history, now.strftime("%Y-%m-%d"))
     if CUSTOM:
         print("Custom one-off video found: only the", CUSTOM["track"], "track will run")
         names = [CUSTOM["track"]]
     cands = []
-    if not args.sample and not CUSTOM:
+    need_news = [n for n in names if not os.path.exists(os.path.join(rday, n, "video.mp4"))]
+    if not args.sample and not CUSTOM and not args.daily_build and need_news:
         print("Fetching news")
         cands = news.get_candidates(settings["feeds"], [], limit=60)
         print(f"  {len(cands)} candidates")
@@ -317,7 +428,7 @@ def main():
 
     if not args.sample:
         save_json(os.path.join(ROOT, "history.json"), history)
-    if not args.preview:
+    if not args.preview and not args.daily_build:
         site.build(ROOT, settings, {k: v[0] for k, v in results.items()}, now)
     if failed:
         sys.exit(f"Failed tracks: {failed}")

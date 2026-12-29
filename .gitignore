@@ -5,3 +5,4 @@ token*.json
 __pycache__/
 assets/*.npy
 assets/land.geojson
+ready/
