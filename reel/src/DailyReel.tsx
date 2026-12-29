@@ -359,7 +359,7 @@ export const DailyReel: React.FC<Props> = (p) => {
       {kind === 'outro' && <Outro p={p} t={t} s={p.segs[idx]} />}
       {p.segs.map((s, i) => <Captions key={i} t={t} text={s.caption} a={s.start} b={s.start + s.dur} />)}
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 96, textAlign: 'center', fontFamily: F.m, fontWeight: 700, fontSize: 18, color: '#cfd8ea', opacity: 0.85}}>
-        {kind === 'story' ? 'Source: ' + p.script.stories[storyIdx[idx]].source_name : ''}</div>
+        {kind === 'story' ? 'Source: ' + String(p.script.stories[storyIdx[idx]].source_name).split(/\s[-–|:]\s/)[0].slice(0, 32) : ''}</div>
       <div style={{position: 'absolute', left: 36, right: 36, top: 100, display: 'flex', gap: 6}}>
         {p.segs.map((s, i) => <div key={i} style={{flex: 1, height: 4, borderRadius: 2, background: 'rgba(255,255,255,.22)', overflow: 'hidden'}}>
           <div style={{width: `${lin(t, s.start, s.start + s.dur) * 100}%`, height: '100%', background: '#ffc53d'}} /></div>)}

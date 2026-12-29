@@ -16,6 +16,9 @@ def run(*cmd, cwd):
 def main():
     day = datetime.now(timezone(timedelta(hours=5, minutes=30))).strftime("%Y-%m-%d")
     src = os.path.join(ROOT, "ready", day)
+    if not os.path.isdir(src):
+        print("nothing to send today")
+        return
     url = subprocess.run(["git", "remote", "get-url", "origin"], cwd=ROOT, capture_output=True, text=True,
                          check=True).stdout.strip()
     tmp = tempfile.mkdtemp(prefix="ready_")
