@@ -119,6 +119,31 @@ def build_segments(script, style):
 NO_PUBLISH = False
 
 
+def render_any(script, segs, kinds, total, audio, track, date_label, out, same_as=None):
+    """Map-style reel (Remotion) when REEL_MAP=1 and it works here; otherwise the classic Pillow renderer.
+    same_as: a video already made in map style - reused as is (its outro text is generic)."""
+    if os.environ.get("REEL_MAP") == "1":
+        if same_as and os.path.exists(same_as) and getattr(render_any, "last_map", None) == same_as:
+            import shutil
+            shutil.copyfile(same_as, out)
+            return out
+        try:
+            from . import render_map
+            if render_map.available():
+                import time as _t
+                t0 = _t.time()
+                render_map.render_video(script, segs, kinds, total, audio, track, date_label, out)
+                print(f"  map-style render took {(_t.time() - t0) / 60:.1f} min")
+                render_any.last_map = out
+                return out
+            print("  map style not installed here - using the classic renderer")
+        except Exception:  # noqa: BLE001
+            traceback.print_exc()
+            print("  map render failed - using the classic renderer")
+    render_any.last_map = None
+    return render.render_video(script, segs, kinds, total, audio, track, date_label, out)
+
+
 def post_ready(name, track, settings, history, script, day, ready):
     """Post a video that was made on the laptop (custom/ready/*): Instagram reel + YouTube short."""
     print("  using the video made on the laptop")
@@ -228,7 +253,8 @@ def run_track(name, track, settings, cands, history, now, args):
             times.append(b[kinds.index("quiz_a")] - 1.5)
         print(render.render_video(script, segs, kinds, total, audio, track, date_label, out, times))
         return script, None
-    render.render_video(script, segs, kinds, total, audio, track, date_label, out)
+    render_any(script, segs, kinds, total, audio, track, date_label, out)
+    main_out = out
     print(f"  saved {out}")
     if args.build_local or args.daily_build:
         import shutil
@@ -244,7 +270,7 @@ def run_track(name, track, settings, cands, history, now, args):
         shutil.copyfile(out, os.path.join(rd, names[0]))
         if args.build_local or track.get("also_youtube"):
             variant = {**track, **track.get("youtube_variant", {})}
-            render.render_video(script, segs, kinds, total, audio, variant, date_label, os.path.join(rd, names[1]))
+            render_any(script, segs, kinds, total, audio, variant, date_label, os.path.join(rd, names[1]), same_as=main_out)
         make_cover(script, track, date_label, os.path.join(rd, names[2]))
         if args.daily_build:
             save_json(os.path.join(rd, "script.json"), script)
@@ -281,7 +307,7 @@ def run_track(name, track, settings, cands, history, now, args):
             yt_track = settings["tracks"]["youtube"]
             variant = {**track, **track.get("youtube_variant", {})}
             out_yt = os.path.join(workdir, f"{name}_for_youtube_{day}.mp4")
-            render.render_video(script, segs, kinds, total, audio, variant, date_label, out_yt)
+            render_any(script, segs, kinds, total, audio, variant, date_label, out_yt, same_as=main_out)
             tags = list(dict.fromkeys(script.get("tags", []) + yt_track.get("extra_tags", []) + track.get("hashtags", [])))
             yt_id = upload(out_yt, script["title"], youtube_description(script, settings, exam=track["style"] == "exam", deep=track["style"] == "deep"), tags, yt_track)
             history["youtube"]["videos"].append({"date": day, "title": script["title"], "id": yt_id, "from": name})
