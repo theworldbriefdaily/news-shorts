@@ -1,5 +1,120 @@
 [
  {
+  "date": "2026-12-30",
+  "label": "30 Dec 2026",
+  "tracks": {
+   "youtube": {
+    "title": "Global News Impact: RBI Fraud Data, Energy Attacks & AI Breach",
+    "stories": [
+     {
+      "headline": "RBI Reports Rise In Payment Frauds",
+      "location": "Mumbai, India",
+      "category": "ECONOMY",
+      "impact": "Digital payment security aur online fraud ka khatra",
+      "exam_fact": "",
+      "caption": "RBI ki report ke mutabiq 2026 mein Bharat mein payment frauds badhkar ₹5,022 crore ho gaye hain. Cyber attacks badhne se digital banking security par asar pad sakta hai, jisse aam logon ko apne online transactions mein zyada saavdhan rehne ki zaroorat ho sakti hai.",
+      "source_name": "Economy news, Latest Economic News, GDP, World Economy, Indian Economy | The Hindu",
+      "source_link": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece"
+     },
+     {
+      "headline": "Houthis Claim Attack On Saudi Energy Sites",
+      "location": "Riyadh, Saudi Arabia",
+      "category": "WORLD",
+      "impact": "Petrol aur diesel ke daam par asar ho sakta hai",
+      "exam_fact": "",
+      "caption": "Yemen ke Houthis ne Saudi Arabia ke energy sites par hamle ka daawa kiya hai. Middle East mein tanaav badhne se crude oil supply prabhavit ho sakti hai, jisse global energy prices aur aapke petrol-diesel ke kharche par asar pad sakta hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+     },
+     {
+      "headline": "Google AI Code Stolen In Cyber Breach",
+      "location": "California, USA",
+      "category": "TECH",
+      "impact": "Tech services aur digital security par asar",
+      "exam_fact": "",
+      "caption": "Google ne bataya hai ki Christmas hack ke dauran unka cutting-edge AI code chori ho gaya hai. Tech sector mein cyber attacks badhne se tech companies ke security spend aur future digital services ke cost par asar pad sakta hai.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "Daily International Current Affairs 30 Dec 2026",
+    "stories": [
+     {
+      "headline": "North Korea Crypto Theft Record",
+      "location": "Seoul, South Korea",
+      "category": "TECH",
+      "impact": "",
+      "exam_fact": "South Korea Capital: Seoul | Currency: Won",
+      "caption": "South Korea ke claim ke mutabiq, North Korea ne 2026 mein record $7 billion dollar yaani 9.3 trillion won ki cryptocurrency steal ki hai. Yeh unka ab tak ka sabse bada crypto haul hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece"
+     },
+     {
+      "headline": "ISS Spacewalk Repairs Cooling System",
+      "location": "Low Earth Orbit",
+      "category": "SPACE",
+      "impact": "",
+      "exam_fact": "ISS Launched: 1998 | NASA HQ: Washington DC",
+      "caption": "NASA ke astronaut Anil Menon aur CSA ke Joshua Kutryk ne International Space Station par ek six-hour long spacewalk poori ki. Unhone station ke faulty cooling pump ko successfully repair kiya.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss"
+     },
+     {
+      "headline": "RBI Reports Rise In Fraud",
+      "location": "Mumbai, India",
+      "category": "ECONOMY",
+      "impact": "",
+      "exam_fact": "RBI Established: 1935 | HQ: Mumbai",
+      "caption": "RBI report ke anusar, 2026 mein India ke payment systems mein fraud transactions 40.6% badhkar 35.2 lakh ho gaye. Isse hone wala financial loss 30% badhkar ₹5,022 crore tak pahunch gaya.",
+      "source_name": "Economy news, Latest Economic News, GDP, World Economy, Indian Economy | The Hindu",
+      "source_link": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece"
+     },
+     {
+      "headline": "Iran Warns South Korea Naval Move",
+      "location": "Tehran, Iran",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "Strait of Hormuz connects Persian Gulf to Gulf of Oman",
+      "caption": "South Korea ki parliament ne Oman ke paas naval operations extend karne ka vote kiya. Is par Iran ne South Korea ko Strait of Hormuz region mein warning di hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+     }
+    ],
+    "quiz": {
+     "question": "Which country allegedly stole $7 billion in cryptocurrency in 2026?",
+     "options": [
+      "South Korea",
+      "North Korea",
+      "Iran",
+      "China"
+     ],
+     "answer_index": 1,
+     "narration": "2026 mein $7 billion ki cryptocurrency steal karne ka arop kis desh par laga hai? Option A South Korea, Option B North Korea, Option C Iran, Option D China.",
+     "caption": "Which country allegedly stole $7 billion in cryptocurrency in 2026?"
+    }
+   },
+   "deepdive": {
+    "title": "US Attack On Cuba Sparks Global Backlash At UN",
+    "stories": [
+     {
+      "headline": "US Strikes Cuba Sparks UN Debate",
+      "location": "Havana, Cuba",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "Haal hi mein US ne Cuba par airstrikes kiye hain, jiske baad ek emergency UN Security Council meeting bulai gai. Is meeting mein China aur Russia ne ameeriki hamlon ki kadi aalochna ki, vahin UN Secretary General António Guterres ne ise international law ka ullanghan bataya. US aur Cuba ke beech purana vivaad raha hai aur haaliya sainya karravai se global diplomacy mein tanav paida ho sakta hai. Duniya bhar mein iska asar international diplomacy aur regional security par pad sakta hai. Ab dekhna yeh hoga ki aage diplomatic talks se kya hal nikalta hai.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2026-12-29",
   "label": "29 Dec 2026",
   "tracks": {
