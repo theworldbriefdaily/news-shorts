@@ -1,5 +1,120 @@
 [
  {
+  "date": "2026-12-31",
+  "label": "31 Dec 2026",
+  "tracks": {
+   "youtube": {
+    "title": "Jeb Par Kitna Asar? Duniya Ki 3 Badi Khabrein",
+    "stories": [
+     {
+      "headline": "Oil Prices Jump After Riyadh Strikes",
+      "location": "Riyadh, Saudi Arabia",
+      "category": "ECONOMY",
+      "impact": "Petrol-diesel ke daam aur transport cost par asar.",
+      "exam_fact": "",
+      "caption": "Saudi Arabia ki capital Riyadh mein Houthi attacks ke baad oil prices mein 2% se zyada ki tezi dekhi gayi hai. Iska seedha asar India mein petrol aur diesel ke daam par pad sakta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/business/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh/article71875136.ece"
+     },
+     {
+      "headline": "US Imposes Copper Import Tariffs",
+      "location": "Washington, USA",
+      "category": "ECONOMY",
+      "impact": "Metal prices aur manufacturing stocks par asar.",
+      "exam_fact": "",
+      "caption": "US ne Jan 1 se refined copper imports par 15% ka tariff lagane ka elaan kiya hai. Global trade rules badalne se Indian metal companies aur manufacturing sector ke business par asar pad sakta hai.",
+      "source_name": "Reuters",
+      "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5"
+     },
+     {
+      "headline": "Supermarket Giant Facing Huge Cyber Cost",
+      "location": "Sydney, Australia",
+      "category": "TECH",
+      "impact": "Global retail costs aur data security kharche badh sakte hain.",
+      "exam_fact": "",
+      "caption": "Australia ke ek bade supermarket giant Woolworths ko cyber attack ki wajah se $647m ka nuksan uthana pada hai. Is tarah ke digital threats se global companies ki security cost badh sakti hai.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "Exam Ke Liye Top 4 International Current Affairs",
+    "stories": [
+     {
+      "headline": "Kane Williamson to receive knighthood",
+      "location": "New Zealand",
+      "category": "CULTURE",
+      "impact": "",
+      "exam_fact": "New Zealand PM: Christopher Luxon | Capital: Wellington",
+      "caption": "New Zealand ke great cricketer Kane Williamson ko cricket me unki services ke liye knighthood se सम्मानित kiya ja raha hai.",
+      "source_name": "Cricinfo",
+      "source_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFpHZFhoaDBhd0lJZW5GMXhVUWxma3o5M1dDOHlTVTBjRnN1ZGNsZ1MxQVEzdzB5YmVEWnprNVBIQXBnM3VfenljMWFaZjJrdk5qM0syMi1tSjN1SlcxNlpDdTVuRHo5eWZLUTRLbGRmcFI5NmNrZUViVnh6NEYxWWc0dmtxRWNaZFpoYTBpTFctbS1OcmZHUjlXTkxRMW9mNktaY0J2WXlnZlRabWRwWtIBwgFBVV95cUxOdDFDbm9rNVhHVnZfWmhSR05sb1dQRXRFUTAwWFBzcUVnQVpVVHlSMktHTmhtZXhIa0NRM185eVYtUzh0WmF6aG9BSWtYOEJ3bHQtaDJRd3R6aVhlbEp3MG5maERXZHg0bHJ3VGwwWlpvRS1CNEFueHFmR2dsMmZlbGNfT2dXR0pvUThaTnFmTkpuNFpWZGRvYnhRaEprc29lNldYY19henZDUTBWYmY3ak11MFBGVWVycnFkc1NkYjM0UQ?oc=5"
+     },
+     {
+      "headline": "US bans Chinese cars through 2042",
+      "location": "United States",
+      "category": "TECH",
+      "impact": "",
+      "exam_fact": "US President: Donald Trump | Capital: Washington, D.C.",
+      "caption": "US lawmakers ne Chinese cars par ban lagane ke liye legislation sign kiya hai, jisse national security aur data collection ko protect kiya ja sake.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/article71875274.ece"
+     },
+     {
+      "headline": "US imposes 15 percent copper tariff",
+      "location": "United States",
+      "category": "ECONOMY",
+      "impact": "",
+      "exam_fact": "US Currency: US Dollar | Capital: Washington, D.C.",
+      "caption": "United States ne January 1st se refined copper imports par 15 percent ka naya tariff impose karne ka elan kiya hai.",
+      "source_name": "Reuters",
+      "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5"
+     },
+     {
+      "headline": "Indian-experts honoured in UK list",
+      "location": "London, United Kingdom",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "UK Monarch: King Charles III | Capital: London",
+      "caption": "King Charles III ke New Year Honours list me lagbhag 37 Indian-origin healthcare experts aur charity workers ko सम्मानित kiya gaya hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/indian-origin-healthcare-experts-charity-workers-honoured-in-king-charles-iiis-new-year-list/article71875140.ece"
+     }
+    ],
+    "quiz": {
+     "question": "Kane Williamson ko kis field me services ke liye knighthood mil raha hai?",
+     "options": [
+      "Football",
+      "Cricket",
+      "Tennis",
+      "Hockey"
+     ],
+     "answer_index": 1,
+     "narration": "Sawaal hai: Kane Williamson ko kis field me services ke liye knighthood mil raha hai? Option A Football, Option B Cricket, Option C Tennis, Option D Hockey.",
+     "caption": "Kane Williamson ko kis field me services ke liye knighthood mil raha hai?"
+    }
+   },
+   "deepdive": {
+    "title": "US Strikes Cuba: Kya America Ki Cuba Par Air Strike Ek Direct Threat Thi?",
+    "stories": [
+     {
+      "headline": "CIA Challenges Trump On Cuba Drones",
+      "location": "Havana, Cuba",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "US President Donald Trump ne Havana ke naval shipyard par strikes ki notification Congress ko bheji. Trump ke anusar yeh limited action tha. Lekin CIA assessment kehti hai ki Cuban drones US tak nahi pahunch sakte the, jisse Trump ka claim challenge hota hai. UN ne Cuba mein arrests par urgent action maangi hai.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/cuban-drones-couldnt-reach-us-cia-assessment-challenges-trump-12532768#publisher=newsstand"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2026-12-30",
   "label": "30 Dec 2026",
   "tracks": {
