@@ -1,5 +1,120 @@
 [
  {
+  "date": "2027-01-01",
+  "label": "01 Jan 2027",
+  "tracks": {
+   "youtube": {
+    "title": "Crude Oil Surge, US Tariffs Aur Market Updates",
+    "stories": [
+     {
+      "headline": "Oil Tanker Attacked In Strait Hormuz",
+      "location": "Strait of Hormuz, Oman",
+      "category": "WORLD",
+      "impact": "Fuel supply aur shipping freight par asar",
+      "exam_fact": "",
+      "caption": "Strait of Hormuz mein ek oil tanker par hamla hua, jismein 13 Indian sailors sawar the aur 2 missing hain. Is critical trade route par tanav badhne se maritime shipping aur fuel supply par asar pad sakta hai.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/liberia-flagged-ship-carrying-13-indians-attacked-in-hormuz-2-missing-12536562#publisher=newsstand"
+     },
+     {
+      "headline": "Brent Crude Surges 7 Percent",
+      "location": "London, United Kingdom",
+      "category": "ECONOMY",
+      "impact": "Petrol-diesel aur transport expenses par asar",
+      "exam_fact": "",
+      "caption": "Global markets mein Brent crude 7% uchhal gaya hai aur Wall Street mein girawat aayi. Agar crude oil ke daam badhe, toh India mein petrol, diesel aur transport expenses par seedha asar pad sakta hai.",
+      "source_name": "Moneycontrol.com",
+      "source_link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWhLWVAwV28tOFB0bEFnaXFZYjA4TEVzZE83WVVnajhRcXZmT3VHZVRGR2xxc0NQTkE5a1dFNlpkMHFtN1NtaUJ4M2tfTzBiRGZqUGFoMGFGZjhzTTFxaW9GcUVpUzZwdzNjWW9NRWVCS2dCb2RNejlNVDAzM2Y4X01tQnBRaFhqVUdFSWp2eXpUY01NUmlZRjlpSFg4ZzJnblBEMFR5a1BlY0ZITmxmdE9aVzBwcVM4UXFSdGp6NDI1d2ZJMkllUmRBUGNWcHVTNGJZWXg5WkdZQlVQRWQzM0hHNktZNXlTeVFicHp6RGh5Y25yRldFVNIB_gFBVV95cUxNYkdvaG1uc3h2bFduN0J0UDNvNW84SEJlNy1jbDJFYjV0TW1kMll5QlZINkp6TGJvVG9feE9VNjFyaTc5Yk1NQklRNENpUWFaRldsQ2JJZEwxRXlXYUdhS05KMWYzQTJsemE2SHE2M3lKNl9VcjhNSklJVXNybFZwVUVjaWs0RlZJVUZxaDRrWm1lcm9fa2VoLV9aWFVHQ2VaZGpyYVdweXlTRHJnZG5aMGNmeml6M0hLQm9icklUelpYaEo2Q1BIUmc5VzhoVmk1M1dsazdBMlNWVnY1MnR3ZzQ3YmFCeFZnVmxObVhoa2I0STlYYzhORUs4YmNQZw?oc=5"
+     },
+     {
+      "headline": "US Imposes Copper Import Tariffs",
+      "location": "Washington, United States",
+      "category": "ECONOMY",
+      "impact": "Electronics aur home wiring ke kharche par asar",
+      "exam_fact": "",
+      "caption": "US President Donald Trump ne copper imports par 15% tariff announce kiya hai, jo January 2028 mein badhkar 30% ho jayega. Copper mehenga hone se electronics, electrical wiring aur home construction ke kharchon par asar pad sakta hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "International Current Affairs 01 Jan 2027",
+    "stories": [
+     {
+      "headline": "Britain Enacts Smoke Free Law",
+      "location": "London, UK",
+      "category": "HEALTH",
+      "impact": "",
+      "exam_fact": "UK Capital: London | Currency: Pound Sterling",
+      "caption": "Britain ne future generations ke liye smoking eliminate karne ke maqsad se ek groundbreaking law enact kiya hai, jisse aage chalkar tobacco use ko poori tarah khatam kiya ja sake.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece"
+     },
+     {
+      "headline": "India US Interim Trade Agreement",
+      "location": "Miami, United States",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "G20 Founded: 1999 | Includes 19 nations, EU and African Union",
+      "caption": "USTR Greer ne India ke sath interim trade deal ko 2026 ki concrete win bataya hai. Dono deshon ne Miami G20 summit ke sidelines par is bilateral agreement ki negotiations conclude ki thi.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece"
+     },
+     {
+      "headline": "Congo Agrees One Month Truce",
+      "location": "Kinshasa, DR Congo",
+      "category": "HEALTH",
+      "impact": "",
+      "exam_fact": "DR Congo Capital: Kinshasa | River Congo is Africa deepest",
+      "caption": "DR Congo aur rebel groups ke beech humanitarian aid deliver karne ke liye ek month ka fighting pause announce hua hai. Isse Ebola virus prabhavit areas mein zaroori relief pahunchane mein madad milegi.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece"
+     },
+     {
+      "headline": "Lee Zeldin Appointed UN Ambassador",
+      "location": "New York, United States",
+      "category": "DIPLOMACY",
+      "impact": "",
+      "exam_fact": "UN Headquarters: New York City | Established: 24 October 1945",
+      "caption": "Donald Trump ne Lee Zeldin ko United Nations mein acting US Ambassador announce kiya hai. Zeldin ab Mike Waltz ki jagah lenge, jinhe White House Press Secretary appoint kiya gaya hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece"
+     }
+    ],
+    "quiz": {
+     "question": "Kis desh ne smoke-free generation banane ke liye law enact kiya hai?",
+     "options": [
+      "Britain",
+      "France",
+      "Canada",
+      "Germany"
+     ],
+     "answer_index": 0,
+     "narration": "Kis desh ne smoke-free generation banane ke liye kanoon enact kiya? Option A Britain, Option B France, Option C Canada, Option D Germany.",
+     "caption": "Kis desh ne smoke-free generation banane ke liye kanoon enact kiya?"
+    }
+   },
+   "deepdive": {
+    "title": "Kashmir Mein Bhaari Avalanche, Gurez Mein Rescue Jaari",
+    "stories": [
+     {
+      "headline": "Kashmir Avalanche Kills At Least 60",
+      "location": "Kashmir, India",
+      "category": "DISASTER",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "Kashmir ke Gurez valley mein ek bhyankar avalanche ki wajah se kam se kam 60 logon ki maut ho gayi hai aur rescue teams ko extreme weather conditions ki wajah se lashon ko nikaalne mein kafi mushkil ho rahi hai. Background mein, yeh ghatna December 27 ke aas-paas hui thi aur ishaaro ke mutabiq wahan haalat kafi kharab hain. Yeh maamla isliye zaroori hai kyunki is bhyankar haadse ke chalte Jammu and Kashmir government ko aane wale sabhi New Year celebration programs cancel karne pade hain. Aage dekhna hoga ki weather conditions behtar hone ke baad rescue work kitni tezi se aage badhta hai.",
+      "source_name": "BBC News",
+      "source_link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2026-12-31",
   "label": "31 Dec 2026",
   "tracks": {
