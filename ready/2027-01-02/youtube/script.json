@@ -1,0 +1,83 @@
+{
+  "title": "Duniya ki badi khabrein aur aapki jeb! #Shorts",
+  "description": "Global events like Middle East conflicts and auto market records can impact prices and job markets in India.",
+  "tags": [
+    "world news",
+    "money",
+    "economy",
+    "india",
+    "oil prices",
+    "middle east",
+    "auto sales",
+    "banking",
+    "global news",
+    "shorts"
+  ],
+  "hook": {
+    "narration": "Duniya ki ye 3 khabrein aapki jeb par asar daal sakti hain!",
+    "caption": "Duniya ki ye 3 khabrein aapki jeb par asar daal sakti hain!"
+  },
+  "stories": [
+    {
+      "source_index": 1,
+      "category": "WORLD",
+      "location": "Tehran, Iran",
+      "lat": 35.6892,
+      "lon": 51.38900000000001,
+      "headline": "US and Israel launch strikes on Iran",
+      "key_fact": "50-50",
+      "key_fact_label": "Trump on leader status",
+      "narration": "US aur Israel ne Iran par missile aur drone attacks shuru kar diye hain, jiske baad Iran ne bhi Saudi Arabia aur UAE ke targets par missile daage hain. Isse crude oil ke daam badh sakte hain, jiska asar India ke petrol aur diesel ke kharche par pad sakta hai.",
+      "caption": "US aur Israel ne Iran par missile aur drone attacks shuru kar diye hain, jiske baad Iran ne bhi Saudi Arabia aur UAE ke targets par missile daage hain. Isse crude oil ke daam badh sakte hain, jiska asar India ke petrol aur diesel ke kharche par pad sakta hai.",
+      "impact": "Petrol aur diesel ke daam par asar ho sakta hai.",
+      "exam_fact": "",
+      "why": "",
+      "source_title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; IRGC says attacked targets in Israel, Kuwait, Saudi Arabia, Qatar, UAE",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+      "key": "e3d8d5328d5291b4"
+    },
+    {
+      "source_index": 40,
+      "category": "ECONOMY",
+      "location": "New Delhi, India",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "headline": "India car market hits record sales",
+      "key_fact": "5.36 million",
+      "key_fact_label": "Record car sales in 2026",
+      "narration": "India ka car market 2026 mein record 5.36 million sales par pahunch gaya hai, jisse auto sector mein tezi aayi hai. Is zabardast growth se automotive supply chain aur manufacturing jobs mein naye avsar banne ki ummeed ki ja sakti hai.",
+      "caption": "India ka car market 2026 mein record 5.36 million sales par pahunch gaya hai, jisse auto sector mein tezi aayi hai. Is zabardast growth se automotive supply chain aur manufacturing jobs mein naye avsar banne ki ummeed ki ja sakti hai.",
+      "impact": "Auto sector aur manufacturing jobs mein growth ho sakti hai.",
+      "exam_fact": "",
+      "why": "",
+      "source_title": "India's car market shifts into top gear, hits record 5.36 million sales in 2026",
+      "source_name": "The Economic Times",
+      "source_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWXY5VEN2SlNLUnBmbUdvSGw0VXhESVB1aTl4dmtHU2VTZkE2ZDBJbE5JM0FWZHFxM2VJb1NkVk9lUmxzWm81SzlxZ0V3T3dUUXlwcGNZV2RkU3ZPbXlicE9XR3ZhQVltZFNEYjRkTkNSZEsyTGZYOTh3NVA4cVBOd2x1VDlCTUc5QU93Y1gyOWViS3R0SzYtWGZ6RklJZHBiTXdndjdVRG93RDc3cDNDeW9wN1M1R2ZGb1UyeURZdDQ2emVWdUt0bTJJd1lucmo5OFRUU1drVjVpSlZPYWJxSGFyWm03SXQ2Wmc?oc=5",
+      "key": "dee1327de04c7957"
+    },
+    {
+      "source_index": 24,
+      "category": "DISASTER",
+      "location": "Paris, France",
+      "lat": 48.8566,
+      "lon": 2.3522000000000105,
+      "headline": "Storm Eric leaves thousands without power",
+      "key_fact": "550,000",
+      "key_fact_label": "People without power",
+      "narration": "France mein 'unprecedented' Storm Eric ki wajah se 550,000 log power ke bina rehne par majboor ho gaye hain aur transport par bhi asar pada hai. Aise international supply chain disruptions se global goods aur imports ke daam prabhavit ho sakte hain.",
+      "caption": "France mein 'unprecedented' Storm Eric ki wajah se 550,000 log power ke bina rehne par majboor ho gaye hain aur transport par bhi asar pada hai. Aise international supply chain disruptions se global goods aur imports ke daam prabhavit ho sakte hain.",
+      "impact": "Global supply chain aur imports par asar pad sakta hai.",
+      "exam_fact": "",
+      "why": "",
+      "source_title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+      "key": "d07b79ed0b8ec7a2"
+    }
+  ],
+  "outro": {
+    "narration": "Aise hi daily world aur money updates ke liye channel ko subscribe karein!",
+    "caption": "Aise hi daily world aur money updates ke liye channel ko subscribe karein!"
+  }
+}
