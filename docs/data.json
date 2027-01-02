@@ -1,5 +1,120 @@
 [
  {
+  "date": "2027-01-02",
+  "label": "02 Jan 2027",
+  "tracks": {
+   "youtube": {
+    "title": "Duniya ki badi khabrein aur aapki jeb!",
+    "stories": [
+     {
+      "headline": "US and Israel launch strikes on Iran",
+      "location": "Tehran, Iran",
+      "category": "WORLD",
+      "impact": "Petrol aur diesel ke daam par asar ho sakta hai.",
+      "exam_fact": "",
+      "caption": "US aur Israel ne Iran par missile aur drone attacks shuru kar diye hain, jiske baad Iran ne bhi Saudi Arabia aur UAE ke targets par missile daage hain. Isse crude oil ke daam badh sakte hain, jiska asar India ke petrol aur diesel ke kharche par pad sakta hai.",
+      "source_name": "World News: Latest International News & Updates | The Hindu",
+      "source_link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
+     },
+     {
+      "headline": "India car market hits record sales",
+      "location": "New Delhi, India",
+      "category": "ECONOMY",
+      "impact": "Auto sector aur manufacturing jobs mein growth ho sakti hai.",
+      "exam_fact": "",
+      "caption": "India ka car market 2026 mein record 5.36 million sales par pahunch gaya hai, jisse auto sector mein tezi aayi hai. Is zabardast growth se automotive supply chain aur manufacturing jobs mein naye avsar banne ki ummeed ki ja sakti hai.",
+      "source_name": "The Economic Times",
+      "source_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWXY5VEN2SlNLUnBmbUdvSGw0VXhESVB1aTl4dmtHU2VTZkE2ZDBJbE5JM0FWZHFxM2VJb1NkVk9lUmxzWm81SzlxZ0V3T3dUUXlwcGNZV2RkU3ZPbXlicE9XR3ZhQVltZFNEYjRkTkNSZEsyTGZYOTh3NVA4cVBOd2x1VDlCTUc5QU93Y1gyOWViS3R0SzYtWGZ6RklJZHBiTXdndjdVRG93RDc3cDNDeW9wN1M1R2ZGb1UyeURZdDQ2emVWdUt0bTJJd1lucmo5OFRUU1drVjVpSlZPYWJxSGFyWm03SXQ2Wmc?oc=5"
+     },
+     {
+      "headline": "Storm Eric leaves thousands without power",
+      "location": "Paris, France",
+      "category": "DISASTER",
+      "impact": "Global supply chain aur imports par asar pad sakta hai.",
+      "exam_fact": "",
+      "caption": "France mein 'unprecedented' Storm Eric ki wajah se 550,000 log power ke bina rehne par majboor ho gaye hain aur transport par bhi asar pada hai. Aise international supply chain disruptions se global goods aur imports ke daam prabhavit ho sakte hain.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+     }
+    ],
+    "quiz": null
+   },
+   "instagram": {
+    "title": "International Current Affairs 02 Jan 2027",
+    "stories": [
+     {
+      "headline": "US Israel Launch Strikes On Iran",
+      "location": "Tehran, Iran",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "Iran Capital: Tehran | Currency: Iranian Rial",
+      "caption": "US aur Israel ne Iran par naye military strikes kiye hain, jiske jawab mein Iran ne missiles aur drones daage. Saudi Arabia ne 5 ballistic missiles ko intercept karne ka daawa kiya hai.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/iran-launches-missile-drone-attacks-on-us-israeli-targets-12540386#publisher=newsstand"
+     },
+     {
+      "headline": "UK Small Boat Crossings Drop 38 Percent",
+      "location": "London, UK",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "English Channel connects North Sea to Atlantic Ocean",
+      "caption": "UK mein 2026 mein small boats se hone wali migrant crossings pichhle 6 saal ke sabse nichle level par pahunch gayi. Total 25,600 log aaye, jo 2025 se 38 percent kam hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
+     },
+     {
+      "headline": "US Seizes 475 Million Dollars Crypto",
+      "location": "Washington D.C., USA",
+      "category": "ECONOMY",
+      "impact": "",
+      "exam_fact": "US Central Command HQ: MacDill AFB, Florida",
+      "caption": "US authorities aur Central Command ne Iran se juda lagbhag $475 million ka cryptocurrency seize kiya hai. Yeh rashi terrorism victims ko dene ki yojana hai.",
+      "source_name": "Gizmodo",
+      "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMWw4UWl5VDZaV0hPRXBxUEJLZDh0NmZ3d3U4Ylh1R1VRUjV6SzlRX2ZRZU1qTnRUdWMtRW9mcmNQalJXU1g4LTJ0OFI1VThvZ0laZ0FiSTRscHY0SDJmZFpiRFlWZi1ET2NMVWpGRUJTXzRhdDFaVGp0OFpXWENMS1FLTmlKZUVpYl9meWhJSDJ3QTZzZGs5WnE0WndCb25pU0NjQ0U5LXJzbEpKc0kweEJyNHltLXJFR0JZWkZlbl8?oc=5"
+     },
+     {
+      "headline": "Russia Ukraine 48 Hour Ceasefire Ends",
+      "location": "Kyiv, Ukraine",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "Ukraine Capital: Kyiv | Currency: Hryvnia",
+      "caption": "Russia aur Ukraine ke beech 48 hours ka New Year ceasefire khatam ho gaya hai. Ceasefire deadline khatam hote hi Kyiv sahit poore Ukraine mein missile attack ke alerts jaari kiye gaye.",
+      "source_name": "NDTV News Search Records Found 1000",
+      "source_link": "https://www.ndtv.com/world-news/new-year-ceasefire-between-russia-and-ukraine-ends-12540067#publisher=newsstand"
+     }
+    ],
+    "quiz": {
+     "question": "2026 mein UK mein small boats se kitne migrants aaye?",
+     "options": [
+      "25,600",
+      "35,000",
+      "50,000",
+      "15,000"
+     ],
+     "answer_index": 0,
+     "narration": "Aaj ka question: 2026 mein UK mein small boats se kitne migrants aaye? Option A 25,600, Option B 35,000, Option C 50,000, Option D 15,000.",
+     "caption": "2026 mein UK mein small boats se kitne migrants aaye?"
+    }
+   },
+   "deepdive": {
+    "title": "US-Israel Strikes Target Iran Leadership Explained",
+    "stories": [
+     {
+      "headline": "US Israel Strikes Target Iran Leader",
+      "location": "Tehran, Iran",
+      "category": "WORLD",
+      "impact": "",
+      "exam_fact": "",
+      "caption": "US aur Israel ne Iran par naye joint strikes shuru kiye hain, jinmein supreme leader aur anya top officials ko target kiya gaya hai. Reports ke mutabiq, Iran ke former chief nuclear negotiator Saeed Jalili is attack mein mare gaye hain. Yeh attack mahinon se chal rahe tension ke baad hua hai. World geopolitics ke liye yeh kaafi aham hai kyunki isse poore region mein instability badh sakti hai, jiska asar global market aur trade par bhi ho sakta hai. Ab dekhna hoga ki Iran ka next step kya hota hai.",
+      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+      "source_link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss"
+     }
+    ],
+    "quiz": null
+   }
+  }
+ },
+ {
   "date": "2027-01-01",
   "label": "01 Jan 2027",
   "tracks": {
@@ -1311,69 +1426,6 @@
      "answer_index": 0,
      "narration": "Kis country ne spill ke baad ek copper mine ke operations suspend kiye? Option A Chile, option B Peru, option C Zambia, option D Australia.",
      "caption": "Which country suspended a copper mine's operations after an environmental spill?"
-    }
-   }
-  }
- },
- {
-  "date": "2026-12-19",
-  "label": "19 Dec 2026",
-  "tracks": {
-   "instagram": {
-    "title": "International Current Affairs 19 Dec 2026",
-    "stories": [
-     {
-      "headline": "UNIFIL to Withdraw From Lebanon",
-      "location": "Lebanon",
-      "category": "WORLD",
-      "impact": "",
-      "exam_fact": "UNIFIL Est: 1978 | HQ: Naqoura, Lebanon",
-      "caption": "UN Peacekeeping mission UNIFIL 48 years ke baad Lebanon se withdraw karne ja raha hai. Ye UN ki sabse deadly missions mein se ek rahi hai.",
-      "source_name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-      "source_link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss"
-     },
-     {
-      "headline": "US Sanctions Indian Shipping Firms",
-      "location": "Tuticorin, India",
-      "category": "DIPLOMACY",
-      "impact": "",
-      "exam_fact": "Tuticorin Port: VO Chidambaranar Port, Tamil Nadu",
-      "caption": "US ne Iranian oil trade mein involve hone ke arop mein 2 Indian firms aur 3 officials par sanctions lagaye hain, jisme Tuticorin-based Aacen Shipping Agencies shamil hai.",
-      "source_name": "NDTV News Search Records Found 1000",
-      "source_link": "https://www.ndtv.com/world-news/us-sanctions-2-indian-firms-3-officials-over-iranian-oil-trade-12485730#publisher=newsstand"
-     },
-     {
-      "headline": "Niger Expels Mahamid Arab Nomads",
-      "location": "Niger",
-      "category": "WORLD",
-      "impact": "",
-      "exam_fact": "Niger Capital: Niamey | Currency: West African CFA franc",
-      "caption": "Niger ne Mahamid Arabs ko desh se expel kar diya hai. Is mass displacement ki wajah se hajaron log Nigeria aur Chad mein refuge lene par majboor hue hain.",
-      "source_name": "World | Deutsche Welle",
-      "source_link": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf"
-     },
-     {
-      "headline": "Google AI Lead Quits Warning Chernobyl",
-      "location": "London, United Kingdom",
-      "category": "TECH",
-      "impact": "",
-      "exam_fact": "DeepMind HQ: London, UK | Founded: 2010",
-      "caption": "Google DeepMind ke lead researcher Neel Nanda ne resign kar diya hai. Unhone warning di hai ki unchecked technology development se AI Chernobyl jaise halat ban sakte hain.",
-      "source_name": "NDTV News Search Records Found 1000",
-      "source_link": "https://www.ndtv.com/world-news/who-is-neel-nanda-google-deepmind-lead-quits-warns-breakneck-ai-pace-could-trigger-ai-chernobyl-12486258#publisher=newsstand"
-     }
-    ],
-    "quiz": {
-     "question": "Which UN Peacekeeping mission is withdrawing from Lebanon after 48 years?",
-     "options": [
-      "UNIFIL",
-      "UNFICYP",
-      "UNTSO",
-      "UNDOF"
-     ],
-     "answer_index": 0,
-     "narration": "Kaun si UN Peacekeeping mission 48 years baad Lebanon se withdraw kar rahi hai? Option A UNIFIL, Option B UNFICYP, Option C UNTSO, Option D UNDOF.",
-     "caption": "Which UN Peacekeeping mission is withdrawing from Lebanon after 48 years?"
     }
    }
   }
